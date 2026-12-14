@@ -102,11 +102,11 @@ class MethodTimedBlocksTest extends \PHPUnit\Framework\TestCase
      */
     #[\PHPUnit\Framework\Attributes\DataProvider('methodTimedBlocksProvider')]
     public function testMethodTimedBlocks(
-        array $timedBlocks, 
-        string $expected, 
-        string $service = '', $blocked = true
-    ): void
-    {
+        array $timedBlocks,
+        string $expected,
+        string $service = '', 
+            $blocked = true
+    ): void {
         $helpers = $this->getDependencies($timedBlocks, $blocked);
         $helper = new MethodTimedBlocks(
             $helpers['connection'],
