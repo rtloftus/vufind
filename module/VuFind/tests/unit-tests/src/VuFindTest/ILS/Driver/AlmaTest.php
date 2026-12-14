@@ -190,8 +190,6 @@ class AlmaTest extends \VuFindTest\Unit\ILSDriverTestCase
 
     /**
      * Testing getCourses.
-     *
-     * @return void
      */
     public function testGetCourses(): void
     {

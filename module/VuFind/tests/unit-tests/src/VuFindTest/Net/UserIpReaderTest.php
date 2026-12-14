@@ -45,8 +45,6 @@ class UserIpReaderTest extends \PHPUnit\Framework\TestCase
     /**
      * Test X-Real-IP; it should take priority over all other settings when
      * forwarding is allowed.
-     *
-     * @return void
      */
     public function testMultipleHeaders(): void
     {
@@ -105,8 +103,6 @@ class UserIpReaderTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test that filters are applied correctly.
-     *
-     * @return void
      */
     public function testMultipleHeadersWithFilter(): void
     {
@@ -131,8 +127,6 @@ class UserIpReaderTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test that a single value is extracted correctly after a filter is applied.
-     *
-     * @return void
      */
     public function testFilteredSingle(): void
     {
@@ -155,8 +149,6 @@ class UserIpReaderTest extends \PHPUnit\Framework\TestCase
     /**
      * Test X-Forwarded-For (multi-value); the leftmost IP should take priority over
      * REMOTE_ADDR when forwarding is allowed.
-     *
-     * @return void
      */
     public function testXForwardedForMultiValued(): void
     {
@@ -181,8 +173,6 @@ class UserIpReaderTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test what happens when only REMOTE_ADDR is provided.
-     *
-     * @return void
      */
     public function testXForwardedForWithoutHeaders(): void
     {

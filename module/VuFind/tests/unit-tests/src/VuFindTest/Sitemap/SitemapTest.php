@@ -44,8 +44,6 @@ class SitemapTest extends \PHPUnit\Framework\TestCase
 {
     /**
      * Test toString().
-     *
-     * @return void
      */
     public function testToString(): void
     {
@@ -75,8 +73,6 @@ class SitemapTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test toString() with multiple languages.
-     *
-     * @return void
      */
     public function testToStringWithLanguagesAndFrequencies(): void
     {

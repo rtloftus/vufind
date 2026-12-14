@@ -47,8 +47,6 @@ class ThemeMixinCommandTest extends \PHPUnit\Framework\TestCase
 {
     /**
      * Test the simplest possible success case.
-     *
-     * @return void
      */
     public function testSuccessWithMinimalParameters(): void
     {
@@ -71,8 +69,6 @@ class ThemeMixinCommandTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test a failure scenario.
-     *
-     * @return void
      */
     public function testFailure(): void
     {

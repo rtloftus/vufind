@@ -67,8 +67,6 @@ class SimilarCommandTest extends TestCase
 
     /**
      * Test setter and getter of Search Parameters.
-     *
-     * @return void
      */
     public function testSearchParameters(): void
     {
@@ -84,8 +82,6 @@ class SimilarCommandTest extends TestCase
 
     /**
      * Test setter and getter of target backend identifier.
-     *
-     * @return void
      */
     public function testTargetBackendIdentifier(): void
     {
@@ -98,8 +94,6 @@ class SimilarCommandTest extends TestCase
 
     /**
      * Test setter and getter of command context.
-     *
-     * @return void
      */
     public function testCommandContext(): void
     {

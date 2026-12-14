@@ -116,8 +116,6 @@ class PermissionManagerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test a denied permission.
-     *
-     * @return void
      */
     public function testDeniedPermission(): void
     {

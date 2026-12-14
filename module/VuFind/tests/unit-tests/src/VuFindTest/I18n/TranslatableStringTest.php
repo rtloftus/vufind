@@ -50,8 +50,6 @@ class TranslatableStringTest extends \PHPUnit\Framework\TestCase
 {
     /**
      * Test standalone behavior.
-     *
-     * @return void
      */
     public function testWithoutTranslate(): void
     {

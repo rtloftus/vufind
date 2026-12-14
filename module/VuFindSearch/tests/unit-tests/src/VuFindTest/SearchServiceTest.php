@@ -57,8 +57,6 @@ class SearchServiceTest extends TestCase
 
     /**
      * Test invoke action.
-     *
-     * @return void
      */
     public function testInvoke(): void
     {
@@ -78,8 +76,6 @@ class SearchServiceTest extends TestCase
 
     /**
      * Test exception-throwing invoke action.
-     *
-     * @return void
      */
     public function testInvokeException(): void
     {
@@ -103,8 +99,6 @@ class SearchServiceTest extends TestCase
 
     /**
      * Test a failure to resolve using a command object.
-     *
-     * @return void
      */
     public function testFailedResolveWithCommand(): void
     {

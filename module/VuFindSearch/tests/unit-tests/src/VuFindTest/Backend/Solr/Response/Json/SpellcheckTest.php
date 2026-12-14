@@ -45,8 +45,6 @@ class SpellcheckTest extends TestCase
 {
     /**
      * Test merge.
-     *
-     * @return void
      */
     public function testMerge(): void
     {
@@ -88,8 +86,6 @@ class SpellcheckTest extends TestCase
 
     /**
      * Test double merge.
-     *
-     * @return void
      */
     public function testDoubleMerge(): void
     {
@@ -105,8 +101,6 @@ class SpellcheckTest extends TestCase
 
     /**
      * Test exact duplication.
-     *
-     * @return void
      */
     public function testExactDuplication(): void
     {
@@ -118,8 +112,6 @@ class SpellcheckTest extends TestCase
 
     /**
      * Test getQuery().
-     *
-     * @return void
      */
     public function testGetQuery(): void
     {

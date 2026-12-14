@@ -45,8 +45,6 @@ class RecordCollectionFactoryTest extends TestCase
 {
     /**
      * Test that the factory creates a collection.
-     *
-     * @return void
      */
     public function testFactory(): void
     {
@@ -58,8 +56,6 @@ class RecordCollectionFactoryTest extends TestCase
 
     /**
      * Test invalid input.
-     *
-     * @return void
      */
     public function testInvalidInput(): void
     {

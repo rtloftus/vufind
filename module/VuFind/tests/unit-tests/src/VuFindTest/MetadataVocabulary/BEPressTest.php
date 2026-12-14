@@ -46,8 +46,6 @@ class BEPressTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test basic functionality of the class.
-     *
-     * @return void
      */
     public function testMappings(): void
     {

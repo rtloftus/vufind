@@ -56,8 +56,6 @@ class MailerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test that the factory configures the object correctly.
-     *
-     * @return void
      */
     public function testFactoryConfiguration(): void
     {
@@ -94,8 +92,6 @@ class MailerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test sending an email.
-     *
-     * @return void
      */
     public function testSend(): void
     {
@@ -111,8 +107,6 @@ class MailerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test sending an email using an address object for the From field.
-     *
-     * @return void
      */
     public function testSendWithAddressObjectInSender(): void
     {
@@ -129,8 +123,6 @@ class MailerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test sending an email using an address object for the To field.
-     *
-     * @return void
      */
     public function testSendWithAddressObjectInRecipient(): void
     {
@@ -147,8 +139,6 @@ class MailerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test sending an email using an address list for the To field.
-     *
-     * @return void
      */
     public function testSendWithAddressListInRecipient(): void
     {
@@ -167,8 +157,6 @@ class MailerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test sending an email using a from address override.
-     *
-     * @return void
      */
     public function testSendWithFromOverride(): void
     {
@@ -187,8 +175,6 @@ class MailerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test sending an email using an explicitly set reply-to address.
-     *
-     * @return void
      */
     public function testSendWithReplyTo(): void
     {
@@ -207,8 +193,6 @@ class MailerTest extends \PHPUnit\Framework\TestCase
     /**
      * Test sending an email using a from address override
      * and an explicitly set reply-to address.
-     *
-     * @return void
      */
     public function testSendWithFromOverrideAndReplyTo(): void
     {
@@ -228,8 +212,6 @@ class MailerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test sending an email with subject in the body.
-     *
-     * @return void
      */
     public function testSendWithSubjectInBody(): void
     {
@@ -254,8 +236,6 @@ class MailerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test sending an email with subject not allowed in the body.
-     *
-     * @return void
      */
     public function testSendWithSubjectNotAllowedInBody(): void
     {
@@ -286,8 +266,6 @@ class MailerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test bad to address.
-     *
-     * @return void
      */
     public function testBadTo(): void
     {
@@ -301,8 +279,6 @@ class MailerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test bad reply-to address.
-     *
-     * @return void
      */
     public function testBadReplyTo(): void
     {
@@ -323,8 +299,6 @@ class MailerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test empty to address.
-     *
-     * @return void
      */
     public function testEmptyTo(): void
     {
@@ -338,8 +312,6 @@ class MailerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test that we only accept one recipient by default.
-     *
-     * @return void
      */
     public function testTooManyRecipients(): void
     {
@@ -353,8 +325,6 @@ class MailerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test bad from address.
-     *
-     * @return void
      */
     public function testBadFrom(): void
     {
@@ -368,8 +338,6 @@ class MailerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test transport exception.
-     *
-     * @return void
      */
     public function testTransportException(): void
     {
@@ -384,8 +352,6 @@ class MailerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test unknown exception.
-     *
-     * @return void
      */
     public function testUnknownException(): void
     {
@@ -410,8 +376,6 @@ class MailerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test sendLink.
-     *
-     * @return void
      */
     #[\PHPMD\Attribute\SuppressWarnings(\PHPMD\Rule\UnusedFormalParameter::class)]
     public function testSendLink(): void
@@ -453,8 +417,6 @@ class MailerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test sendRecord.
-     *
-     * @return void
      */
     public function testSendRecord(): void
     {
@@ -495,7 +457,6 @@ class MailerTest extends \PHPUnit\Framework\TestCase
     /**
      * Test sending an email using with text part and html part and multipart content type.
      *
-     * @return void
      * @throws \VuFind\Exception\Mail
      */
     public function testSendMimeMessageWithMultipartAlternativeContentType(): void

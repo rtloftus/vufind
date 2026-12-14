@@ -58,8 +58,6 @@ abstract class AbstractMultiDriverTestCase extends \PHPUnit\Framework\TestCase
 
     /**
      * Test that the driver can be properly initialized.
-     *
-     * @return void
      */
     public function testInitialization(): void
     {
@@ -70,8 +68,6 @@ abstract class AbstractMultiDriverTestCase extends \PHPUnit\Framework\TestCase
 
     /**
      * Test that driver complains about missing configuration.
-     *
-     * @return void
      */
     public function testMissingConfiguration(): void
     {
@@ -88,8 +84,6 @@ abstract class AbstractMultiDriverTestCase extends \PHPUnit\Framework\TestCase
     /**
      * Test that driver handles ILS driver configuration loading properly when
      * drivers_config_path is not defined.
-     *
-     * @return void
      */
     public function testILSConfigurationPathWithoutDriverConfigPath(): void
     {
@@ -113,8 +107,6 @@ abstract class AbstractMultiDriverTestCase extends \PHPUnit\Framework\TestCase
     /**
      * Test that driver handles ILS driver configuration loading properly when
      * drivers_config_path is defined.
-     *
-     * @return void
      */
     public function testILSConfigurationPathWithDriverConfigPath(): void
     {
@@ -138,10 +130,8 @@ abstract class AbstractMultiDriverTestCase extends \PHPUnit\Framework\TestCase
 
     /**
      *  Tests that logging works correctly.
-     *
-     * @return array
      */
-    public function testLogging()
+    public function testLogging(): array
     {
         $testHandler = new \Monolog\Handler\TestHandler();
         $logger = new \Monolog\Logger('test', [$testHandler]);
@@ -166,8 +156,6 @@ abstract class AbstractMultiDriverTestCase extends \PHPUnit\Framework\TestCase
 
     /**
      * Test that MultiBackend can properly retrieve a new driver.
-     *
-     * @return void
      */
     public function testGetDriver(): void
     {
@@ -197,8 +185,6 @@ abstract class AbstractMultiDriverTestCase extends \PHPUnit\Framework\TestCase
 
     /**
      *  Tests that getDriverConfig works correctly.
-     *
-     * @return void
      */
     public function testGetDriverConfig(): void
     {

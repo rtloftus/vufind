@@ -92,8 +92,6 @@ class BlendedSearchTest extends \VuFindTest\Integration\MinkTestCase
 
     /**
      * Test disabled blended search.
-     *
-     * @return void
      */
     public function testDisabledSearch(): void
     {

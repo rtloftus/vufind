@@ -56,8 +56,6 @@ class LoaderTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test that failure to load even the baseline image causes an exception.
-     *
-     * @return void
      */
     public function testUtterFailure(): void
     {
@@ -76,8 +74,6 @@ class LoaderTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test that requesting a content type causes default data to load.
-     *
-     * @return void
      */
     public function testDefaultLoadingForContentType(): void
     {
@@ -90,8 +86,6 @@ class LoaderTest extends \PHPUnit\Framework\TestCase
      * Test that requesting an image causes default data to load.
      * (same as above test, but with assertions in different order to
      * force appropriate loading).
-     *
-     * @return void
      */
     public function testDefaultLoadingForImage(): void
     {
@@ -102,8 +96,6 @@ class LoaderTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test that requesting a content type causes configured default data to load.
-     *
-     * @return void
      */
     public function testConfiguredDefaultLoadingForContentType(): void
     {
@@ -117,8 +109,6 @@ class LoaderTest extends \PHPUnit\Framework\TestCase
      * Test that requesting an image causes configured default data to load.
      * (same as above test, but with assertions in different order to
      * force appropriate loading).
-     *
-     * @return void
      */
     public function testConfiguredDefaultLoadingForImage(): void
     {
@@ -130,8 +120,6 @@ class LoaderTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test missing user-specified fail image.
-     *
-     * @return void
      */
     public function testMissingUserSpecifiedFailImage(): void
     {
@@ -147,8 +135,6 @@ class LoaderTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test illegal file extension.
-     *
-     * @return void
      */
     public function testFailImageIllegalExtension(): void
     {

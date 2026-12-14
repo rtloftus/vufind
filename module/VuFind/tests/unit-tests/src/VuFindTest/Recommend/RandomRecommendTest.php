@@ -67,8 +67,6 @@ class RandomRecommendTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test settings.
-     *
-     * @return void
      */
     public function testCanSetSettings(): void
     {
@@ -103,8 +101,6 @@ class RandomRecommendTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test default settings.
-     *
-     * @return void
      */
     public function testDefaultSettings(): void
     {
@@ -138,8 +134,6 @@ class RandomRecommendTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test initialisation.
-     *
-     * @return void
      */
     public function testCanInitialise(): void
     {
@@ -177,8 +171,6 @@ class RandomRecommendTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test initialisation.
-     *
-     * @return void
      */
     public function testCanInitialiseInDisregardMode(): void
     {
@@ -268,8 +260,6 @@ class RandomRecommendTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test minimum result limit feature.
-     *
-     * @return void
      */
     public function testWillReturnEmptyForMinimumResultLimit(): void
     {
@@ -280,8 +270,6 @@ class RandomRecommendTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test results coming back.
-     *
-     * @return void
      */
     public function testWillReturnResults(): void
     {
@@ -292,8 +280,6 @@ class RandomRecommendTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test displaymode.
-     *
-     * @return void
      */
     public function testCanSetDisplayMode(): void
     {

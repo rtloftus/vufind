@@ -77,8 +77,6 @@ class ThemeCompilerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test the compiler.
-     *
-     * @return void
      */
     public function testStandardCompilation(): void
     {
@@ -131,8 +129,6 @@ class ThemeCompilerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test the compiler with a mixin.
-     *
-     * @return void
      */
     public function testStandardCompilationWithMixin(): void
     {
@@ -191,8 +187,6 @@ class ThemeCompilerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test overwrite protection.
-     *
-     * @return void
      */
     public function testOverwriteProtection(): void
     {

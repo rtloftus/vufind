@@ -74,8 +74,6 @@ class UserTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test single option with matching string.
-     *
-     * @return void
      */
     public function testGetPermissions(): void
     {
@@ -94,8 +92,6 @@ class UserTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test an invalid configuration.
-     *
-     * @return void
      */
     public function testBadConfig(): void
     {

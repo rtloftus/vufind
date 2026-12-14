@@ -212,7 +212,7 @@ class CombinedController extends AbstractSearch implements \Psr\Log\LoggerAwareI
                 : $this->forwardTo($controller, $action);
 
             // Special case: include appropriate "powered by" message:
-            if (strtolower($searchClassId) == 'summon') {
+            if (strtolower($searchClassId) === 'summon') {
                 $this->layout()->poweredBy = 'Powered by Summon™ from Serials '
                     . 'Solutions, a division of ProQuest.';
             }
@@ -348,8 +348,6 @@ class CombinedController extends AbstractSearch implements \Psr\Log\LoggerAwareI
      * Normalize a field:value filter string so that quoted and unquoted values compare equal.
      *
      * @param string $filter Filter string
-     *
-     * @return string
      */
     protected function normalizeHiddenFilter(string $filter): string
     {
@@ -366,8 +364,6 @@ class CombinedController extends AbstractSearch implements \Psr\Log\LoggerAwareI
      *
      * @param string   $searchClassId Search class ID (without filter suffix)
      * @param string[] $hiddenFilters Hidden filters submitted with the search
-     *
-     * @return bool
      */
     protected function hiddenFiltersMatchCombinedTarget(string $searchClassId, array $hiddenFilters): bool
     {

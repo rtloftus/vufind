@@ -47,8 +47,6 @@ class OptimizeDocumentTest extends TestCase
 {
     /**
      * Test creation of XML document.
-     *
-     * @return void
      */
     public function testAsXML(): void
     {
@@ -66,8 +64,6 @@ class OptimizeDocumentTest extends TestCase
 
     /**
      * Test creation of XML document with WaitSearcher.
-     *
-     * @return void
      */
     public function testAsXMLWithWaitSearcher(): void
     {

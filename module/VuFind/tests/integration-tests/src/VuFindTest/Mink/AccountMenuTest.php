@@ -146,8 +146,6 @@ final class AccountMenuTest extends \VuFindTest\Integration\MinkTestCase
      * @param bool $ajax                Enable account ajax?
      * @param bool $dropdown            Enable navbar dropdown menu?
      * @param int  $expectedStatusCount How many instances of status badge to expect
-     *
-     * @return void
      */
     #[\PHPUnit\Framework\Attributes\DataProvider('menuConfigurationProvider')]
     public function testMenuConfiguration(bool $ajax, bool $dropdown, int $expectedStatusCount): void
@@ -181,8 +179,6 @@ final class AccountMenuTest extends \VuFindTest\Integration\MinkTestCase
     /**
      * Set some values and delete them to test VuFind.account.clearCache
      * with parameters.
-     *
-     * @return void
      */
     public function testIndividualCacheClearing(): void
     {
@@ -203,8 +199,6 @@ final class AccountMenuTest extends \VuFindTest\Integration\MinkTestCase
     /**
      * Set some values and delete them to test VuFind.account.clearCache
      * without parameters.
-     *
-     * @return void
      */
     public function testGlobalCacheClearing(): void
     {

@@ -267,8 +267,6 @@ class WorldCat2Test extends \PHPUnit\Framework\TestCase
      * @param mixed   $expected Expected return value
      * @param ?string $fixture  Fixture to use (null for empty data)
      * @param array   $config   Configuration to apply
-     *
-     * @return void
      */
     #[\PHPUnit\Framework\Attributes\DataProvider('methodTests')]
     public function testMethod(string $method, $expected, ?string $fixture = null, array $config = []): void

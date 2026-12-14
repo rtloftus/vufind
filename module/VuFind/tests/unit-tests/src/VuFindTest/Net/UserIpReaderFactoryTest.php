@@ -98,8 +98,6 @@ class UserIpReaderFactoryTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test the factory's defaults.
-     *
-     * @return void
      */
     public function testDefaults(): void
     {
@@ -114,8 +112,6 @@ class UserIpReaderFactoryTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test non-default values, with a single filtered IP.
-     *
-     * @return void
      */
     public function testNonDefaultsWithSingleFilteredIP(): void
     {
@@ -137,8 +133,6 @@ class UserIpReaderFactoryTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test non-default values, with multiple filtered IPs.
-     *
-     * @return void
      */
     public function testNonDefaultsWithMultipleFilteredIPs(): void
     {

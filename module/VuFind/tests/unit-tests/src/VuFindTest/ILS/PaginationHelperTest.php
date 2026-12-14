@@ -44,8 +44,6 @@ class PaginationHelperTest extends \PHPUnit\Framework\TestCase
 {
     /**
      * Test options supporting pagination.
-     *
-     * @return void
      */
     public function testPaginationSupported(): void
     {
@@ -151,8 +149,6 @@ class PaginationHelperTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test options not supporting pagination.
-     *
-     * @return void
      */
     public function testPaginationNotSupported(): void
     {

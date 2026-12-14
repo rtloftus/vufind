@@ -47,8 +47,6 @@ class RecordCollectionTest extends TestCase
 {
     /**
      * Test that the object returns appropriate defaults for missing elements.
-     *
-     * @return void
      */
     public function testDefaults(): void
     {
@@ -66,8 +64,6 @@ class RecordCollectionTest extends TestCase
     /**
      * Test that the object returns appropriate defaults when given a null response
      * element.
-     *
-     * @return void
      */
     public function testDefaultsWithNullResponse(): void
     {
@@ -84,8 +80,6 @@ class RecordCollectionTest extends TestCase
 
     /**
      * Test that the object handles offsets properly.
-     *
-     * @return void
      */
     public function testOffsets(): void
     {
@@ -105,8 +99,6 @@ class RecordCollectionTest extends TestCase
 
     /**
      * Test spelling query retrieval.
-     *
-     * @return void
      */
     public function testSpellingQuery(): void
     {
@@ -127,8 +119,6 @@ class RecordCollectionTest extends TestCase
 
     /**
      * Test spelling suggestion retrieval.
-     *
-     * @return void
      */
     public function testSpellingSuggestions(): void
     {
@@ -165,8 +155,6 @@ class RecordCollectionTest extends TestCase
 
     /**
      * Test the replace method.
-     *
-     * @return void
      */
     public function testReplace(): void
     {
@@ -185,8 +173,6 @@ class RecordCollectionTest extends TestCase
 
     /**
      * Test the shuffle method.
-     *
-     * @return void
      */
     public function testShuffle(): void
     {
@@ -212,8 +198,6 @@ class RecordCollectionTest extends TestCase
 
     /**
      * Test that the object handles offsets properly.
-     *
-     * @return void
      */
     public function testAdd(): void
     {
@@ -236,8 +220,6 @@ class RecordCollectionTest extends TestCase
 
     /**
      * Test facet methods.
-     *
-     * @return void
      */
     public function testFacets(): void
     {

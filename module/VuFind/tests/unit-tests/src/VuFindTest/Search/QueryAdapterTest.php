@@ -63,8 +63,6 @@ class QueryAdapterTest extends \PHPUnit\Framework\TestCase
      *
      * @param string $type   Search type
      * @param bool   $legacy Whether to test legacy version deminification
-     *
-     * @return void
      */
     #[\PHPUnit\Framework\Attributes\DataProvider('conversionsProvider')]
     public function testConversions(string $type, bool $legacy): void
@@ -93,8 +91,6 @@ class QueryAdapterTest extends \PHPUnit\Framework\TestCase
      * query contain an operator. (We want to be sure that in cases where the first
      * part of the query has no operator associated with it, a blank value is filled
      * in as a placeholder.
-     *
-     * @return void
      */
     public function testOperatorDefinedEverywhere(): void
     {
@@ -120,8 +116,6 @@ class QueryAdapterTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test building an advanced query from a request.
-     *
-     * @return void
      */
     public function testAdvancedRequest(): void
     {
@@ -132,8 +126,6 @@ class QueryAdapterTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test building an advanced query from an empty request.
-     *
-     * @return void
      */
     public function testEmptyRequest(): void
     {
@@ -142,8 +134,6 @@ class QueryAdapterTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test display capabilities.
-     *
-     * @return void
      */
     public function testDisplay(): void
     {

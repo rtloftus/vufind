@@ -110,8 +110,6 @@ class ConditionalFilterListenerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test attaching listener.
-     *
-     * @return void
      */
     public function testAttach(): void
     {
@@ -128,8 +126,6 @@ class ConditionalFilterListenerTest extends \PHPUnit\Framework\TestCase
     /**
      * Test the listener without setting an authorization service.
      * This should return an empty array.
-     *
-     * @return void
      */
     public function testConditionalFilterWithoutAuthorizationService(): void
     {
@@ -147,8 +143,6 @@ class ConditionalFilterListenerTest extends \PHPUnit\Framework\TestCase
      * Test the listener without setting an authorization service,
      * but with fq-parameters.
      * This should not touch the parameters.
-     *
-     * @return void
      */
     public function testConditionalFilterWithoutAuthorizationServiceWithParams(): void
     {
@@ -172,8 +166,6 @@ class ConditionalFilterListenerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test the listener with an empty conditional filter config.
-     *
-     * @return void
      */
     public function testConditionalFilterEmptyConfig(): void
     {
@@ -192,8 +184,6 @@ class ConditionalFilterListenerTest extends \PHPUnit\Framework\TestCase
     /**
      * Test the listener with an empty conditional filter config,
      * but with given fq parameters.
-     *
-     * @return void
      */
     public function testConditionalFilterEmptyConfigWithFQ(): void
     {
@@ -220,8 +210,6 @@ class ConditionalFilterListenerTest extends \PHPUnit\Framework\TestCase
     /**
      * Test the listener without preset fq parameters
      * if the conditional filter is granted.
-     *
-     * @return void
      */
     public function testConditionalFilter(): void
     {
@@ -252,8 +240,6 @@ class ConditionalFilterListenerTest extends \PHPUnit\Framework\TestCase
     /**
      * Test the listener without preset fq parameters
      * if the conditional filter is not granted.
-     *
-     * @return void
      */
     public function testNegativeConditionalFilter(): void
     {
@@ -275,8 +261,6 @@ class ConditionalFilterListenerTest extends \PHPUnit\Framework\TestCase
     /**
      * Test the listener with preset fq-parameters
      * if the conditional filter is not granted.
-     *
-     * @return void
      */
     public function testNegativeConditionalFilterWithFQ(): void
     {
@@ -308,8 +292,6 @@ class ConditionalFilterListenerTest extends \PHPUnit\Framework\TestCase
     /**
      * Test the listener with preset fq-parameters
      * if the conditional filter is granted.
-     *
-     * @return void
      */
     public function testConditionalFilterWithFQ(): void
     {

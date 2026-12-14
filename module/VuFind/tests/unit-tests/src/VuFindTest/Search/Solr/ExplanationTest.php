@@ -426,8 +426,6 @@ class ExplanationTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test basic Explanation attributes.
-     *
-     * @return void
      */
     public function testExplainParams(): void
     {
@@ -465,8 +463,6 @@ class ExplanationTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test the explanation array.
-     *
-     * @return void
      */
     public function testExplanationArray(): void
     {
@@ -507,8 +503,6 @@ class ExplanationTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test rest length with minPercent.
-     *
-     * @return void
      */
     public function testMinPercent(): void
     {
@@ -546,8 +540,6 @@ class ExplanationTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test rest length with maxFields.
-     *
-     * @return void
      */
     public function testMaxFields(): void
     {
@@ -584,8 +576,6 @@ class ExplanationTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test escaping brackets.
-     *
-     * @return void
      */
     public function testEscapingBrackets(): void
     {
@@ -619,8 +609,6 @@ class ExplanationTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test without boost.
-     *
-     * @return void
      */
     public function testNoBoost(): void
     {
@@ -649,8 +637,6 @@ class ExplanationTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test boost.
-     *
-     * @return void
      */
     public function testBoost(): void
     {
@@ -684,8 +670,6 @@ class ExplanationTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test coord.
-     *
-     * @return void
      */
     public function testCoord(): void
     {
@@ -715,8 +699,6 @@ class ExplanationTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test when explainOther ins empty (recordId is not in Solr index).
-     *
-     * @return void
      */
     public function testNoExplainOther(): void
     {
@@ -745,8 +727,6 @@ class ExplanationTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test when explainOther has no matching clause.
-     *
-     * @return void
      */
     public function testNoMatchingClause(): void
     {

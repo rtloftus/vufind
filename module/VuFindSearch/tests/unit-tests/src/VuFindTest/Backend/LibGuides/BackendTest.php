@@ -55,8 +55,6 @@ class BackendTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test retrieving a record (not supported).
-     *
-     * @return void
      */
     public function testRetrieve(): void
     {
@@ -70,8 +68,6 @@ class BackendTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test performing a search.
-     *
-     * @return void
      */
     public function testSearch(): void
     {
@@ -97,8 +93,6 @@ class BackendTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test setting a query builder.
-     *
-     * @return void
      */
     public function testSetQueryBuilder(): void
     {
@@ -110,8 +104,6 @@ class BackendTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test generation of a default query builder.
-     *
-     * @return void
      */
     public function testDefaultQueryBuilder(): void
     {
@@ -121,8 +113,6 @@ class BackendTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test setting a custom record collection factory.
-     *
-     * @return void
      */
     public function testConstructorSetters(): void
     {
@@ -135,8 +125,6 @@ class BackendTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test construction of default record collection factory.
-     *
-     * @return void
      */
     public function testDefaultRecordCollectionFactory(): void
     {
@@ -146,8 +134,6 @@ class BackendTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test search exception handling.
-     *
-     * @return void
      */
     public function testSearchWrapsLibGuidesException(): void
     {
@@ -163,8 +149,6 @@ class BackendTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test merged param bag.
-     *
-     * @return void
      */
     public function testMergedParamBag(): void
     {
@@ -181,8 +165,6 @@ class BackendTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test default search failover.
-     *
-     * @return void
      */
     public function testSearchFallback(): void
     {

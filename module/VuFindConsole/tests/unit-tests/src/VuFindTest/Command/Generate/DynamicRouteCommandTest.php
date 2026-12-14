@@ -50,8 +50,6 @@ class DynamicRouteCommandTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test that missing parameters yield an error message.
-     *
-     * @return void
      */
     public function testWithoutParameters(): void
     {
@@ -72,8 +70,6 @@ class DynamicRouteCommandTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test the simplest possible success case.
-     *
-     * @return void
      */
     public function testSuccessWithMinimalParameters(): void
     {

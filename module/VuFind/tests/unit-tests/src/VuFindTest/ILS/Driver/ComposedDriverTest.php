@@ -49,8 +49,6 @@ class ComposedDriverTest extends AbstractMultiDriverTestCase
 {
     /**
      * Test that driver handles missing main ILS driver configuration properly.
-     *
-     * @return void
      */
     public function testMissingILSConfiguration(): void
     {
@@ -69,8 +67,6 @@ class ComposedDriverTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method with defaultCall and only main driver.
-     *
-     * @return void
      */
     public function testDefaultCallSingleMainDriver(): void
     {
@@ -115,8 +111,6 @@ class ComposedDriverTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method with defaultCall and multiple drivers but using base main_driver.
-     *
-     * @return void
      */
     public function testDefaultCallBaseMainDriver(): void
     {
@@ -166,8 +160,6 @@ class ComposedDriverTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method with defaultCall and multiple drivers and overwritten main_driver.
-     *
-     * @return void
      */
     public function testDefaultCallOverwrittenMainDriver(): void
     {
@@ -219,8 +211,6 @@ class ComposedDriverTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method with mergeSingleArrayResults and base main driver without support.
-     *
-     * @return void
      */
     public function testMergeSingleArrayResultsBaseMainDriverWithoutSupport(): void
     {
@@ -270,8 +260,6 @@ class ComposedDriverTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method with mergeSingleArrayResults and base main driver with support.
-     *
-     * @return void
      */
     public function testMergeSingleArrayResultsBaseMainDriverWithSupport(): void
     {
@@ -330,8 +318,6 @@ class ComposedDriverTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method with mergeSingleArrayResults and overwritten main driver without support.
-     *
-     * @return void
      */
     public function testMergeSingleArrayResultsOverwrittenMainDriverWithoutSupport(): void
     {
@@ -382,8 +368,6 @@ class ComposedDriverTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method with mergeSingleArrayResults and overwritten main driver with support.
-     *
-     * @return void
      */
     public function testMergeSingleArrayResultsOverwrittenMainDriverWithSupport(): void
     {
@@ -443,8 +427,6 @@ class ComposedDriverTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method with combineArraysOfAssociativeArrays and only base main driver.
-     *
-     * @return void
      */
     public function testCombineArraysOfAssociativeArraysBaseMainDriverNoSupportNoSubfields(): void
     {
@@ -483,8 +465,6 @@ class ComposedDriverTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method with combineArraysOfAssociativeArrays and only base main driver with results in subfields.
-     *
-     * @return void
      */
     public function testCombineArraysOfAssociativeArraysBaseMainDriverNoSupportWithSubfields(): void
     {
@@ -530,8 +510,6 @@ class ComposedDriverTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method with combineArraysOfAssociativeArrays and overwritten main driver with results in subfields.
-     *
-     * @return void
      */
     public function testCombineArraysOfAssociativeArraysOverwrittenMainDriverNoSupportNoSubfields(): void
     {
@@ -572,8 +550,6 @@ class ComposedDriverTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method with combineArraysOfAssociativeArrays and overwritten main driver with support drivers.
-     *
-     * @return void
      */
     public function testCombineArraysOfAssociativeArraysOverwrittenMainDriverNoSupportWithSubfields(): void
     {
@@ -622,8 +598,6 @@ class ComposedDriverTest extends AbstractMultiDriverTestCase
     /**
      * Testing method with combineArraysOfAssociativeArrays and base main driver and
      * with support drivers.
-     *
-     * @return void
      */
     public function testCombineArraysOfAssociativeArraysBaseMainDriverWithSupportNoSubfields(): void
     {
@@ -748,8 +722,6 @@ class ComposedDriverTest extends AbstractMultiDriverTestCase
     /**
      * Testing method with combineArraysOfAssociativeArrays and base main driver with results in subfields and
      * with support drivers.
-     *
-     * @return void
      */
     public function testCombineArraysOfAssociativeArraysBaseMainDriverWithSupportWithSubfields(): void
     {
@@ -883,8 +855,6 @@ class ComposedDriverTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method with combineArraysOfAssociativeArrays and overwritten main driver with support drivers.
-     *
-     * @return void
      */
     public function testCombineArraysOfAssociativeArraysOverwrittenMainDriverWithSupportNoSubfields(): void
     {
@@ -1010,8 +980,6 @@ class ComposedDriverTest extends AbstractMultiDriverTestCase
     /**
      * Testing method with combineArraysOfAssociativeArrays and overwritten main driver with results in subfields and
      * with support drivers.
-     *
-     * @return void
      */
     public function testCombineArraysOfAssociativeArraysOverwrittenMainDriverWithSupportWithSubfields(): void
     {
@@ -1147,8 +1115,6 @@ class ComposedDriverTest extends AbstractMultiDriverTestCase
     /**
      * Testing method with combineArraysOfAssociativeArrays and overwritten main driver without optional result
      * subfields.
-     *
-     * @return void
      */
     public function testCombineArraysOfAssociativeArraysOverwrittenMainDriverWithoutOptionResultSubfields(): void
     {
@@ -1224,8 +1190,6 @@ class ComposedDriverTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method with combineMultipleArraysOfAssociativeArrays and base main driver without support.
-     *
-     * @return void
      */
     public function testCombineMultipleArraysOfAssociativeArraysBaseMainDriverWithoutSupport(): void
     {
@@ -1315,8 +1279,6 @@ class ComposedDriverTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method with combineMultipleArraysOfAssociativeArrays and base main driver with support.
-     *
-     * @return void
      */
     public function testCombineMultipleArraysOfAssociativeArraysBaseMainDriverWithSupport(): void
     {
@@ -1447,8 +1409,6 @@ class ComposedDriverTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method with combineMultipleArraysOfAssociativeArrays and overwritten main driver without support.
-     *
-     * @return void
      */
     public function testCombineMultipleArraysOfAssociativeArraysOverwrittenMainDriverWithoutSupport(): void
     {
@@ -1540,8 +1500,6 @@ class ComposedDriverTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method with combineMultipleArraysOfAssociativeArrays and overwritten main driver with support.
-     *
-     * @return void
      */
     public function testeCombineMultipleArraysOfAssociativeArraysOverwrittenMainDriverWithSupport(): void
     {

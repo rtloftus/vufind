@@ -71,8 +71,6 @@ class RediTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test.
-     *
-     * @return void
      */
     public function testParseLinks(): void
     {

@@ -45,8 +45,6 @@ class RejectAllTest extends \PHPUnit\Framework\TestCase
 {
     /**
      * Test that using reserve() throws an exception.
-     *
-     * @return void
      */
     public function testReserve(): void
     {
@@ -57,8 +55,6 @@ class RejectAllTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test that using consume() returns an empty limit.
-     *
-     * @return void
      */
     public function testConsume(): void
     {

@@ -1070,8 +1070,6 @@ class SearchFacetsTest extends \VuFindTest\Integration\MinkTestCase
 
     /**
      * Test disabled "always display reset filters" configurable behavior.
-     *
-     * @return void
      */
     public function testDisabledResetFiltersBehavior(): void
     {
@@ -1093,8 +1091,6 @@ class SearchFacetsTest extends \VuFindTest\Integration\MinkTestCase
 
     /**
      * Test enabled "always display reset filters" configurable behavior.
-     *
-     * @return void
      */
     public function testEnabledResetFiltersBehavior(): void
     {

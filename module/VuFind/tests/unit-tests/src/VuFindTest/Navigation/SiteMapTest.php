@@ -46,8 +46,6 @@ class SiteMapTest extends AbstractSectionTestCase
     /**
      * Test that the default configuration file matches the default
      * configuration returned by the section class.
-     *
-     * @return void
      */
     public function testDefaultConfiguration(): void
     {
@@ -61,8 +59,6 @@ class SiteMapTest extends AbstractSectionTestCase
     /**
      * Test that the menu is the default menu if configuration is missing and
      * that the section key in the default configuration is working.
-     *
-     * @return void
      */
     public function testMissingConfigurationAndSectionKey(): void
     {
@@ -75,8 +71,6 @@ class SiteMapTest extends AbstractSectionTestCase
 
     /**
      * Test that a section key specifying a SiteMap plugin section is caught.
-     *
-     * @return void
      */
     public function testSectionKeySpecifyingSiteMap(): void
     {
@@ -92,8 +86,6 @@ class SiteMapTest extends AbstractSectionTestCase
 
     /**
      * Test that clashing group keys are caught when section key is used.
-     *
-     * @return void
      */
     public function testClashingGroupKeysFromUsingSectionKey(): void
     {

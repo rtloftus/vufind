@@ -72,8 +72,6 @@ class BasicSearchTest extends \VuFindTest\Integration\MinkTestCase
 
     /**
      * Test that an out-of-bounds page number redirects to an in-bounds page.
-     *
-     * @return void
      */
     public function testOutOfBoundsPage(): void
     {
@@ -90,8 +88,6 @@ class BasicSearchTest extends \VuFindTest\Integration\MinkTestCase
 
     /**
      * Test that loading an out-of-bounds page with JS results in an in-bounds page.
-     *
-     * @return void
      */
     public function testOutOfBoundsPageWithJS(): void
     {

@@ -45,8 +45,6 @@ class LanguageHelperTest extends \PHPUnit\Framework\TestCase
 {
     /**
      * Test language mappings.
-     *
-     * @return void
      */
     public function testGetLangName(): void
     {
@@ -65,8 +63,6 @@ class LanguageHelperTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test language comparison.
-     *
-     * @return void
      */
     public function testComparison(): void
     {

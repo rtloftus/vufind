@@ -46,8 +46,6 @@ class ThemeInjectTemplateListenerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test prefix stripping.
-     *
-     * @return void
      */
     public function testPrefixStripping(): void
     {
@@ -66,8 +64,6 @@ class ThemeInjectTemplateListenerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test camelcase handling.
-     *
-     * @return void
      */
     public function testCamelCaseToLowerCase(): void
     {

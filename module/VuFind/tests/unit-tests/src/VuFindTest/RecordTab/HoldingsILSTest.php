@@ -70,8 +70,6 @@ class HoldingsILSTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getUniqueCallNumbers.
-     *
-     * @return void
      */
     public function testGetUniqueCallNumbers(): void
     {
@@ -116,8 +114,6 @@ class HoldingsILSTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test isVisible true, when driver supports holdings tab.
-     *
-     * @return void
      */
     public function testIsVisibleTrue(): void
     {
@@ -137,8 +133,6 @@ class HoldingsILSTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test isVisible false, when driver doesn't support holdings tab.
-     *
-     * @return void
      */
     public function testIsVisibleFalse(): void
     {

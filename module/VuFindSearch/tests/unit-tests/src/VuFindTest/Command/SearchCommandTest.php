@@ -72,8 +72,6 @@ class SearchCommandTest extends TestCase
 
     /**
      * Test setter and getter of Search query.
-     *
-     * @return void
      */
     public function testSearchQuery(): void
     {
@@ -87,8 +85,6 @@ class SearchCommandTest extends TestCase
 
     /**
      * Test setter and getter of Search offset.
-     *
-     * @return void
      */
     public function testSearchOffset(): void
     {
@@ -100,8 +96,6 @@ class SearchCommandTest extends TestCase
 
     /**
      * Test setter and getter of Search limit.
-     *
-     * @return void
      */
     public function testSearchLimit(): void
     {
@@ -113,8 +107,6 @@ class SearchCommandTest extends TestCase
 
     /**
      * Test setter and getter of Search Parameters.
-     *
-     * @return void
      */
     public function testSearchParameters(): void
     {
@@ -130,8 +122,6 @@ class SearchCommandTest extends TestCase
 
     /**
      * Test setter and getter of command context.
-     *
-     * @return void
      */
     public function testCommandContext(): void
     {
@@ -143,8 +133,6 @@ class SearchCommandTest extends TestCase
 
     /**
      * Test setter and getter of target backend identifier.
-     *
-     * @return void
      */
     public function testTargetBackendIdentifier(): void
     {

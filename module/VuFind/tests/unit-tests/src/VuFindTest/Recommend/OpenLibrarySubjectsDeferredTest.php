@@ -44,8 +44,6 @@ class OpenLibrarySubjectsDeferredTest extends \VuFindTest\Unit\RecommendDeferred
 {
     /**
      * Test standard operation.
-     *
-     * @return void
      */
     public function testStandardOperation(): void
     {

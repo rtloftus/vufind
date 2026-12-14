@@ -48,8 +48,6 @@ class PluginCommandTest extends \PHPUnit\Framework\TestCase
 {
     /**
      * Test that missing parameters yield an error message.
-     *
-     * @return void
      */
     public function testWithoutParameters(): void
     {
@@ -69,8 +67,6 @@ class PluginCommandTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test the simplest possible success case.
-     *
-     * @return void
      */
     public function testSuccessWithMinimalParameters(): void
     {
@@ -94,8 +90,6 @@ class PluginCommandTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test the factory parameter.
-     *
-     * @return void
      */
     public function testSuccessWithFactoryParameter(): void
     {
@@ -121,8 +115,6 @@ class PluginCommandTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test exception handling.
-     *
-     * @return void
      */
     public function testError(): void
     {

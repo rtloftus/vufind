@@ -85,8 +85,6 @@ class RecommendTest extends \VuFindTest\Unit\AjaxHandlerTestCase
 
     /**
      * Test the AJAX handler's basic response.
-     *
-     * @return void
      */
     public function testResponse(): void
     {
@@ -96,7 +94,7 @@ class RecommendTest extends \VuFindTest\Unit\AjaxHandlerTestCase
         $this->container->set(Settings::class, $ss);
 
         // Set up recommend plugin manager:
-        $mockPlugin = $this->container->createMock(RecommendInterface::class);
+        $mockPlugin = $this->container->createStub(RecommendInterface::class);
         $rm = $this->container->createMock(PluginManager::class, ['get']);
         $rm->expects($this->once())->method('get')->with('foo')
             ->willReturn($mockPlugin);

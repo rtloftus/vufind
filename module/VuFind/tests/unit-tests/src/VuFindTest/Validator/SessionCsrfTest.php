@@ -45,8 +45,6 @@ class SessionCsrfTest extends \PHPUnit\Framework\TestCase
 {
     /**
      * Test counting behavior.
-     *
-     * @return void
      */
     public function testCounting(): void
     {
@@ -60,8 +58,6 @@ class SessionCsrfTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test trimming behavior.
-     *
-     * @return void
      */
     public function testTrimming(): void
     {

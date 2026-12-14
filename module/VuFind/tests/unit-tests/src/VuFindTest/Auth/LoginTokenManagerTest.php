@@ -55,8 +55,6 @@ class LoginTokenManagerTest extends \PHPUnit\Framework\TestCase
 {
     /**
      * Test login exception.
-     *
-     * @return void
      */
     public function testTokenLoginException(): void
     {
@@ -80,8 +78,6 @@ class LoginTokenManagerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test logging in with invalid token.
-     *
-     * @return void
      */
     public function testTokenLoginInvalidToken(): void
     {
@@ -106,8 +102,6 @@ class LoginTokenManagerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test failed login.
-     *
-     * @return void
      */
     public function testTokenLoginFail(): void
     {

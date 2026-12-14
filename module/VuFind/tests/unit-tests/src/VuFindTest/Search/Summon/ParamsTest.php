@@ -48,8 +48,6 @@ class ParamsTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test that checkbox filters are always visible (or not) as appropriate.
-     *
-     * @return void
      */
     public function testCheckboxVisibility(): void
     {

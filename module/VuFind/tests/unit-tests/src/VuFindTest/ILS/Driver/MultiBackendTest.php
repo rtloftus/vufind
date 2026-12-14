@@ -53,8 +53,6 @@ class MultiBackendTest extends AbstractMultiDriverTestCase
 {
     /**
      * Test that driver handles missing ILS driver configuration properly.
-     *
-     * @return void
      */
     public function testMissingILSConfiguration(): void
     {
@@ -89,8 +87,6 @@ class MultiBackendTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method for getSourceFromParams.
-     *
-     * @return void
      */
     public function testGetSourceFromParams(): void
     {
@@ -139,8 +135,6 @@ class MultiBackendTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method for addIdPrefixes.
-     *
-     * @return void
      */
     public function testAddIdPrefixes(): void
     {
@@ -223,8 +217,6 @@ class MultiBackendTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method for stripIdPrefixes.
-     *
-     * @return void
      */
     public function testStripIdPrefixes(): void
     {
@@ -306,8 +298,6 @@ class MultiBackendTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method for driverSupportsMethod.
-     *
-     * @return void
      */
     public function testDriverSupportsMethod(): void
     {
@@ -344,8 +334,6 @@ class MultiBackendTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method for getHolding.
-     *
-     * @return void
      */
     public function testGetHolding(): void
     {
@@ -404,8 +392,6 @@ class MultiBackendTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method for getPurchaseHistory.
-     *
-     * @return void
      */
     public function testGetPurchaseHistory(): void
     {
@@ -431,8 +417,6 @@ class MultiBackendTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method for getLoginDrivers.
-     *
-     * @return void
      */
     public function testGetLoginDrivers(): void
     {
@@ -444,8 +428,6 @@ class MultiBackendTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method for getDefaultLoginDriver.
-     *
-     * @return void
      */
     public function testGetDefaultLoginDriver(): void
     {
@@ -478,8 +460,6 @@ class MultiBackendTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method for getStatus.
-     *
-     * @return void
      */
     public function testGetStatus(): void
     {
@@ -523,8 +503,6 @@ class MultiBackendTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method for getStatuses.
-     *
-     * @return void
      */
     public function testGetStatuses(): void
     {
@@ -687,8 +665,6 @@ class MultiBackendTest extends AbstractMultiDriverTestCase
     /**
      * Test that MultiBackend can find and use the default ILS driver if parameters
      * don't include a detectable source id.
-     *
-     * @return void
      */
     public function testDefaultDriver(): void
     {
@@ -743,8 +719,6 @@ class MultiBackendTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method for getCourses without a default driver.
-     *
-     * @return void
      */
     public function testGetCoursesNoDefault(): void
     {
@@ -757,8 +731,6 @@ class MultiBackendTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method for getCourses with a default driver.
-     *
-     * @return void
      */
     public function testGetCourses(): void
     {
@@ -779,8 +751,6 @@ class MultiBackendTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method for getDepartments without a default driver.
-     *
-     * @return void
      */
     public function testGetDepartmentsNoDefault(): void
     {
@@ -793,8 +763,6 @@ class MultiBackendTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method for getDepartments.
-     *
-     * @return void
      */
     public function testGetDepartments(): void
     {
@@ -815,8 +783,6 @@ class MultiBackendTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method for getInstructors without a default driver.
-     *
-     * @return void
      */
     public function testGetInstructorsNoDefault(): void
     {
@@ -829,8 +795,6 @@ class MultiBackendTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method for getInstructors.
-     *
-     * @return void
      */
     public function testGetInstructors(): void
     {
@@ -851,8 +815,6 @@ class MultiBackendTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method for findReserves without a default driver.
-     *
-     * @return void
      */
     public function testFindReservesNoDefault(): void
     {
@@ -865,8 +827,6 @@ class MultiBackendTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method for findReserves.
-     *
-     * @return void
      */
     public function testFindReserves(): void
     {
@@ -906,8 +866,6 @@ class MultiBackendTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method for getMyProfile.
-     *
-     * @return void
      */
     public function testGetMyProfile(): void
     {
@@ -935,8 +893,6 @@ class MultiBackendTest extends AbstractMultiDriverTestCase
     /**
      * Test that MultiBackend can properly find a driver and pass
      * log in credentials to it.
-     *
-     * @return void
      */
     public function testPatronLogin(): void
     {
@@ -972,8 +928,6 @@ class MultiBackendTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method for getMyTransactions.
-     *
-     * @return void
      */
     public function testGetMyTransactions(): void
     {
@@ -1003,8 +957,6 @@ class MultiBackendTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method for getRenewDetails.
-     *
-     * @return void
      */
     public function testGetRenewDetails(): void
     {
@@ -1044,8 +996,6 @@ class MultiBackendTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method for renewMyItems.
-     *
-     * @return void
      */
     public function testRenewMyItems(): void
     {
@@ -1085,8 +1035,6 @@ class MultiBackendTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method for getMyFines.
-     *
-     * @return void
      */
     public function testGetMyFines(): void
     {
@@ -1114,8 +1062,6 @@ class MultiBackendTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method for getHoldLink.
-     *
-     * @return void
      */
     public function testGetHoldLink(): void
     {
@@ -1143,8 +1089,6 @@ class MultiBackendTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method for getMyHolds.
-     *
-     * @return void
      */
     public function testGetMyHolds(): void
     {
@@ -1172,8 +1116,6 @@ class MultiBackendTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method for getAccountBlocks.
-     *
-     * @return void
      */
     public function testGetAccountBlocks(): void
     {
@@ -1202,8 +1144,6 @@ class MultiBackendTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method for getRequestBlocks.
-     *
-     * @return void
      */
     public function testGetRequestBlocks(): void
     {
@@ -1232,8 +1172,6 @@ class MultiBackendTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method for getMyStorageRetrievalRequests.
-     *
-     * @return void
      */
     public function testGetMyStorageRetrievalRequests(): void
     {
@@ -1273,8 +1211,6 @@ class MultiBackendTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method for checkRequestIsValid.
-     *
-     * @return void
      */
     public function testCheckRequestIsValid(): void
     {
@@ -1359,8 +1295,6 @@ class MultiBackendTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method for checkStorageRetrievalRequestIsValid.
-     *
-     * @return void
      */
     public function testCheckStorageRetrievalRequestIsValid(): void
     {
@@ -1419,8 +1353,6 @@ class MultiBackendTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method for getPickUpLocations.
-     *
-     * @return void
      */
     public function testGetPickUpLocations(): void
     {
@@ -1467,8 +1399,6 @@ class MultiBackendTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method for getDefaultPickUpLocation.
-     *
-     * @return void
      */
     public function testGetDefaultPickUpLocation(): void
     {
@@ -1515,8 +1445,6 @@ class MultiBackendTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method for getRequestGroups.
-     *
-     * @return void
      */
     public function testGetRequestGroups(): void
     {
@@ -1563,8 +1491,6 @@ class MultiBackendTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method for getDefaultRequestGroup.
-     *
-     * @return void
      */
     public function testGetDefaultRequestGroup(): void
     {
@@ -1611,8 +1537,6 @@ class MultiBackendTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method for placeHold.
-     *
-     * @return void
      */
     public function testPlaceHold(): void
     {
@@ -1676,8 +1600,6 @@ class MultiBackendTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method for cancelHolds.
-     *
-     * @return void
      */
     public function testCancelHolds(): void
     {
@@ -1734,8 +1656,6 @@ class MultiBackendTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method for getCancelHoldDetails.
-     *
-     * @return void
      */
     public function testGetCancelHoldDetails(): void
     {
@@ -1776,8 +1696,6 @@ class MultiBackendTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method for placeStorageRetrievalRequest.
-     *
-     * @return void
      */
     public function testPlaceStorageRetrievalRequest(): void
     {
@@ -1841,8 +1759,6 @@ class MultiBackendTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method for cancelStorageRetrievalRequests.
-     *
-     * @return void
      */
     public function testCancelStorageRetrievalRequests(): void
     {
@@ -1899,8 +1815,6 @@ class MultiBackendTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method for getCancelStorageRetrievalRequestDetails.
-     *
-     * @return void
      */
     public function testGetCancelStorageRetrievalRequestDetails(): void
     {
@@ -1936,8 +1850,6 @@ class MultiBackendTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method for checkILLRequestIsValid.
-     *
-     * @return void
      */
     public function testCheckILLRequestIsValid(): void
     {
@@ -1993,8 +1905,6 @@ class MultiBackendTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method for getILLPickupLibraries.
-     *
-     * @return void
      */
     public function testGetILLPickupLibraries(): void
     {
@@ -2037,8 +1947,6 @@ class MultiBackendTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method for getILLPickupLocations.
-     *
-     * @return void
      */
     public function testGetILLPickupLocations(): void
     {
@@ -2085,8 +1993,6 @@ class MultiBackendTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method for placeILLRequest.
-     *
-     * @return void
      */
     public function testPlaceILLRequest(): void
     {
@@ -2146,8 +2052,6 @@ class MultiBackendTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method for getMyILLRequests.
-     *
-     * @return void
      */
     public function testGetMyILLRequests(): void
     {
@@ -2181,8 +2085,6 @@ class MultiBackendTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method for cancelILLRequests.
-     *
-     * @return void
      */
     public function testCancelILLRequests(): void
     {
@@ -2239,8 +2141,6 @@ class MultiBackendTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method for getCancelILLRequestDetails.
-     *
-     * @return void
      */
     public function testGetCancelILLRequestDetails(): void
     {
@@ -2276,8 +2176,6 @@ class MultiBackendTest extends AbstractMultiDriverTestCase
 
     /**
      * Testing method for getConfig.
-     *
-     * @return void
      */
     public function testGetConfig(): void
     {
@@ -2331,8 +2229,6 @@ class MultiBackendTest extends AbstractMultiDriverTestCase
     /**
      * Test that MultiBackend can properly tell whether or not
      * a driver is has contains a specified method.
-     *
-     * @return void
      */
     public function testSupportsMethod(): void
     {

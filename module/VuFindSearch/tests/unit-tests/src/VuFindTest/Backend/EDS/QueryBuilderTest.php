@@ -62,8 +62,6 @@ class QueryBuilderTest extends TestCase
 
     /**
      * Test special case for blank queries.
-     *
-     * @return void
      */
     public function testBlankSearch(): void
     {
@@ -87,8 +85,6 @@ class QueryBuilderTest extends TestCase
 
     /**
      * Test query parsing.
-     *
-     * @return void
      */
     public function testParsing(): void
     {

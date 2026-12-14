@@ -66,8 +66,6 @@ class BackendTest extends TestCase
 
     /**
      * Test retrieving a record.
-     *
-     * @return void
      */
     public function testRetrieve(): void
     {
@@ -89,8 +87,6 @@ class BackendTest extends TestCase
 
     /**
      * Test retrieving multiple records.
-     *
-     * @return void
      */
     public function testRetrieveBatch(): void
     {
@@ -121,8 +117,6 @@ class BackendTest extends TestCase
 
     /**
      * Test retrieve exception handling.
-     *
-     * @return void
      */
     public function testRetrieveWrapsSummonException(): void
     {
@@ -139,8 +133,6 @@ class BackendTest extends TestCase
 
     /**
      * Test performing a search.
-     *
-     * @return void
      */
     public function testSearch(): void
     {
@@ -174,8 +166,6 @@ class BackendTest extends TestCase
 
     /**
      * Test search exception handling.
-     *
-     * @return void
      */
     public function testSearchWrapsSummonException(): void
     {
@@ -192,8 +182,6 @@ class BackendTest extends TestCase
 
     /**
      * Test merged param bag.
-     *
-     * @return void
      */
     public function testMergedParamBag(): void
     {
@@ -210,8 +198,6 @@ class BackendTest extends TestCase
 
     /**
      * Test setting a custom record collection factory.
-     *
-     * @return void
      */
     public function testConstructorSetters(): void
     {
@@ -224,8 +210,6 @@ class BackendTest extends TestCase
 
     /**
      * Test setting a query builder.
-     *
-     * @return void
      */
     public function testSetQueryBuilder(): void
     {

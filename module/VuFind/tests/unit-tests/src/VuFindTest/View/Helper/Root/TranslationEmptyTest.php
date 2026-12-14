@@ -47,8 +47,6 @@ class TranslationEmptyTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test TranslationEmpty.
-     *
-     * @return void
      */
     public function testTranslationEmpty(): void
     {

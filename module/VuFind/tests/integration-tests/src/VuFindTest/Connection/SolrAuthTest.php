@@ -58,8 +58,6 @@ class SolrAuthTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Check that we can find a record in the authority core.
-     *
-     * @return void
      */
     public function testSimpleSearch(): void
     {

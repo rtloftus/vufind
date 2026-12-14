@@ -47,8 +47,6 @@ class SolrTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test that configuration is parsed correctly.
-     *
-     * @return void
      */
     public function testSetConfigDefaults(): void
     {
@@ -79,8 +77,6 @@ class SolrTest extends \PHPUnit\Framework\TestCase
      * @param string   $config          Config to test
      * @param string[] $expectedFilters Filters expected to be parsed from the config
      * @param ?int     $expectedLimit   Limit expected to be parsed from the config
-     *
-     * @return void
      */
     #[\PHPUnit\Framework\Attributes\DataProvider('setConfigProvider')]
     public function testSetConfig(string $config, array $expectedFilters, ?int $expectedLimit): void

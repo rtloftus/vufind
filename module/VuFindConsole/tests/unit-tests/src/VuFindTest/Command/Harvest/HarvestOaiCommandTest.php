@@ -48,8 +48,6 @@ class HarvestOaiCommandTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test that the --ini setting is overridden automatically.
-     *
-     * @return void
      */
     public function testIniOverride(): void
     {

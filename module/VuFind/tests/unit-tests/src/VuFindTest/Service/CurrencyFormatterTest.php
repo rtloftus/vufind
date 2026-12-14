@@ -47,8 +47,6 @@ class CurrencyFormatterTest extends \PHPUnit\Framework\TestCase
 {
     /**
      * Test the class.
-     *
-     * @return void
      */
     public function testFormatting(): void
     {

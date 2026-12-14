@@ -60,8 +60,6 @@ class OpenUrlTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test checkContext() default behavior.
-     *
-     * @return void
      */
     public function testCheckContextDefaults(): void
     {
@@ -77,8 +75,6 @@ class OpenUrlTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test checkContext() behavior with configuration overrides.
-     *
-     * @return void
      */
     public function testCheckContextWithOverrides(): void
     {
@@ -96,8 +92,6 @@ class OpenUrlTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test checkContext() with no URL set (everything should be false!).
-     *
-     * @return void
      */
     public function testCheckContextNoUrl(): void
     {
@@ -111,8 +105,6 @@ class OpenUrlTest extends \PHPUnit\Framework\TestCase
     /**
      * Test checkExcludedRecordRules() with rule not applying (isActive() will return
      * TRUE!!).
-     *
-     * @return void
      */
     public function testCheckExcludedRecordsRulesFalse(): void
     {
@@ -125,8 +117,6 @@ class OpenUrlTest extends \PHPUnit\Framework\TestCase
     /**
      * Test checkExcludedRecordRules() with matching rule (isActive() will return
      * FALSE!!).
-     *
-     * @return void
      */
     public function testCheckExcludedRecordsRulesTrue(): void
     {
@@ -140,8 +130,6 @@ class OpenUrlTest extends \PHPUnit\Framework\TestCase
      * Test checkExcludedRecordRules() with no matching rule (isActive() will return
      * FALSE!!). Specifically we're testing the case where a method has a generic
      * wildcard match in the rules but returns an empty value.
-     *
-     * @return void
      */
     public function testCheckExcludedRecordsRulesFalseDueToWildcardFailure(): void
     {
@@ -160,8 +148,6 @@ class OpenUrlTest extends \PHPUnit\Framework\TestCase
     /**
      * Test checkSupportedRecordRules() with no matching rule (isActive() will return
      * FALSE!!).
-     *
-     * @return void
      */
     public function testCheckSupportedRecordsRulesFalse(): void
     {
@@ -175,8 +161,6 @@ class OpenUrlTest extends \PHPUnit\Framework\TestCase
      * Test checkSupportedRecordRules() with no matching rule (isActive() will return
      * FALSE!!) This test is specifically designed to test wildcards -- we want to
      * be sure that ['CrazyFormat'] will NOT match ['Article', '*'].
-     *
-     * @return void
      */
     public function testCheckSupportedRecordsRulesWithWildcardStillFalse(): void
     {
@@ -194,8 +178,6 @@ class OpenUrlTest extends \PHPUnit\Framework\TestCase
     /**
      * Test checkSupportedRecordRules() with matching rule (isActive() will return
      * TRUE!!).
-     *
-     * @return void
      */
     public function testCheckSupportedRecordsRulesTrue(): void
     {
@@ -208,8 +190,6 @@ class OpenUrlTest extends \PHPUnit\Framework\TestCase
     /**
      * Test checkSupportedRecordRules() to see if it accounts for record driver
      * class.
-     *
-     * @return void
      */
     public function testRecordDriverClassInRules(): void
     {

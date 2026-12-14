@@ -45,8 +45,6 @@ class ParamBagTest extends TestCase
 {
     /**
      * Test "contains".
-     *
-     * @return void
      */
     public function testContains(): void
     {
@@ -59,8 +57,6 @@ class ParamBagTest extends TestCase
 
     /**
      * Test "hasParam".
-     *
-     * @return void
      */
     public function testHasParam(): void
     {
@@ -72,8 +68,6 @@ class ParamBagTest extends TestCase
 
     /**
      * Test "remove".
-     *
-     * @return void
      */
     public function testRemove(): void
     {
@@ -86,8 +80,6 @@ class ParamBagTest extends TestCase
 
     /**
      * Test "merge with all".
-     *
-     * @return void
      */
     public function testMergeWithAll(): void
     {
@@ -100,8 +92,6 @@ class ParamBagTest extends TestCase
 
     /**
      * Test countability.
-     *
-     * @return void
      */
     public function testCountability(): void
     {
@@ -115,8 +105,6 @@ class ParamBagTest extends TestCase
 
     /**
      * Test deduplication.
-     *
-     * @return void
      */
     public function testDeduplication(): void
     {
@@ -136,8 +124,6 @@ class ParamBagTest extends TestCase
 
     /**
      * Test disabling deduplication.
-     *
-     * @return void
      */
     public function testDisabledDeduplication(): void
     {

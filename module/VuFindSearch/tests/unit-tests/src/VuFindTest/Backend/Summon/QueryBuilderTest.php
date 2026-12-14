@@ -47,8 +47,6 @@ class QueryBuilderTest extends TestCase
 
     /**
      * Test query parsing.
-     *
-     * @return void
      */
     public function testParsing(): void
     {

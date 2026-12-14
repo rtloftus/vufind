@@ -44,8 +44,6 @@ class VuFindWorkKeysTest extends \PHPUnit\Framework\TestCase
 {
     /**
      * Test the work keys helper with an include regex.
-     *
-     * @return void
      */
     public function testGetWorkKeysWithIncludeRegEx(): void
     {
@@ -72,8 +70,6 @@ class VuFindWorkKeysTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test the work keys helper with an include regex and trimmed titles === titles.
-     *
-     * @return void
      */
     public function testGetWorkKeysWithIncludeRegExAndDuplicateTitles(): void
     {
@@ -98,8 +94,6 @@ class VuFindWorkKeysTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test the work keys helper with a very long Greek title.
-     *
-     * @return void
      */
     public function testGetWorkKeysWithLongGreekTitle(): void
     {
@@ -128,8 +122,6 @@ class VuFindWorkKeysTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test the work keys helper with an exclude regex.
-     *
-     * @return void
      */
     public function testGetWorkKeysWithExcludeRegEx(): void
     {
@@ -156,8 +148,6 @@ class VuFindWorkKeysTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test the work keys helper with an ICU transliteration.
-     *
-     * @return void
      */
     public function testGetWorkKeysWithTransliteration(): void
     {
@@ -185,8 +175,6 @@ class VuFindWorkKeysTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test the work keys helper with an ICU transliteration.
-     *
-     * @return void
      */
     public function testGetWorkKeysWithoutAuthors(): void
     {

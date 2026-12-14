@@ -65,8 +65,6 @@ class NormalizeCommandTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test that missing parameters yield an error message.
-     *
-     * @return void
      */
     public function testWithoutParameters(): void
     {
@@ -83,8 +81,6 @@ class NormalizeCommandTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test normalizing a directory.
-     *
-     * @return void
      */
     public function testNormalizingDirectory(): void
     {
@@ -101,8 +97,6 @@ class NormalizeCommandTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test normalizing a directory.
-     *
-     * @return void
      */
     public function testNormalizingDirectoryWithBadFilter(): void
     {
@@ -121,8 +115,6 @@ class NormalizeCommandTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test normalizing a file.
-     *
-     * @return void
      */
     public function testNormalizingFile(): void
     {
@@ -139,8 +131,6 @@ class NormalizeCommandTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test an attempt to normalize a file that does not exist.
-     *
-     * @return void
      */
     public function testNormalizingNonExistentFile(): void
     {
@@ -157,8 +147,6 @@ class NormalizeCommandTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test an attempt to normalize a file that contains bad content.
-     *
-     * @return void
      */
     public function testNormalizingNonLanguageFile(): void
     {

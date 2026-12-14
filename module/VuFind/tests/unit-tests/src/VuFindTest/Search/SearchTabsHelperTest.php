@@ -70,8 +70,6 @@ class SearchTabsHelperTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getHiddenFilters().
-     *
-     * @return void
      */
     public function testGetHiddenFilters(): void
     {
@@ -129,8 +127,6 @@ class SearchTabsHelperTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getTabConfig() and getTabFilterConfig().
-     *
-     * @return void
      */
     public function testTabConfig(): void
     {
@@ -144,8 +140,6 @@ class SearchTabsHelperTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test extractClassName().
-     *
-     * @return void
      */
     public function testExtractClassName(): void
     {
@@ -158,8 +152,6 @@ class SearchTabsHelperTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test filtersMatch().
-     *
-     * @return void
      */
     public function testFiltersMatch(): void
     {

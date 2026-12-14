@@ -46,8 +46,6 @@ class ServerParamTest extends \PHPUnit\Framework\TestCase
 {
     /**
      * Test single option with matching string.
-     *
-     * @return void
      */
     public function testStringTrue(): void
     {
@@ -60,8 +58,6 @@ class ServerParamTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test option array with matching string.
-     *
-     * @return void
      */
     public function testArrayTrue(): void
     {
@@ -74,8 +70,6 @@ class ServerParamTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test multiple options with matching headers.
-     *
-     * @return void
      */
     public function testOptionsAndTrue(): void
     {
@@ -88,8 +82,6 @@ class ServerParamTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test multiple options with no matching header.
-     *
-     * @return void
      */
     public function testOptionsAndFalse(): void
     {
@@ -102,8 +94,6 @@ class ServerParamTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test option with multiple values and matching header.
-     *
-     * @return void
      */
     public function testOptionValuesOrTrue(): void
     {
@@ -116,8 +106,6 @@ class ServerParamTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test option with multiple values and no matching header.
-     *
-     * @return void
      */
     public function testOptionValuesOrFalse(): void
     {
@@ -130,8 +118,6 @@ class ServerParamTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test option with regex modifier and matching header.
-     *
-     * @return void
      */
     public function testOptionRegexTrue(): void
     {
@@ -144,8 +130,6 @@ class ServerParamTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test option with regex modifier and no matching header.
-     *
-     * @return void
      */
     public function testOptionRegexFalse(): void
     {
@@ -158,8 +142,6 @@ class ServerParamTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test option with not modifier and matching header.
-     *
-     * @return void
      */
     public function testOptionNotTrue(): void
     {
@@ -172,8 +154,6 @@ class ServerParamTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test option with not modifier and no matching header.
-     *
-     * @return void
      */
     public function testOptionNotFalse(): void
     {
@@ -186,8 +166,6 @@ class ServerParamTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test option with not regex modifier and matching header.
-     *
-     * @return void
      */
     public function testOptionNotRegexTrue(): void
     {
@@ -200,8 +178,6 @@ class ServerParamTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test option with not regex modifier and no matching header.
-     *
-     * @return void
      */
     public function testOptionNotRegexFalse(): void
     {

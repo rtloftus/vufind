@@ -60,8 +60,6 @@ class IpRangeTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test a matching range.
-     *
-     * @return void
      */
     public function testMatchingRange(): void
     {
@@ -83,8 +81,6 @@ class IpRangeTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test an array of non-matching ranges.
-     *
-     * @return void
      */
     public function testNonMatchingRegExArray(): void
     {

@@ -32,7 +32,6 @@ namespace VuFindTest\RateLimiter\Turnstile;
 use Laminas\Http\Response;
 use Laminas\Mvc\MvcEvent;
 use Laminas\Router\Http\RouteMatch;
-use PHPUnit\Framework\Attributes\DataProvider;
 use VuFind\RateLimiter\Turnstile\Turnstile;
 use VuFindHttp\HttpService;
 
@@ -72,9 +71,6 @@ class TurnstileTest extends \PHPUnit\Framework\TestCase
     /**
      * Test reporting if a Turnstile challenge is allowed based
      * on the controller class.
-     *
-     * @param string $controller Controller in route match
-     * @param bool   $expected   Whether a challenge is expected to be allowed
      */
     #[DataProvider('isChallengeAllowedProvider')]
     public function testIsChallengeAllowed(string $controller, bool $expected): void
@@ -87,8 +83,6 @@ class TurnstileTest extends \PHPUnit\Framework\TestCase
     /**
      * Test validating and returning positive and negative results,
      * and test reporting that there was no prior result.
-     *
-     * @return void
      */
     public function testValidateAndCacheResults(): void
     {

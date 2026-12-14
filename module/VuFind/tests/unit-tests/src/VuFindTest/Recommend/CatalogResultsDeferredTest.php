@@ -42,8 +42,6 @@ class CatalogResultsDeferredTest extends \VuFindTest\Unit\RecommendDeferredTestC
 {
     /**
      * Test standard operation.
-     *
-     * @return void
      */
     public function testStandardOperation(): void
     {
@@ -61,8 +59,6 @@ class CatalogResultsDeferredTest extends \VuFindTest\Unit\RecommendDeferredTestC
     /**
      * Test behavior when lookfor is an array (unexpected, but possible through
      * query manipulation).
-     *
-     * @return void
      */
     public function testLookforArray(): void
     {

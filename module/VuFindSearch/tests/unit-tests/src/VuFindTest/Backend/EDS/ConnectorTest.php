@@ -57,8 +57,6 @@ class ConnectorTest extends TestCase
 
     /**
      * Test caching.
-     *
-     * @return void
      */
     public function testCaching(): void
     {

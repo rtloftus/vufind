@@ -80,8 +80,6 @@ class SierraRestTest extends \VuFindTest\Unit\ILSDriverTestCase
 
     /**
      * Test ID extraction.
-     *
-     * @return void
      */
     public function testIdExtraction(): void
     {
@@ -101,8 +99,6 @@ class SierraRestTest extends \VuFindTest\Unit\ILSDriverTestCase
 
     /**
      * Test default ID formatting (no prefixing).
-     *
-     * @return void
      */
     public function testDefaultBibFormatting(): void
     {
@@ -116,8 +112,6 @@ class SierraRestTest extends \VuFindTest\Unit\ILSDriverTestCase
 
     /**
      * Test default ID formatting (no prefixing).
-     *
-     * @return void
      */
     public function testPrefixedBibFormatting(): void
     {

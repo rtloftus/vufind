@@ -72,8 +72,6 @@ class DefaultParametersListenerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test attaching listener.
-     *
-     * @return void
      */
     public function testAttach(): void
     {

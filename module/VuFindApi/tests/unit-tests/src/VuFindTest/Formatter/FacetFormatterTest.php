@@ -203,8 +203,6 @@ class FacetFormatterTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test the facet formatter.
-     *
-     * @return void
      */
     public function testFormatter(): void
     {
@@ -262,8 +260,6 @@ class FacetFormatterTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test the facet formatter with filtering turned on.
-     *
-     * @return void
      */
     public function testFormatterWithFiltering(): void
     {

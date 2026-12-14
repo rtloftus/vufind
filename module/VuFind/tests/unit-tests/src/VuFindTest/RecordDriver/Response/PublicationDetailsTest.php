@@ -47,8 +47,6 @@ class PublicationDetailsTest extends \PHPUnit\Framework\TestCase
 {
     /**
      * Test getters.
-     *
-     * @return void
      */
     public function testGetters(): void
     {
@@ -60,8 +58,6 @@ class PublicationDetailsTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test __toString.
-     *
-     * @return void
      */
     public function testToString(): void
     {

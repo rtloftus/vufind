@@ -74,8 +74,6 @@ class EdsTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getSuggestions.
-     *
-     * @return void
      */
     public function testGetSuggestions(): void
     {
@@ -91,8 +89,6 @@ class EdsTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getSuggestions with non-default configuration.
-     *
-     * @return void
      */
     public function testGetSuggestionsWithNonDefaultConfiguration(): void
     {

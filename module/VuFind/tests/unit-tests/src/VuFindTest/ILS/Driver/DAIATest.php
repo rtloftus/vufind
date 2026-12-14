@@ -148,8 +148,6 @@ class DAIATest extends \VuFindTest\Unit\ILSDriverTestCase
 
     /**
      * Test.
-     *
-     * @return void
      */
     public function testJSONgetStatus(): void
     {
@@ -174,8 +172,6 @@ class DAIATest extends \VuFindTest\Unit\ILSDriverTestCase
 
     /**
      * Test.
-     *
-     * @return void
      */
     public function testXMLgetStatus(): void
     {

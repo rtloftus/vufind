@@ -47,8 +47,6 @@ class DeleteDocumentTest extends TestCase
 {
     /**
      * Test creation of XML document.
-     *
-     * @return void
      */
     public function testAsXML(): void
     {
@@ -68,8 +66,6 @@ class DeleteDocumentTest extends TestCase
 
     /**
      * Test creation of XML document with multiple keys.
-     *
-     * @return void
      */
     public function testAsXMLMultiKey(): void
     {

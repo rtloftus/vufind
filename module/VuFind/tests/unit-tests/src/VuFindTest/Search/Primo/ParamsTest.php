@@ -46,8 +46,6 @@ class ParamsTest extends \PHPUnit\Framework\TestCase
 {
     /**
      * Test facet value normalization.
-     *
-     * @return void
      */
     public function testFixPrimoFacetValue(): void
     {

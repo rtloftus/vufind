@@ -45,8 +45,6 @@ class OptimizeCommandTest extends \PHPUnit\Framework\TestCase
 {
     /**
      * Test success with all options set.
-     *
-     * @return void
      */
     public function testSuccessWithOptions(): void
     {

@@ -44,8 +44,6 @@ class TemplateBasedTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test basic functionality of .phtml content block.
-     *
-     * @return void
      */
     public function testBasicPhtmlFunctionality(): void
     {
@@ -70,8 +68,6 @@ class TemplateBasedTest extends \PHPUnit\Framework\TestCase
     /**
      * Test basic functionality of .phtml content block, with overrides sent to
      * the getContext method.
-     *
-     * @return void
      */
     public function testBasicPhtmlFunctionalityWithContextOverrides(): void
     {
@@ -98,8 +94,6 @@ class TemplateBasedTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test functionality of .phtml content block w/ i18n.
-     *
-     * @return void
      */
     public function testI18nPhtmlFunctionality(): void
     {
@@ -123,8 +117,6 @@ class TemplateBasedTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test basic functionality of Markdown content block.
-     *
-     * @return void
      */
     public function testBasicMarkdownFunctionality(): void
     {

@@ -65,8 +65,6 @@ class CopyStringCommandTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test that missing parameters yield an error message.
-     *
-     * @return void
      */
     public function testWithoutParameters(): void
     {
@@ -111,8 +109,6 @@ class CopyStringCommandTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test the simplest possible success case.
-     *
-     * @return void
      */
     public function testSuccessWithMinimalParameters(): void
     {
@@ -128,8 +124,6 @@ class CopyStringCommandTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test success with the replace option set.
-     *
-     * @return void
      */
     public function testSuccessWithReplaceOptionAndDefaultDelimiter(): void
     {
@@ -151,8 +145,6 @@ class CopyStringCommandTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test success with the replace and replaceDelimiter options set.
-     *
-     * @return void
      */
     public function testSuccessWithReplaceOptionAndCustomDelimiter(): void
     {
@@ -175,8 +167,6 @@ class CopyStringCommandTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test failure due to missing text domain.
-     *
-     * @return void
      */
     public function testFailureWithMissingTextDomain(): void
     {

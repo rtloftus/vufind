@@ -45,8 +45,6 @@ class RawJSONDocumentTest extends TestCase
 {
     /**
      * Test creation of JSON document.
-     *
-     * @return void
      */
     public function testBasicBehavior(): void
     {

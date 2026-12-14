@@ -827,8 +827,6 @@ final class HoldsTest extends \VuFindTest\Integration\MinkTestCase
 
     /**
      * Test editing two holds with different pickup locations.
-     *
-     * @return void
      */
     #[\PHPUnit\Framework\Attributes\Depends('testPlaceHold')]
     public function testEditingDifferentPickupLocations(): void

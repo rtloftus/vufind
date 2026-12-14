@@ -52,8 +52,6 @@ class YamlConfigTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test loading of a config.
-     *
-     * @return void
      */
     public function testSearchSpecsRead(): void
     {
@@ -66,8 +64,6 @@ class YamlConfigTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test loading of a non-existent config.
-     *
-     * @return void
      */
     public function testMissingFileRead(): void
     {
@@ -78,8 +74,6 @@ class YamlConfigTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test @parent_yaml directive.
-     *
-     * @return void
      */
     public function testParentYaml(): void
     {

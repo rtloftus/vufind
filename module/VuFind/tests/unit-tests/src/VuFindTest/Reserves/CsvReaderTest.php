@@ -46,8 +46,6 @@ class CsvReaderTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getInstructors().
-     *
-     * @return void
      */
     public function testGetInstructors(): void
     {
@@ -62,8 +60,6 @@ class CsvReaderTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getCourses().
-     *
-     * @return void
      */
     public function testGetCourses(): void
     {
@@ -78,8 +74,6 @@ class CsvReaderTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getDepartments().
-     *
-     * @return void
      */
     public function testGetDepartments(): void
     {
@@ -94,8 +88,6 @@ class CsvReaderTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getReserves().
-     *
-     * @return void
      */
     public function testGetReserves(): void
     {
@@ -124,8 +116,6 @@ class CsvReaderTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getErrors().
-     *
-     * @return void
      */
     public function testGetErrors(): void
     {
@@ -138,8 +128,6 @@ class CsvReaderTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test loading an empty file.
-     *
-     * @return void
      */
     public function testEmptyFile(): void
     {

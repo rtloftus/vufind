@@ -48,8 +48,6 @@ class UnpaywallTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test configuration validation.
-     *
-     * @return void
      */
     public function testConfigValidation(): void
     {
@@ -61,8 +59,6 @@ class UnpaywallTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test an API response.
-     *
-     * @return void
      */
     public function testApiSuccess(): void
     {

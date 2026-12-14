@@ -69,8 +69,6 @@ class ContainerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getters and setters.
-     *
-     * @return void
      */
     public function testSettersAndGetters(): void
     {
@@ -91,8 +89,6 @@ class ContainerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test isset/unset.
-     *
-     * @return void
      */
     public function testIssetAndUnset(): void
     {

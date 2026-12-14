@@ -45,8 +45,6 @@ class SimpleRecordTest extends TestCase
 {
     /**
      * Test for expected default source ID.
-     *
-     * @return void
      */
     public function testDefaultSourceId(): void
     {
@@ -56,8 +54,6 @@ class SimpleRecordTest extends TestCase
 
     /**
      * Test that we can change default source ID.
-     *
-     * @return void
      */
     public function testSetSourceId(): void
     {
@@ -68,8 +64,6 @@ class SimpleRecordTest extends TestCase
 
     /**
      * Test retrieving data fields.
-     *
-     * @return void
      */
     public function testGetFields(): void
     {

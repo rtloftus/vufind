@@ -183,8 +183,6 @@ class AlmaTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test.
-     *
-     * @return void
      */
     public function testParseLinks(): void
     {
@@ -196,8 +194,6 @@ class AlmaTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test link parser without ignored filters.
-     *
-     * @return void
      */
     public function testParseLinksWithoutIgnoredFiltering(): void
     {

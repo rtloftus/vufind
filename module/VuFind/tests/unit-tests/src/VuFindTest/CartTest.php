@@ -107,8 +107,6 @@ class CartTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Check that the cart is empty by default.
-     *
-     * @return void
      */
     public function testEmptyCart(): void
     {
@@ -119,8 +117,6 @@ class CartTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Check that the cart correctly registers a maximum size.
-     *
-     * @return void
      */
     public function testMaxSize(): void
     {
@@ -130,8 +126,6 @@ class CartTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test that the cart can fill up.
-     *
-     * @return void
      */
     public function testFullCart(): void
     {
@@ -149,8 +143,6 @@ class CartTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test an active cart.
-     *
-     * @return void
      */
     public function testActiveCart(): void
     {
@@ -160,8 +152,6 @@ class CartTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test a disabled cart.
-     *
-     * @return void
      */
     public function testDisabledCart(): void
     {
@@ -171,8 +161,6 @@ class CartTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test that the save method writes the expected cookies.
-     *
-     * @return void
      */
     public function testCookieWrite(): void
     {
@@ -184,8 +172,6 @@ class CartTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test the contains method.
-     *
-     * @return void
      */
     public function testContains(): void
     {
@@ -197,8 +183,6 @@ class CartTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test the "empty cart" method.
-     *
-     * @return void
      */
     public function testCartCanBeEmptied(): void
     {
@@ -211,8 +195,6 @@ class CartTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test the "remove items" method.
-     *
-     * @return void
      */
     public function testRemoveItems(): void
     {
@@ -226,8 +208,6 @@ class CartTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test the "get record details" method.
-     *
-     * @return void
      */
     public function testGetRecordDetails(): void
     {
@@ -242,8 +222,6 @@ class CartTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test loading values from a VuFind 1.x-style cookie.
-     *
-     * @return void
      */
     public function testVF1Cookie(): void
     {
@@ -256,8 +234,6 @@ class CartTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test loading values from a VuFind 2.x-style cookie.
-     *
-     * @return void
      */
     public function testVF2Cookie(): void
     {

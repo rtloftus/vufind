@@ -47,8 +47,6 @@ class BackendManagerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test that get() throws on a non-object.
-     *
-     * @return void
      */
     public function testGetThrowsOnNonObject(): void
     {
@@ -65,8 +63,6 @@ class BackendManagerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test that get() throws on a non-backend.
-     *
-     * @return void
      */
     public function testGetThrowsOnNonBackend(): void
     {
@@ -83,8 +79,6 @@ class BackendManagerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test attaching to and detaching from shared event manager.
-     *
-     * @return void
      */
     public function testAttachDetachShared(): void
     {

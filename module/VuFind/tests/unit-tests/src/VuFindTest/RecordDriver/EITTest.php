@@ -46,8 +46,6 @@ class EITTest extends \PHPUnit\Framework\TestCase
 {
     /**
      * Test getAllSubjectHeadings for a record.
-     *
-     * @return void
      */
     public function testGetAllSubjectHeadings(): void
     {
@@ -56,8 +54,6 @@ class EITTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getBreadcrumb for a record.
-     *
-     * @return void
      */
     public function testGetBreadcrumb(): void
     {
@@ -67,8 +63,6 @@ class EITTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getCleanISSN for a record.
-     *
-     * @return void
      */
     public function testGetCleanISSN(): void
     {
@@ -77,8 +71,6 @@ class EITTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getFormats for a record.
-     *
-     * @return void
      */
     public function testGetFormats(): void
     {
@@ -87,8 +79,6 @@ class EITTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getPrimaryAuthors for a record.
-     *
-     * @return void
      */
     public function testGetPrimaryAuthors(): void
     {
@@ -97,8 +87,6 @@ class EITTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getPublicationDates for a record.
-     *
-     * @return void
      */
     public function testGetPublicationDates(): void
     {
@@ -107,8 +95,6 @@ class EITTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getPublishers for a record.
-     *
-     * @return void
      */
     public function testGetPublishers(): void
     {

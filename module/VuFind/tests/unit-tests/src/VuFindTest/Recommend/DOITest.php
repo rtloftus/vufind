@@ -45,8 +45,6 @@ class DOITest extends \PHPUnit\Framework\TestCase
 {
     /**
      * Test an empty query.
-     *
-     * @return void
      */
     public function testEmptyQuery(): void
     {
@@ -59,8 +57,6 @@ class DOITest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test a non-DOI query.
-     *
-     * @return void
      */
     public function testNonDoiQuery(): void
     {
@@ -73,8 +69,6 @@ class DOITest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test an exact DOI query.
-     *
-     * @return void
      */
     public function testExactDoiQuery(): void
     {
@@ -87,8 +81,6 @@ class DOITest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test a non-exact DOI query.
-     *
-     * @return void
      */
     public function testNonExactDoiQuery(): void
     {
@@ -101,8 +93,6 @@ class DOITest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test configuration of the redirect setting:
-     *
-     * @return void
      */
     public function testDoiRedirectConfigs(): void
     {

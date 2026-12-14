@@ -82,8 +82,6 @@ class TemplatePathTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test the basic parent function.
-     *
-     * @return void
      */
     public function testExists(): void
     {
@@ -96,8 +94,6 @@ class TemplatePathTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test thrown error.
-     *
-     * @return void
      */
     public function testThemeDoesntExist(): void
     {
@@ -110,8 +106,6 @@ class TemplatePathTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test thrown error.
-     *
-     * @return void
      */
     public function testFileDoesntExist(): void
     {

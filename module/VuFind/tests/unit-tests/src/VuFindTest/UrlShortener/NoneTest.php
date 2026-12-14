@@ -44,8 +44,6 @@ class NoneTest extends \PHPUnit\Framework\TestCase
 {
     /**
      * Test that the shortener does nothing.
-     *
-     * @return void
      */
     public function testShortener(): void
     {
@@ -56,8 +54,6 @@ class NoneTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test that resolve is not supported.
-     *
-     * @return void
      */
     public function testNoResolution(): void
     {

@@ -61,8 +61,6 @@ class VuFindTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test the getChangeTracker helper.
-     *
-     * @return void
      */
     public function testGetChangeTracker(): void
     {
@@ -72,8 +70,6 @@ class VuFindTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test the getConfig helper.
-     *
-     * @return void
      */
     public function testGetConfig(): void
     {
@@ -86,8 +82,6 @@ class VuFindTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test the harvestTextFile helper.
-     *
-     * @return void
      */
     public function testHarvestTextFile(): void
     {
@@ -99,8 +93,6 @@ class VuFindTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test the stripBadChars helper.
-     *
-     * @return void
      */
     public function testStripBadChars(): void
     {
@@ -109,8 +101,6 @@ class VuFindTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test the mapString helper.
-     *
-     * @return void
      */
     public function testMapString(): void
     {
@@ -122,8 +112,6 @@ class VuFindTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test the stripArticles helper.
-     *
-     * @return void
      */
     public function testStripArticles(): void
     {
@@ -134,8 +122,6 @@ class VuFindTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test the xmlAsText helper.
-     *
-     * @return void
      */
     public function testXmlAsText(): void
     {
@@ -148,8 +134,6 @@ class VuFindTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test the removeTagAndReturnXMLasText helper.
-     *
-     * @return void
      */
     public function testRemoveTagAndReturnXMLasText(): void
     {
@@ -166,8 +150,6 @@ class VuFindTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test the explode helper.
-     *
-     * @return void
      */
     public function testExplode(): void
     {
@@ -181,8 +163,6 @@ class VuFindTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test the implode helper.
-     *
-     * @return void
      */
     public function testImplode(): void
     {
@@ -197,8 +177,6 @@ class VuFindTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test the extractBestDateOrRange helper.
-     *
-     * @return void
      */
     public function testExtractBestDateOrRange(): void
     {
@@ -222,8 +200,6 @@ class VuFindTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test the extractEarliestYear helper.
-     *
-     * @return void
      */
     public function testExtractEarliestYear(): void
     {

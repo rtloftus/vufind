@@ -48,8 +48,6 @@ class SpellingProcessorTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test defaults.
-     *
-     * @return void
      */
     public function testDefaultConfigs(): void
     {
@@ -60,8 +58,6 @@ class SpellingProcessorTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test non-default configs.
-     *
-     * @return void
      */
     public function testNonDefaultConfigs(): void
     {
@@ -73,8 +69,6 @@ class SpellingProcessorTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test suggestion processing.
-     *
-     * @return void
      */
     public function testSuggestionProcessing(): void
     {
@@ -89,8 +83,6 @@ class SpellingProcessorTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test suggestion processing.
-     *
-     * @return void
      */
     public function testSuggestionProcessingWithNonDefaultLimit(): void
     {
@@ -126,8 +118,6 @@ class SpellingProcessorTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test basic suggestions.
-     *
-     * @return void
      */
     public function testBasicSuggestions(): void
     {
@@ -189,8 +179,6 @@ class SpellingProcessorTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test basic suggestions for an uppercase query.
-     *
-     * @return void
      */
     public function testBasicSuggestionsForUppercaseQuery(): void
     {
@@ -252,8 +240,6 @@ class SpellingProcessorTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test basic suggestions with expansions disabled and phrase display on.
-     *
-     * @return void
      */
     public function testBasicSuggestionsWithNonDefaultSettings(): void
     {
@@ -310,8 +296,6 @@ class SpellingProcessorTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test a shingle suggestion.
-     *
-     * @return void
      */
     public function testShingleSuggestion(): void
     {
@@ -338,8 +322,6 @@ class SpellingProcessorTest extends \PHPUnit\Framework\TestCase
      * flattened spelling queries are created; this test exercises the code
      * that fails over to a secondary query when the main query fails to turn
      * up any relevant suggestions.
-     *
-     * @return void
      */
     public function testAdvancedQuerySuggestions(): void
     {
@@ -382,8 +364,6 @@ class SpellingProcessorTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test that spelling tokenization works correctly.
-     *
-     * @return void
      */
     public function testSpellingTokenization(): void
     {
@@ -412,8 +392,6 @@ class SpellingProcessorTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test inclusion of numeric terms.
-     *
-     * @return void
      */
     public function testNumericInclusion(): void
     {
@@ -445,8 +423,6 @@ class SpellingProcessorTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test exclusion of numeric terms.
-     *
-     * @return void
      */
     public function testNumericExclusion(): void
     {
@@ -469,8 +445,6 @@ class SpellingProcessorTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test detection of bad Solr response format.
-     *
-     * @return void
      */
     public function testDetectionOfMissingExtendedResultsSetting(): void
     {

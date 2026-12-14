@@ -54,8 +54,6 @@ class SetupThemeResourcesTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test the helper.
-     *
-     * @return void
      */
     public function testHelper(): void
     {
@@ -88,8 +86,6 @@ class SetupThemeResourcesTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test configuration parsing.
-     *
-     * @return void
      */
     public function testConfigParsing(): void
     {

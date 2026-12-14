@@ -429,8 +429,6 @@ class RecordTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getUniqueHtmlElementId.
-     *
-     * @return void
      */
     public function testGetUniqueHtmlElementId(): void
     {

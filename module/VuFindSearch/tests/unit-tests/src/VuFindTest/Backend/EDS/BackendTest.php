@@ -52,8 +52,6 @@ class BackendTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test performing an autocomplete.
-     *
-     * @return void
      */
     public function testAutocomplete(): void
     {
@@ -88,8 +86,6 @@ class BackendTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test retrieving an EDS record.
-     *
-     * @return void
      */
     public function testRetrieveEdsItem(): void
     {
@@ -122,8 +118,6 @@ class BackendTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test retrieving an EPF record.
-     *
-     * @return void
      */
     public function testRetrieveEpfItem(): void
     {
@@ -156,8 +150,6 @@ class BackendTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test performing a search.
-     *
-     * @return void
      */
     public function testSearch(): void
     {
@@ -218,8 +210,6 @@ class BackendTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test setting a query builder.
-     *
-     * @return void
      */
     public function testSetQueryBuilder(): void
     {
@@ -231,8 +221,6 @@ class BackendTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test setting a custom record collection factory.
-     *
-     * @return void
      */
     public function testConstructorSetters(): void
     {

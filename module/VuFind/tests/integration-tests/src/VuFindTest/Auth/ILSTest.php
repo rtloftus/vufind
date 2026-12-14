@@ -125,8 +125,6 @@ final class ILSTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test account creation is disallowed.
-     *
-     * @return void
      */
     public function testCreateIsDisallowed(): void
     {
@@ -153,8 +151,6 @@ final class ILSTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test login with blank username.
-     *
-     * @return void
      */
     public function testLoginWithBlankUsername(): void
     {
@@ -166,8 +162,6 @@ final class ILSTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test login with blank password.
-     *
-     * @return void
      */
     public function testLoginWithBlankPassword(): void
     {
@@ -179,8 +173,6 @@ final class ILSTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test login with technical error.
-     *
-     * @return void
      */
     public function testBadLoginResponse(): void
     {
@@ -198,8 +190,6 @@ final class ILSTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test successful login.
-     *
-     * @return void
      */
     public function testLogin(): void
     {
@@ -218,8 +208,6 @@ final class ILSTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test failure caused by missing cat_id.
-     *
-     * @return void
      */
     public function testLoginWithMissingCatId(): void
     {
@@ -244,8 +232,6 @@ final class ILSTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test updating a user's password with mismatched new password values.
-     *
-     * @return void
      */
     public function testUpdateUserPasswordWithEmptyValue(): void
     {
@@ -265,8 +251,6 @@ final class ILSTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test updating a user's password with mismatched new password values.
-     *
-     * @return void
      */
     public function testUpdateUserPasswordWithoutLoggedInUser(): void
     {
@@ -285,8 +269,6 @@ final class ILSTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test updating a user's password with mismatched new password values.
-     *
-     * @return void
      */
     public function testUpdateUserPasswordWithMismatch(): void
     {
@@ -306,8 +288,6 @@ final class ILSTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test updating a user's password.
-     *
-     * @return void
      */
     public function testUpdateUserPassword(): void
     {
@@ -329,8 +309,6 @@ final class ILSTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test updating a user's password (identifying user with cat_id field).
-     *
-     * @return void
      */
     public function testUpdateUserPasswordUsingCatIdField(): void
     {

@@ -112,8 +112,6 @@ class AdvancedSearchTest extends \VuFindTest\Integration\MinkTestCase
 
     /**
      * Test that the advanced search form is operational.
-     *
-     * @return void
      */
     public function testAdvancedSearchForm(): void
     {
@@ -200,8 +198,6 @@ class AdvancedSearchTest extends \VuFindTest\Integration\MinkTestCase
 
     /**
      * Test that the advanced search breadcrumb is operational.
-     *
-     * @return void
      */
     public function testAdvancedSearchBreadcrumb(): void
     {
@@ -233,8 +229,6 @@ class AdvancedSearchTest extends \VuFindTest\Integration\MinkTestCase
     /**
      * Test that the advanced search form works correctly with a NOT group combined
      * with another group.
-     *
-     * @return void
      */
     public function testAdvancedMultiGroupSearchWithNotOperator(): void
     {
@@ -267,8 +261,6 @@ class AdvancedSearchTest extends \VuFindTest\Integration\MinkTestCase
 
     /**
      * Test that a pure NOT search gives us results.
-     *
-     * @return void
      */
     public function testAdvancedSingleGroupSearchWithNotOperator(): void
     {

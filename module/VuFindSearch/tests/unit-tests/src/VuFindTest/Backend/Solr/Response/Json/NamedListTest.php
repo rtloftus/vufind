@@ -45,8 +45,6 @@ class NamedListTest extends TestCase
 {
     /**
      * Test iterating over the list.
-     *
-     * @return void
      */
     public function testIterate(): void
     {
@@ -60,8 +58,6 @@ class NamedListTest extends TestCase
 
     /**
      * Test counting the list.
-     *
-     * @return void
      */
     public function testCountable(): void
     {
@@ -71,8 +67,6 @@ class NamedListTest extends TestCase
 
     /**
      * Test converting the list to an array.
-     *
-     * @return void
      */
     public function testToArray(): void
     {
@@ -85,8 +79,6 @@ class NamedListTest extends TestCase
 
     /**
      * Test key removal.
-     *
-     * @return void
      */
     public function testKeyRemoval(): void
     {
@@ -107,8 +99,6 @@ class NamedListTest extends TestCase
 
     /**
      * Test multiple key removal.
-     *
-     * @return void
      */
     public function testMultipleKeyRemoval(): void
     {

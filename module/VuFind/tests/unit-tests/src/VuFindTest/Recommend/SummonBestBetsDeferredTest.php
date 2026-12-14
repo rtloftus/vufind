@@ -42,8 +42,6 @@ class SummonBestBetsDeferredTest extends \VuFindTest\Unit\RecommendDeferredTestC
 {
     /**
      * Test standard operation.
-     *
-     * @return void
      */
     public function testStandardOperation(): void
     {

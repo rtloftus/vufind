@@ -55,8 +55,6 @@ class NewItemsHelperTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test a single hidden filter.
-     *
-     * @return void
      */
     public function testGetSingleHiddenFilter(): void
     {
@@ -66,8 +64,6 @@ class NewItemsHelperTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test a single hidden filter.
-     *
-     * @return void
      */
     public function testGetMultipleHiddenFilters(): void
     {
@@ -77,8 +73,6 @@ class NewItemsHelperTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test various default values.
-     *
-     * @return void
      */
     public function testDefaults(): void
     {
@@ -92,8 +86,6 @@ class NewItemsHelperTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test custom range settings.
-     *
-     * @return void
      */
     public function testCustomRanges(): void
     {
@@ -103,8 +95,6 @@ class NewItemsHelperTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test custom result pages setting.
-     *
-     * @return void
      */
     public function testCustomResultPages(): void
     {
@@ -114,8 +104,6 @@ class NewItemsHelperTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test illegal result pages setting.
-     *
-     * @return void
      */
     public function testIllegalResultPages(): void
     {
@@ -126,8 +114,6 @@ class NewItemsHelperTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test Solr filter generator.
-     *
-     * @return void
      */
     public function testGetSolrFilter(): void
     {

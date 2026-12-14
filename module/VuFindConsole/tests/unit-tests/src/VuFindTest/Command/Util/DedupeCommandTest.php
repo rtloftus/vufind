@@ -94,8 +94,6 @@ class DedupeCommandTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test that missing file yields an error message.
-     *
-     * @return void
      */
     public function testWithMissingFile(): void
     {
@@ -111,8 +109,6 @@ class DedupeCommandTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test success with command line arguments.
-     *
-     * @return void
      */
     public function testSuccessWithArguments(): void
     {
@@ -133,8 +129,6 @@ class DedupeCommandTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test success with interactive input.
-     *
-     * @return void
      */
     public function testSuccessWithoutArguments(): void
     {

@@ -144,8 +144,6 @@ class SorterTest extends \PHPUnit\Framework\TestCase
      *
      * @param array $test     Test data
      * @param int   $expected Expected result
-     *
-     * @return void
      */
     #[\PHPUnit\Framework\Attributes\DataProvider('compareProvider')]
     public function testCompare($test, $expected): void
@@ -237,8 +235,6 @@ class SorterTest extends \PHPUnit\Framework\TestCase
      *
      * @param array $test     Test data
      * @param array $expected Expected result
-     *
-     * @return void
      */
     #[\PHPUnit\Framework\Attributes\DataProvider('sortProvider')]
     public function testSort($test, $expected): void
@@ -309,8 +305,6 @@ class SorterTest extends \PHPUnit\Framework\TestCase
      *
      * @param array $test     Test data
      * @param array $expected Expected result
-     *
-     * @return void
      */
     #[\PHPUnit\Framework\Attributes\DataProvider('asortProvider')]
     public function testAsort($test, $expected): void
@@ -350,8 +344,6 @@ class SorterTest extends \PHPUnit\Framework\TestCase
      *
      * @param array $test     Test data
      * @param array $expected Expected result
-     *
-     * @return void
      */
     #[\PHPUnit\Framework\Attributes\DataProvider('natsortProvider')]
     public function testNatsort($test, $expected): void

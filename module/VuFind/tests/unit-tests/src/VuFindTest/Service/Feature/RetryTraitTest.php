@@ -89,8 +89,6 @@ class RetryTraitTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test retry with an eventually successful method.
-     *
-     * @return void
      */
     public function testRetrySuccess(): void
     {
@@ -111,8 +109,6 @@ class RetryTraitTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test the trait with a failing method.
-     *
-     * @return void
      */
     public function testRetryFail(): void
     {
@@ -138,8 +134,6 @@ class RetryTraitTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test the trait with retryableExceptionCallback.
-     *
-     * @return void
      */
     public function testRetryableExceptionCallback(): void
     {
@@ -199,8 +193,6 @@ class RetryTraitTest extends \PHPUnit\Framework\TestCase
      * @param int   $expected Expected result
      * @param int   $attempt  Attempt number
      * @param array $options  Current options
-     *
-     * @return void
      */
     #[\PHPUnit\Framework\Attributes\DataProvider('backoffDataProvider')]
     public function testBackoff(int $expected, int $attempt, array $options = []): void

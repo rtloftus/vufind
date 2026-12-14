@@ -47,8 +47,6 @@ class CollectionSideFacetsTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test "getResults".
-     *
-     * @return void
      */
     public function testKeywordFilter(): void
     {

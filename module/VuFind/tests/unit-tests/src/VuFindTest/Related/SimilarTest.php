@@ -44,8 +44,6 @@ class SimilarTest extends \PHPUnit\Framework\TestCase
 {
     /**
      * Test results.
-     *
-     * @return void
      */
     public function testGetResults(): void
     {

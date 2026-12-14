@@ -86,8 +86,6 @@ final class DatabaseTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test account creation is allowed.
-     *
-     * @return void
      */
     public function testCreateIsAllowed(): void
     {
@@ -145,8 +143,6 @@ final class DatabaseTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test blank username.
-     *
-     * @return void
      */
     public function testCreationWithBlankUsername(): void
     {
@@ -158,8 +154,6 @@ final class DatabaseTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test blank password.
-     *
-     * @return void
      */
     public function testCreationWithBlankPassword(): void
     {
@@ -171,8 +165,6 @@ final class DatabaseTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test password mismatch.
-     *
-     * @return void
      */
     public function testCreationWithPasswordMismatch(): void
     {
@@ -184,8 +176,6 @@ final class DatabaseTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test invalid email.
-     *
-     * @return void
      */
     public function testCreationWithInvalidEmail(): void
     {
@@ -197,8 +187,6 @@ final class DatabaseTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test successful account creation.
-     *
-     * @return void
      */
     public function testSuccessfulCreation(): void
     {
@@ -214,8 +202,6 @@ final class DatabaseTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test duplicate username.
-     *
-     * @return void
      */
     public function testCreationWithDuplicateUsername(): void
     {
@@ -227,8 +213,6 @@ final class DatabaseTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test duplicate email.
-     *
-     * @return void
      */
     public function testCreationWithDuplicateEmail(): void
     {
@@ -240,8 +224,6 @@ final class DatabaseTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test login with blank username.
-     *
-     * @return void
      */
     public function testLoginWithBlankUsername(): void
     {
@@ -253,8 +235,6 @@ final class DatabaseTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test login with blank password.
-     *
-     * @return void
      */
     public function testLoginWithBlankPassword(): void
     {
@@ -266,8 +246,6 @@ final class DatabaseTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test login with unknown username.
-     *
-     * @return void
      */
     public function testLoginWithUnrecognizedUsername(): void
     {
@@ -279,8 +257,6 @@ final class DatabaseTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test login with bad password.
-     *
-     * @return void
      */
     public function testLoginWithBadPassword(): void
     {
@@ -292,8 +268,6 @@ final class DatabaseTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test successful login.
-     *
-     * @return void
      */
     public function testLogin(): void
     {

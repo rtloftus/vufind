@@ -45,8 +45,6 @@ class ShortenUrlTest extends \PHPUnit\Framework\TestCase
 {
     /**
      * Test that helper proxies to appropriate service.
-     *
-     * @return void
      */
     public function testHelper(): void
     {

@@ -45,8 +45,6 @@ class QueryTest extends TestCase
 {
     /**
      * Test containsTerm() method.
-     *
-     * @return void
      */
     public function testContainsTerm(): void
     {
@@ -70,8 +68,6 @@ class QueryTest extends TestCase
 
     /**
      * Test replaceTerm() method.
-     *
-     * @return void
      */
     public function testReplaceTerm(): void
     {
@@ -92,8 +88,6 @@ class QueryTest extends TestCase
     /**
      * Test replacing a term containing punctuation; this exercises a special case
      * in the code.
-     *
-     * @return void
      */
     public function testReplacePunctuatedTerm(): void
     {
@@ -105,8 +99,6 @@ class QueryTest extends TestCase
     /**
      * Test multiple replacements -- this simulates the scenario discussed in the
      * VUFIND-1423 JIRA ticket.
-     *
-     * @return void
      */
     public function testMultipleReplacements(): void
     {
@@ -131,8 +123,6 @@ class QueryTest extends TestCase
 
     /**
      * Test normalization-related logic.
-     *
-     * @return void
      */
     public function testNormalization(): void
     {
@@ -155,8 +145,6 @@ class QueryTest extends TestCase
 
     /**
      * Test setHandler() method.
-     *
-     * @return void
      */
     public function testSetHandler(): void
     {
@@ -167,8 +155,6 @@ class QueryTest extends TestCase
 
     /**
      * Test setOperator() method.
-     *
-     * @return void
      */
     public function testSetOperator(): void
     {

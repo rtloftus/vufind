@@ -332,8 +332,6 @@ final class SavedSearchesTest extends \VuFindTest\Integration\MinkTestCase
 
     /**
      * Test that notifications are accessible via the search toolbar.
-     *
-     * @return void
      */
     #[\PHPUnit\Framework\Attributes\Depends('testSaveSearch')]
     public function testNotificationsInSearchToolbar(): void
@@ -372,8 +370,6 @@ final class SavedSearchesTest extends \VuFindTest\Integration\MinkTestCase
     /**
      * Test that accessing the "manage schedule" screen properly deduplicates
      * existing saved searches if clicked prior to user login.
-     *
-     * @return void
      */
     #[\PHPUnit\Framework\Attributes\Depends('testNotificationsInSearchToolbar')]
     public function testNotificationsInSearchToolbarDeduplication(): void
@@ -404,8 +400,6 @@ final class SavedSearchesTest extends \VuFindTest\Integration\MinkTestCase
     /**
      * Test that scheduling a search from the history screen properly deduplicates
      * existing saved searches if clicked prior to user login.
-     *
-     * @return void
      */
     #[\PHPUnit\Framework\Attributes\Depends('testNotificationsInSearchToolbar')]
     public function testNotificationsInSearchHistoryDeduplication(): void

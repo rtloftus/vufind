@@ -45,8 +45,6 @@ class LintMarcCommandTest extends \PHPUnit\Framework\TestCase
 {
     /**
      * Test that missing parameters yield an error message.
-     *
-     * @return void
      */
     public function testWithoutParameters(): void
     {
@@ -63,8 +61,6 @@ class LintMarcCommandTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test that linting a file yields useful messages.
-     *
-     * @return void
      */
     public function testLintingFile(): void
     {

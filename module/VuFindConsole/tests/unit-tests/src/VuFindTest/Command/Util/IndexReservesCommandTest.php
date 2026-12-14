@@ -141,8 +141,6 @@ class IndexReservesCommandTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test bad parameter combination with template.
-     *
-     * @return void
      */
     public function testBadParameterCombinationTemplate(): void
     {
@@ -158,8 +156,6 @@ class IndexReservesCommandTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test bad parameter combination with delimiter.
-     *
-     * @return void
      */
     public function testBadParameterCombinationDelimiter(): void
     {
@@ -175,8 +171,6 @@ class IndexReservesCommandTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test missing file.
-     *
-     * @return void
      */
     public function testBadFilename(): void
     {
@@ -192,8 +186,6 @@ class IndexReservesCommandTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test successful file loading.
-     *
-     * @return void
      */
     public function testSuccessWithMultipleFiles(): void
     {
@@ -267,8 +259,6 @@ class IndexReservesCommandTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test unsuccessful ILS loading (missing data elements).
-     *
-     * @return void
      */
     public function testMissingData(): void
     {
@@ -284,8 +274,6 @@ class IndexReservesCommandTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test successful ILS loading.
-     *
-     * @return void
      */
     public function testSuccessWithILS(): void
     {
@@ -365,8 +353,6 @@ class IndexReservesCommandTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test successful ILS loading with some invalid data in reserves.
-     *
-     * @return void
      */
     public function testSuccessWithILSWithInvalidData(): void
     {
@@ -424,8 +410,6 @@ class IndexReservesCommandTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test successful ILS loading with some missing data in reserves.
-     *
-     * @return void
      */
     public function testSuccessWithILSWithMissingData(): void
     {
@@ -475,8 +459,6 @@ class IndexReservesCommandTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test successful ILS loading with some missing required fields.
-     *
-     * @return void
      */
     public function testSuccessWithILSWithMissingRequiredData(): void
     {
@@ -502,8 +484,6 @@ class IndexReservesCommandTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test unsuccessful ILS call that raises exception.
-     *
-     * @return void
      */
     public function testILSException(): void
     {
@@ -533,8 +513,6 @@ class IndexReservesCommandTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test different ini setting.
-     *
-     * @return void
      */
     public function testShortIniSetting(): void
     {

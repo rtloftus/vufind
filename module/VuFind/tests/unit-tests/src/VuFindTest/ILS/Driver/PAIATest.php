@@ -368,8 +368,6 @@ class PAIATest extends \VuFindTest\Unit\ILSDriverTestCase
 
     /**
      * Test.
-     *
-     * @return void
      */
     public function testChangePassword(): void
     {
@@ -388,8 +386,6 @@ class PAIATest extends \VuFindTest\Unit\ILSDriverTestCase
 
     /**
      * Test.
-     *
-     * @return void
      */
     public function testFees(): void
     {
@@ -401,8 +397,6 @@ class PAIATest extends \VuFindTest\Unit\ILSDriverTestCase
 
     /**
      * Test.
-     *
-     * @return void
      */
     public function testHolds(): void
     {
@@ -414,8 +408,6 @@ class PAIATest extends \VuFindTest\Unit\ILSDriverTestCase
 
     /**
      * Test.
-     *
-     * @return void
      */
     public function testRequests(): void
     {
@@ -427,8 +419,6 @@ class PAIATest extends \VuFindTest\Unit\ILSDriverTestCase
 
     /**
      * Test.
-     *
-     * @return void
      */
     public function testTransactions(): void
     {
@@ -440,8 +430,6 @@ class PAIATest extends \VuFindTest\Unit\ILSDriverTestCase
 
     /**
      * Test.
-     *
-     * @return void
      */
     public function testProfile(): void
     {
@@ -453,8 +441,6 @@ class PAIATest extends \VuFindTest\Unit\ILSDriverTestCase
 
     /**
      * Test.
-     *
-     * @return void
      */
     public function testValidRequest(): void
     {
@@ -501,8 +487,6 @@ class PAIATest extends \VuFindTest\Unit\ILSDriverTestCase
 
     /**
      * Test.
-     *
-     * @return void
      */
     public function testRenewDetails(): void
     {
@@ -514,8 +498,6 @@ class PAIATest extends \VuFindTest\Unit\ILSDriverTestCase
 
     /**
      * Test.
-     *
-     * @return void
      */
     public function testPlaceHold(): void
     {
@@ -533,8 +515,6 @@ class PAIATest extends \VuFindTest\Unit\ILSDriverTestCase
 
     /**
      * Test.
-     *
-     * @return void
      */
     public function testPlaceStorageRetrievalRequest(): void
     {
@@ -552,8 +532,6 @@ class PAIATest extends \VuFindTest\Unit\ILSDriverTestCase
 
     /**
      * Test.
-     *
-     * @return void
      */
     public function testRenew(): void
     {
@@ -583,8 +561,6 @@ class PAIATest extends \VuFindTest\Unit\ILSDriverTestCase
 
     /**
      * Test getAccountBlocks.
-     *
-     * @return void
      */
     public function testGetAccountBlocks(): void
     {

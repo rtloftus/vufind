@@ -45,8 +45,6 @@ class RawCSVDocumentTest extends TestCase
 {
     /**
      * Test creation of CSV document.
-     *
-     * @return void
      */
     public function testBasicBehavior(): void
     {

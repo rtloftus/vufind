@@ -926,8 +926,6 @@ final class RecordActionsTest extends \VuFindTest\Integration\MinkTestCase
     /**
      * Test adding comments, rating and tag to a record and then
      * delete them from user account menu.
-     *
-     * @return void
      */
     public function testUserContentDeletion(): void
     {

@@ -47,8 +47,6 @@ class Base62Test extends \PHPUnit\Framework\TestCase
      *
      * @param string $input    Input
      * @param string $expected Expected output
-     *
-     * @return void
      */
     #[\PHPUnit\Framework\Attributes\DataProvider('exampleProvider')]
     public function testEncode($input, $expected): void
@@ -62,8 +60,6 @@ class Base62Test extends \PHPUnit\Framework\TestCase
      *
      * @param string $expected Expected output
      * @param string $input    Input
-     *
-     * @return void
      */
     #[\PHPUnit\Framework\Attributes\DataProvider('exampleProvider')]
     public function testDecode($expected, $input): void

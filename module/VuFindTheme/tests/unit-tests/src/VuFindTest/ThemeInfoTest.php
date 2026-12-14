@@ -64,8 +64,6 @@ class ThemeInfoTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getBaseDir.
-     *
-     * @return void
      */
     public function testGetBaseDir(): void
     {
@@ -74,8 +72,6 @@ class ThemeInfoTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test get/setTheme.
-     *
-     * @return void
      */
     public function testThemeSetting(): void
     {
@@ -87,8 +83,6 @@ class ThemeInfoTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test setting invalid theme.
-     *
-     * @return void
      */
     public function testInvalidTheme(): void
     {
@@ -100,8 +94,6 @@ class ThemeInfoTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test theme info.
-     *
-     * @return void
      */
     public function testGetThemeInfo(): void
     {
@@ -121,8 +113,6 @@ class ThemeInfoTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test theme info with a mixin.
-     *
-     * @return void
      */
     public function testGetThemeInfoWithMixin(): void
     {
@@ -150,8 +140,6 @@ class ThemeInfoTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test unfindable item.
-     *
-     * @return void
      */
     public function testUnfindableItem(): void
     {
@@ -160,8 +148,6 @@ class ThemeInfoTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test findContainingTheme().
-     *
-     * @return void
      */
     public function testFindContainingTheme(): void
     {
@@ -183,8 +169,6 @@ class ThemeInfoTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test findContainingTheme() with a mixin.
-     *
-     * @return void
      */
     public function testFindContainingThemeWithMixin(): void
     {
@@ -196,8 +180,6 @@ class ThemeInfoTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test findInThemes().
-     *
-     * @return void
      */
     public function testFindInThemes(): void
     {
@@ -230,8 +212,6 @@ class ThemeInfoTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getMergedConfig() with a basic theme.
-     *
-     * @return void
      */
     public function testGetMergedConfigParentOnly(): void
     {
@@ -249,8 +229,6 @@ class ThemeInfoTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getMergedConfig() using a child theme.
-     *
-     * @return void
      */
     public function testGetMergedConfigChild(): void
     {
@@ -269,8 +247,6 @@ class ThemeInfoTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getMergedConfig() using a mixin.
-     *
-     * @return void
      */
     public function testGetMergedConfigMixin(): void
     {
@@ -288,8 +264,6 @@ class ThemeInfoTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getMergedConfig() on string value in config.
-     *
-     * @return void
      */
     public function testGetMergedConfigReturnString(): void
     {
@@ -300,8 +274,6 @@ class ThemeInfoTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getMergedConfig() with no key (return all).
-     *
-     * @return void
      */
     public function testGetMergedConfigNoKey(): void
     {
@@ -319,8 +291,6 @@ class ThemeInfoTest extends \PHPUnit\Framework\TestCase
      *
      * @param array $test     Test data
      * @param array $expected Expected response
-     *
-     * @return void
      */
     #[\PHPUnit\Framework\Attributes\DataProvider('mergeEdgeCasesProvider')]
     public function testMergeWithoutOverrideEdgeCases($test, $expected): void

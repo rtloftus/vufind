@@ -51,8 +51,6 @@ class ResultScrollerTest extends \PHPUnit\Framework\TestCase
      * Test next_prev_nav bug
      * Expect next_prev to behave like it's disabled if the last search didn't return
      * any results.
-     *
-     * @return void
      */
     public function testNextPrevNavBug(): void
     {
@@ -76,8 +74,6 @@ class ResultScrollerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test disabled behavior.
-     *
-     * @return void
      */
     public function testDisabled(): void
     {
@@ -106,8 +102,6 @@ class ResultScrollerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test scrolling on single-record set.
-     *
-     * @return void
      */
     public function testScrollingOnSingleRecord(): void
     {
@@ -127,8 +121,6 @@ class ResultScrollerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test scrolling for a record in the middle of the page.
-     *
-     * @return void
      */
     public function testScrollingInMiddleOfPage(): void
     {
@@ -148,8 +140,6 @@ class ResultScrollerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test scrolling to the first record in a set.
-     *
-     * @return void
      */
     public function testScrollingToFirstRecord(): void
     {
@@ -169,8 +159,6 @@ class ResultScrollerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test scrolling to the first record in a set (with page size set to 1).
-     *
-     * @return void
      */
     public function testScrollingToFirstRecordWithPageSize1(): void
     {
@@ -191,8 +179,6 @@ class ResultScrollerTest extends \PHPUnit\Framework\TestCase
     /**
      * Test scrolling to the last record in a set (with multiple records on the
      * last page of results).
-     *
-     * @return void
      */
     public function testScrollingToLastRecord(): void
     {
@@ -213,8 +199,6 @@ class ResultScrollerTest extends \PHPUnit\Framework\TestCase
     /**
      * Test scrolling to the last record in a set (with only one record on the
      * last page of results).
-     *
-     * @return void
      */
     public function testScrollingToLastRecordAcrossPageBoundaries(): void
     {
@@ -235,8 +219,6 @@ class ResultScrollerTest extends \PHPUnit\Framework\TestCase
     /**
      * Test that first/last results can be disabled (this is the same as the
      * testScrollingInMiddleOfPage() test, but with first/last setting off).
-     *
-     * @return void
      */
     public function testDisabledFirstLast(): void
     {
@@ -256,8 +238,6 @@ class ResultScrollerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test scrolling for a record at the start of the first page.
-     *
-     * @return void
      */
     public function testScrollingAtStartOfFirstPage(): void
     {
@@ -277,8 +257,6 @@ class ResultScrollerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test scrolling for a record at the end of the last page (single-page example).
-     *
-     * @return void
      */
     public function testScrollingAtEndOfLastPage(): void
     {
@@ -298,8 +276,6 @@ class ResultScrollerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test scrolling for a record at the end of the last page (multi-page example).
-     *
-     * @return void
      */
     public function testScrollingAtEndOfLastPageInMultiPageScenario(): void
     {
@@ -319,8 +295,6 @@ class ResultScrollerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test scrolling at beginning of middle page.
-     *
-     * @return void
      */
     public function testScrollingAtStartOfMiddlePage(): void
     {
@@ -350,8 +324,6 @@ class ResultScrollerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test scrolling at end of middle page.
-     *
-     * @return void
      */
     public function testScrollingAtEndOfMiddlePage(): void
     {
@@ -371,8 +343,6 @@ class ResultScrollerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test scrolling at end of middle page with sorting.
-     *
-     * @return void
      */
     public function testScrollingAtEndOfMiddlePageWithSorting(): void
     {
@@ -394,8 +364,6 @@ class ResultScrollerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test scrolling at end of middle page.
-     *
-     * @return void
      */
     public function testReducingTotalResults(): void
     {
@@ -441,8 +409,6 @@ class ResultScrollerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test scrolling at end of middle page.
-     *
-     * @return void
      */
     public function testReducingTotalResultsWithDisabledFirstLast(): void
     {

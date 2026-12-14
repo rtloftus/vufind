@@ -44,8 +44,6 @@ class SafeMoneyFormatTest extends \PHPUnit\Framework\TestCase
 {
     /**
      * Test the helper.
-     *
-     * @return void
      */
     public function testFormatting(): void
     {

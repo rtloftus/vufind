@@ -50,8 +50,6 @@ class BackendTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test that getConnector works.
-     *
-     * @return void
      */
     public function testGetConnector(): void
     {
@@ -67,8 +65,6 @@ class BackendTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test performing a search.
-     *
-     * @return void
      */
     public function testSearch(): void
     {
@@ -106,8 +102,6 @@ class BackendTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test setter.
-     *
-     * @return void
      */
     public function testSetSearchProgressTarget(): void
     {
@@ -118,8 +112,6 @@ class BackendTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test setter.
-     *
-     * @return void
      */
     public function testSetMaxQueryTime(): void
     {

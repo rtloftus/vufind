@@ -54,8 +54,6 @@ class ResultsTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test performing a search.
-     *
-     * @return void
      */
     public function testPerformSearch(): void
     {

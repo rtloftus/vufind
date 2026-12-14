@@ -82,8 +82,6 @@ class SuppressedCommandTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test no results coming back from ILS.
-     *
-     * @return void
      */
     public function testNoRecordsToDelete(): void
     {
@@ -103,8 +101,6 @@ class SuppressedCommandTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test successful Solr update.
-     *
-     * @return void
      */
     public function testRecordsToDelete(): void
     {
@@ -128,8 +124,6 @@ class SuppressedCommandTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test no results coming back from ILS.
-     *
-     * @return void
      */
     public function testNoAuthorityRecordsToDelete(): void
     {
@@ -149,8 +143,6 @@ class SuppressedCommandTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test write to file.
-     *
-     * @return void
      */
     public function testWriteToFile(): void
     {
@@ -170,8 +162,6 @@ class SuppressedCommandTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test failed write to file.
-     *
-     * @return void
      */
     public function testFailedWriteToFile(): void
     {

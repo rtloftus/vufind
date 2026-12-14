@@ -45,8 +45,6 @@ class RecordCollectionTest extends TestCase
 {
     /**
      * Test defaults when given empty data.
-     *
-     * @return void
      */
     public function testDefaults(): void
     {

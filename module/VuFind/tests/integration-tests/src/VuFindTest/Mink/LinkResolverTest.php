@@ -136,8 +136,6 @@ class LinkResolverTest extends \VuFindTest\Integration\MinkTestCase
 
     /**
      * Test a link in the search results (default behavior, click required).
-     *
-     * @return void
      */
     public function testLinkInSearchResults(): void
     {
@@ -160,8 +158,6 @@ class LinkResolverTest extends \VuFindTest\Integration\MinkTestCase
 
     /**
      * Test a link in the search results (optional autoloading enabled).
-     *
-     * @return void
      */
     public function testLinkInSearchResultsWithAutoloading(): void
     {
@@ -183,8 +179,6 @@ class LinkResolverTest extends \VuFindTest\Integration\MinkTestCase
 
     /**
      * Test that link is missing from the record page by default.
-     *
-     * @return void
      */
     public function testLinkOnRecordPageWithDefaultConfig(): void
     {
@@ -195,8 +189,6 @@ class LinkResolverTest extends \VuFindTest\Integration\MinkTestCase
 
     /**
      * Test a link on the record page (in core metadata).
-     *
-     * @return void
      */
     public function testLinkOnRecordPageWithLinkInCore(): void
     {
@@ -207,8 +199,6 @@ class LinkResolverTest extends \VuFindTest\Integration\MinkTestCase
 
     /**
      * Test a link on the record page (in holdings tab).
-     *
-     * @return void
      */
     public function testLinkOnRecordPageWithLinkInHoldings(): void
     {

@@ -113,8 +113,6 @@ class PermissionTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test the message display.
-     *
-     * @return void
      */
     public function testMessageDisplay(): void
     {
@@ -136,8 +134,6 @@ class PermissionTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test the template display.
-     *
-     * @return void
      */
     public function testTemplateDisplay(): void
     {
@@ -161,8 +157,6 @@ class PermissionTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test the template display with an existing template.
-     *
-     * @return void
      */
     public function testExistingTemplateDisplay(): void
     {

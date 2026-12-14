@@ -47,8 +47,6 @@ class FavoriteFacetsTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test facet initialization with disabled tags.
-     *
-     * @return void
      */
     public function testFacetInitWithDisabledTags(): void
     {
@@ -60,8 +58,6 @@ class FavoriteFacetsTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test facet initialization with enabled tags.
-     *
-     * @return void
      */
     public function testFacetInitWithEnabledTags(): void
     {

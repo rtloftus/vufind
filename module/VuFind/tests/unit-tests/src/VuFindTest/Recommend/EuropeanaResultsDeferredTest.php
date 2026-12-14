@@ -44,8 +44,6 @@ class EuropeanaResultsDeferredTest extends \VuFindTest\Unit\RecommendDeferredTes
 {
     /**
      * Test standard operation.
-     *
-     * @return void
      */
     public function testStandardOperation(): void
     {

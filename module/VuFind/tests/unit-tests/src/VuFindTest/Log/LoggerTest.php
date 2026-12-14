@@ -45,8 +45,6 @@ class LoggerTest extends \PHPUnit\Framework\TestCase
 {
     /**
      * Test logException().
-     *
-     * @return void
      */
     #[\PHPMD\Attribute\SuppressWarnings(\PHPMD\Rule\UnusedFormalParameter::class)]
     public function testLogException(): void
@@ -136,8 +134,6 @@ class LoggerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test fillInMissingDetails().
-     *
-     * @return void
      */
     public function testFillInMissingDetails(): void
     {

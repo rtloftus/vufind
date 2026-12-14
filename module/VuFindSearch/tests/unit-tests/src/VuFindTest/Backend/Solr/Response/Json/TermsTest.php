@@ -45,8 +45,6 @@ class TermsTest extends TestCase
 {
     /**
      * Test terms.
-     *
-     * @return void
      */
     public function testTerms(): void
     {

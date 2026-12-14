@@ -71,8 +71,6 @@ class JopTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test link parsing.
-     *
-     * @return void
      */
     public function testParseLinks(): void
     {
@@ -140,8 +138,6 @@ class JopTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test URL generation.
-     *
-     * @return void
      */
     public function testGetResolverUrl(): void
     {
@@ -157,8 +153,6 @@ class JopTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test implicit downgrade of open url.
-     *
-     * @return void
      */
     public function testDowngradeOpenUrl(): void
     {
@@ -191,8 +185,6 @@ class JopTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test implicit call of downgradeOpenUrl.
-     *
-     * @return void
      */
     public function testDowngradeOpenUrlWithoutMappingKey(): void
     {

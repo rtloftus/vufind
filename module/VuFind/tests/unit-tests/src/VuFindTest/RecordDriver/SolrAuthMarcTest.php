@@ -44,8 +44,6 @@ class SolrAuthMarcTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test LCCN support.
-     *
-     * @return void
      */
     public function testRawLCCN(): void
     {

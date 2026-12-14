@@ -50,8 +50,6 @@ class BackendTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test retrieving a record.
-     *
-     * @return void
      */
     public function testRetrieve(): void
     {
@@ -74,8 +72,6 @@ class BackendTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test performing a search.
-     *
-     * @return void
      */
     public function testSearch(): void
     {
@@ -105,8 +101,6 @@ class BackendTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test setting a query builder.
-     *
-     * @return void
      */
     public function testSetQueryBuilder(): void
     {
@@ -118,8 +112,6 @@ class BackendTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test generation of a default query builder.
-     *
-     * @return void
      */
     public function testDefaultQueryBuilder(): void
     {
@@ -129,8 +121,6 @@ class BackendTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test setting a custom record collection factory.
-     *
-     * @return void
      */
     public function testConstructorSetters(): void
     {

@@ -652,8 +652,6 @@ class BackendTest extends TestCase
 
     /**
      * Test getRecordCollectionFactory.
-     *
-     * @return void
      */
     public function testGetRecordCollectionFactory(): void
     {
@@ -698,8 +696,6 @@ class BackendTest extends TestCase
 
     /**
      * Test search with a total failure.
-     *
-     * @return void
      */
     public function testSearchTotalFailure(): void
     {

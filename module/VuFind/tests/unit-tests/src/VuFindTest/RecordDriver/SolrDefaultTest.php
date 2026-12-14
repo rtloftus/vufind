@@ -49,8 +49,6 @@ class SolrDefaultTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test an OpenURL for a book.
-     *
-     * @return void
      */
     public function testBookOpenURL(): void
     {
@@ -63,8 +61,6 @@ class SolrDefaultTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test a snippet caption.
-     *
-     * @return void
      */
     public function testGetSnippetCaption(): void
     {
@@ -75,8 +71,6 @@ class SolrDefaultTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test an OpenURL for an article.
-     *
-     * @return void
      */
     public function testArticleOpenURL(): void
     {
@@ -96,8 +90,6 @@ class SolrDefaultTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test an OpenURL for a journal.
-     *
-     * @return void
      */
     public function testJournalOpenURL(): void
     {
@@ -114,8 +106,6 @@ class SolrDefaultTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test an OpenURL for an unknown material type with no ISBN or ISSN.
-     *
-     * @return void
      */
     public function testUnknownTypeOpenURL(): void
     {
@@ -132,8 +122,6 @@ class SolrDefaultTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test an OpenURL for an unknown material type with only ISBNs.
-     *
-     * @return void
      */
     public function testUnknownTypeOnlyISBNsOpenURL(): void
     {
@@ -149,8 +137,6 @@ class SolrDefaultTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test an OpenURL for an unknown material type with both ISBN and ISSN.
-     *
-     * @return void
      */
     public function testUnknownTypeBothISBNsandISSNsOpenURL(): void
     {
@@ -167,8 +153,6 @@ class SolrDefaultTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test Dublin Core conversion.
-     *
-     * @return void
      */
     public function testDublinCore(): void
     {
@@ -179,8 +163,6 @@ class SolrDefaultTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getContainerRecordID for a record.
-     *
-     * @return void
      */
     public function testGetContainerRecordID(): void
     {
@@ -189,8 +171,6 @@ class SolrDefaultTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getChildRecordCount for a record.
-     *
-     * @return void
      */
     public function testGetChildRecordCount(): void
     {
@@ -199,8 +179,6 @@ class SolrDefaultTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getHighlightedTitle for a record.
-     *
-     * @return void
      */
     public function testGetHighlightedTitle(): void
     {
@@ -209,8 +187,6 @@ class SolrDefaultTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getHighlightedSnippet for an empty record.
-     *
-     * @return void
      */
     public function testEmptyGetHighlightedSnippet(): void
     {
@@ -219,8 +195,6 @@ class SolrDefaultTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getHighlightedSnippet for a record when empty snippet data is given.
-     *
-     * @return void
      */
     public function testGetHighlightedSnippetAllEmpty(): void
     {
@@ -235,8 +209,6 @@ class SolrDefaultTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getHighlightedSnippet for a record when the first snippet is empty.
-     *
-     * @return void
      */
     public function testGetHighlightedSnippetFirstEmpty(): void
     {
@@ -255,8 +227,6 @@ class SolrDefaultTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getHighlightedSnippet for a record when multiple preferred snippet fields exist.
-     *
-     * @return void
      */
     public function testGetHighlightedSnippetInPreferredFieldOrder(): void
     {
@@ -278,8 +248,6 @@ class SolrDefaultTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getHighlightedSnippet for a record when no preferred snippet fields exist.
-     *
-     * @return void
      */
     public function testGetHighlightedSnippetNonForbiddenField(): void
     {
@@ -301,8 +269,6 @@ class SolrDefaultTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test HighlightDetails for a record.
-     *
-     * @return void
      */
     public function testHighlightDetails(): void
     {
@@ -314,8 +280,6 @@ class SolrDefaultTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getRawAuthorHighlights for a record.
-     *
-     * @return void
      */
     public function testGetRawAuthorHighlights(): void
     {

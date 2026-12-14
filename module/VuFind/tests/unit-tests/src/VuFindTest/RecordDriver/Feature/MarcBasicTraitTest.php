@@ -47,8 +47,6 @@ class MarcBasicTraitTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test methods in MarcBasicTrait.
-     *
-     * @return void
      */
     public function testMarcBasicTrait(): void
     {
@@ -91,8 +89,6 @@ class MarcBasicTraitTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test methods in MarcBasicTrait with missing fields.
-     *
-     * @return void
      */
     public function testMarcBasicTraitMissingFields(): void
     {

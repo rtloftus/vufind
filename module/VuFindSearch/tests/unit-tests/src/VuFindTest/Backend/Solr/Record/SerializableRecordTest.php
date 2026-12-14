@@ -44,8 +44,6 @@ class SerializableRecordTest extends \PHPUnit\Framework\TestCase
 {
     /**
      * Test field retrieval.
-     *
-     * @return void
      */
     public function testGetFields(): void
     {

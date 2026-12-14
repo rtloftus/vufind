@@ -47,8 +47,6 @@ class FacetCloudTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getEmptyResults().
-     *
-     * @return void
      */
     public function testGetFacetLimit(): void
     {

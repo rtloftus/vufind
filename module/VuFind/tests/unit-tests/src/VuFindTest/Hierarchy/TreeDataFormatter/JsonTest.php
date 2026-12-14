@@ -46,8 +46,6 @@ class JsonTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Tests method `getHierarchyPositionsInParents`.
-     *
-     * @return void
      */
     public function testGetHierarchyPositionsInParents(): void
     {

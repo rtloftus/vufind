@@ -42,8 +42,6 @@ class SearchViewsTest extends \VuFindTest\Integration\MinkTestCase
 {
     /**
      * Test that AJAX availability status is working in grid view.
-     *
-     * @return void
      */
     public function testGridAjaxStatus(): void
     {

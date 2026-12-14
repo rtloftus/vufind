@@ -47,8 +47,6 @@ class PageLocatorTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test determining a template and renderer.
-     *
-     * @return void
      */
     public function testDetermineTemplateAndRenderer(): void
     {

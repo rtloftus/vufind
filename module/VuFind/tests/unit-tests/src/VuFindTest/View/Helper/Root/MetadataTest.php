@@ -98,8 +98,6 @@ class MetadataTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test basic functionality of the helper.
-     *
-     * @return void
      */
     public function testMetadata(): void
     {

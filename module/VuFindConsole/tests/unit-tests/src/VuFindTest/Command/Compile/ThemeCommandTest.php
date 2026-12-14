@@ -47,8 +47,6 @@ class ThemeCommandTest extends \PHPUnit\Framework\TestCase
 {
     /**
      * Test that missing parameters yield an error message.
-     *
-     * @return void
      */
     public function testWithoutParameters(): void
     {
@@ -65,8 +63,6 @@ class ThemeCommandTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test the simplest possible success case.
-     *
-     * @return void
      */
     public function testSuccessWithMinimalParameters(): void
     {
@@ -89,8 +85,6 @@ class ThemeCommandTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Simulate failure caused by existing theme and no '--force' option.
-     *
-     * @return void
      */
     public function testFailureWithMissingForce(): void
     {
@@ -120,8 +114,6 @@ class ThemeCommandTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Simulate success with '--force' option.
-     *
-     * @return void
      */
     public function testSuccessWithForceOption(): void
     {

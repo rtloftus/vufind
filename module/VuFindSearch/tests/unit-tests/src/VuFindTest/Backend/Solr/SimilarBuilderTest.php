@@ -48,8 +48,6 @@ class SimilarBuilderTest extends \PHPUnit\Framework\TestCase
 {
     /**
      * Test builder with default params.
-     *
-     * @return void
      */
     public function testDefaultParams(): void
     {
@@ -65,8 +63,6 @@ class SimilarBuilderTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test builder with an existing limit.
-     *
-     * @return void
      */
     public function testExistingLimit(): void
     {
@@ -78,8 +74,6 @@ class SimilarBuilderTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test builder with alternative id field.
-     *
-     * @return void
      */
     public function testAlternativeIdField(): void
     {
@@ -91,8 +85,6 @@ class SimilarBuilderTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test builder with different configurations.
-     *
-     * @return void
      */
     public function testMltConfig(): void
     {
@@ -129,8 +121,6 @@ class SimilarBuilderTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test builder with qt=morelikethis for legacy Solr instances.
-     *
-     * @return void
      */
     public function testUseQtParam(): void
     {
@@ -153,8 +143,6 @@ class SimilarBuilderTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test that useQtParam has no effect when the MoreLikeThis handler is used.
-     *
-     * @return void
      */
     public function testUseQtParamWithHandler(): void
     {

@@ -184,8 +184,6 @@ class CallnumberBrowseTest extends \VuFindTest\Integration\MinkTestCase
     /**
      * Test with multiple_call_nos set to first
      * and multiple_locations set to msg.
-     *
-     * @return void
      */
     public function testFirstAndMsg(): void
     {
@@ -195,8 +193,6 @@ class CallnumberBrowseTest extends \VuFindTest\Integration\MinkTestCase
     /**
      * Test with multiple_call_nos set to first
      * and multiple_locations set to msg.
-     *
-     * @return void
      */
     public function testAllAndMsg(): void
     {
@@ -206,8 +202,6 @@ class CallnumberBrowseTest extends \VuFindTest\Integration\MinkTestCase
     /**
      * Test with multiple_call_nos set to first
      * and multiple_locations set to msg.
-     *
-     * @return void
      */
     public function testMsgAndMsg(): void
     {
@@ -217,8 +211,6 @@ class CallnumberBrowseTest extends \VuFindTest\Integration\MinkTestCase
     /**
      * Test with multiple_call_nos set to first
      * and multiple_locations set to group.
-     *
-     * @return void
      */
     public function testFirstAndGroup(): void
     {
@@ -228,8 +220,6 @@ class CallnumberBrowseTest extends \VuFindTest\Integration\MinkTestCase
     /**
      * Test with multiple_call_nos set to all
      * and multiple_locations set to msg.
-     *
-     * @return void
      */
     public function testAllAndGroup(): void
     {
@@ -239,8 +229,6 @@ class CallnumberBrowseTest extends \VuFindTest\Integration\MinkTestCase
     /**
      * Test with multiple_call_nos set to msg
      * and multiple_locations set to group.
-     *
-     * @return void
      */
     public function testMsgAndGroup(): void
     {
@@ -249,8 +237,6 @@ class CallnumberBrowseTest extends \VuFindTest\Integration\MinkTestCase
 
     /**
      * Test with show_full_status set to true.
-     *
-     * @return void
      */
     public function testStatusFull(): void
     {

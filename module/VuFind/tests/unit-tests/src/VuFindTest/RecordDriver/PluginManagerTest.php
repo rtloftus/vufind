@@ -56,8 +56,6 @@ class PluginManagerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test expected interface.
-     *
-     * @return void
      */
     public function testExpectedInterface(): void
     {

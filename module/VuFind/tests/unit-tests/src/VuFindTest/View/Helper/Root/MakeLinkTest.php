@@ -56,8 +56,6 @@ class MakeLinkTest extends \VuFindTest\Unit\AbstractMakeTagTestCase
 
     /**
      * Test that responds to common inputs.
-     *
-     * @return void
      */
     public function testLink(): void
     {
@@ -81,8 +79,6 @@ class MakeLinkTest extends \VuFindTest\Unit\AbstractMakeTagTestCase
 
     /**
      * Test that helper returns unescaped text when href is falsey.
-     *
-     * @return void
      */
     public function testSpan(): void
     {
@@ -95,8 +91,6 @@ class MakeLinkTest extends \VuFindTest\Unit\AbstractMakeTagTestCase
 
     /**
      * Test that responds to common inputs.
-     *
-     * @return void
      */
     public function testAttributes(): void
     {
@@ -144,8 +138,6 @@ class MakeLinkTest extends \VuFindTest\Unit\AbstractMakeTagTestCase
 
     /**
      * Test escaping with other plugins.
-     *
-     * @return void
      */
     public function testOptionEscaping(): void
     {
@@ -183,8 +175,6 @@ class MakeLinkTest extends \VuFindTest\Unit\AbstractMakeTagTestCase
 
     /**
      * Test that helper obeys options.
-     *
-     * @return void
      */
     public function testOptionProxy(): void
     {

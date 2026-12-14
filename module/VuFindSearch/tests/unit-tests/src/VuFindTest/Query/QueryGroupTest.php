@@ -46,8 +46,6 @@ class QueryGroupTest extends TestCase
 {
     /**
      * Test containsTerm() method.
-     *
-     * @return void
      */
     public function testContainsTerm(): void
     {
@@ -67,8 +65,6 @@ class QueryGroupTest extends TestCase
 
     /**
      * Test getAllTerms() method.
-     *
-     * @return void
      */
     public function testGetAllTerms(): void
     {
@@ -78,8 +74,6 @@ class QueryGroupTest extends TestCase
 
     /**
      * Test replaceTerm() method.
-     *
-     * @return void
      */
     public function testReplaceTerm(): void
     {
@@ -90,8 +84,6 @@ class QueryGroupTest extends TestCase
 
     /**
      * Test replaceTerm() method with and without normalization using complex input.
-     *
-     * @return void
      */
     public function testReplaceTermWithNormalization(): void
     {
@@ -108,8 +100,6 @@ class QueryGroupTest extends TestCase
 
     /**
      * Test QueryGroup cloning.
-     *
-     * @return void
      */
     public function testClone(): void
     {
@@ -125,8 +115,6 @@ class QueryGroupTest extends TestCase
 
     /**
      * Test setting/clearing of reduced handler.
-     *
-     * @return void
      */
     public function testReducedHandler(): void
     {
@@ -139,8 +127,6 @@ class QueryGroupTest extends TestCase
 
     /**
      * Test setting an invalid operator.
-     *
-     * @return void
      */
     public function testIllegalOperator(): void
     {
@@ -153,8 +139,6 @@ class QueryGroupTest extends TestCase
 
     /**
      * Test detection of normalized terms.
-     *
-     * @return void
      */
     public function testContainsTermWithNormalization(): void
     {

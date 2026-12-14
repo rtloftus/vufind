@@ -79,8 +79,6 @@ class RouterTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test a record driver with no thumbnail data.
-     *
-     * @return void
      */
     public function testUnsupportedThumbnail(): void
     {
@@ -91,8 +89,6 @@ class RouterTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test a record driver with static thumbnail data.
-     *
-     * @return void
      */
     public function testStaticUrl(): void
     {
@@ -105,8 +101,6 @@ class RouterTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test a record driver with dynamic thumbnail data.
-     *
-     * @return void
      */
     public function testDynamicUrl(): void
     {

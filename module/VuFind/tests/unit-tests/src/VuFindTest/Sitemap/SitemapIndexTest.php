@@ -44,8 +44,6 @@ class SitemapIndexTest extends \PHPUnit\Framework\TestCase
 {
     /**
      * Test toString().
-     *
-     * @return void
      */
     public function testToString(): void
     {

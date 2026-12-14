@@ -45,8 +45,6 @@ class KeepAliveTest extends \VuFindTest\Unit\AjaxHandlerTestCase
 {
     /**
      * Test the AJAX handler's basic response.
-     *
-     * @return void
      */
     public function testResponse(): void
     {

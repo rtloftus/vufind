@@ -463,8 +463,6 @@ class LuceneSyntaxHelperTest extends \PHPUnit\Framework\TestCase
      *
      * @param string $input    Input string
      * @param string $expected Expected result
-     *
-     * @return void
      */
     #[\PHPUnit\Framework\Attributes\DataProvider('unquotedNormalizationProvider')]
     public function testUnquotedNormalization(string $input, string $expected): void

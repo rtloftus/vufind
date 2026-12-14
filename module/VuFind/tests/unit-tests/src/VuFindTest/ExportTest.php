@@ -46,8 +46,6 @@ class ExportTest extends \PHPUnit\Framework\TestCase
 {
     /**
      * Test options using legacy (deprecated) configuration.
-     *
-     * @return void
      */
     public function testGetBulkOptionsLegacy(): void
     {
@@ -69,8 +67,6 @@ class ExportTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test active formats.
-     *
-     * @return void
      */
     public function testGetActiveFormats(): void
     {
@@ -92,8 +88,6 @@ class ExportTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test "needs redirect".
-     *
-     * @return void
      */
     public function testNeedsRedirect(): void
     {
@@ -108,8 +102,6 @@ class ExportTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test non-XML case of process group.
-     *
-     * @return void
      */
     public function testProcessGroupNonXML(): void
     {
@@ -121,8 +113,6 @@ class ExportTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test XML case of process group.
-     *
-     * @return void
      */
     public function testProcessGroupXML(): void
     {
@@ -147,8 +137,6 @@ class ExportTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test recordSupportsFormat.
-     *
-     * @return void
      */
     public function testRecordSupportsFormat(): void
     {
@@ -176,8 +164,6 @@ class ExportTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getFormatsForRecord.
-     *
-     * @return void
      */
     public function testGetFormatsForRecord(): void
     {
@@ -195,8 +181,6 @@ class ExportTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getFormatsForRecords.
-     *
-     * @return void
      */
     public function testGetFormatsForRecords(): void
     {
@@ -222,8 +206,6 @@ class ExportTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getHeaders.
-     *
-     * @return void
      */
     public function testGetHeaders(): void
     {
@@ -234,8 +216,6 @@ class ExportTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getRedirectUrl.
-     *
-     * @return void
      */
     public function testGetRedirectUrl(): void
     {

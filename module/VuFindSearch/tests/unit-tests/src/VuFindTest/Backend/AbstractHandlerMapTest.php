@@ -46,8 +46,6 @@ class AbstractHandlerMapTest extends TestCase
 {
     /**
      * Test parameter preparation, defaults.
-     *
-     * @return void
      */
     public function testPrepareDefaults(): void
     {
@@ -77,8 +75,6 @@ class AbstractHandlerMapTest extends TestCase
 
     /**
      * Test parameter preparation, appends.
-     *
-     * @return void
      */
     public function testPrepareAppends(): void
     {
@@ -103,8 +99,6 @@ class AbstractHandlerMapTest extends TestCase
 
     /**
      * Test parameter preparation, invariants.
-     *
-     * @return void
      */
     public function testPrepareInvariants(): void
     {

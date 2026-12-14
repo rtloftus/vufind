@@ -58,8 +58,6 @@ class SolrTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Check AlphaBrowse "see also" functionality.
-     *
-     * @return void
      */
     public function testAlphaBrowseSeeAlso(): void
     {
@@ -76,8 +74,6 @@ class SolrTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Check AlphaBrowse "use instead" functionality.
-     *
-     * @return void
      */
     public function testAlphaBrowseUseInstead(): void
     {
@@ -95,8 +91,6 @@ class SolrTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Check that expected Dewey values are present (tests VUFIND-701).
-     *
-     * @return void
      */
     public function testDeweyValues(): void
     {
@@ -116,8 +110,6 @@ class SolrTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Check that the terms handler is working.
-     *
-     * @return void
      */
     public function testTermsHandler(): void
     {

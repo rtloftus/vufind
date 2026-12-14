@@ -42,8 +42,6 @@ class JumpToRecordTest extends \VuFindTest\Integration\MinkTestCase
 {
     /**
      * Test that we can jump to the first record in a single-record result set.
-     *
-     * @return void
      */
     public function testJumpToFirst(): void
     {
@@ -72,8 +70,6 @@ class JumpToRecordTest extends \VuFindTest\Integration\MinkTestCase
     /**
      * Same as the previous test, but without switching on the jump setting; this
      * should result in a result list.
-     *
-     * @return void
      */
     public function testDoNotJumpToFirst(): void
     {

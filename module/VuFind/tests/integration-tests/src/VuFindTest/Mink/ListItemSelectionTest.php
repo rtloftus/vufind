@@ -362,8 +362,6 @@ final class ListItemSelectionTest extends \VuFindTest\Integration\MinkTestCase
     /**
      * Sets up a favorite for the following tests.
      * Creates a user and adds 100 item to the favorite list.
-     *
-     * @return void
      */
     public function testPrepareFavoriteList(): void
     {
@@ -401,8 +399,6 @@ final class ListItemSelectionTest extends \VuFindTest\Integration\MinkTestCase
 
     /**
      * Test with disabled multi page selection and no select all checkboxes.
-     *
-     * @return void
      */
     #[\PHPUnit\Framework\Attributes\Depends('testPrepareFavoriteList')]
     public function testDisabledMultiPageSelectionCheckboxTypeNone(): void
@@ -433,8 +429,6 @@ final class ListItemSelectionTest extends \VuFindTest\Integration\MinkTestCase
 
     /**
      * Test with disabled multi page selection and select all on page checkbox.
-     *
-     * @return void
      */
     #[\PHPUnit\Framework\Attributes\Depends('testPrepareFavoriteList')]
     public function testDisabledMultiPageSelectionCheckboxTypeOnPage(): void
@@ -483,8 +477,6 @@ final class ListItemSelectionTest extends \VuFindTest\Integration\MinkTestCase
 
     /**
      * Test with disabled multi page selection and select all global checkbox.
-     *
-     * @return void
      */
     #[\PHPUnit\Framework\Attributes\Depends('testPrepareFavoriteList')]
     public function testDisabledMultiPageSelectionCheckboxTypeGlobal(): void
@@ -501,8 +493,6 @@ final class ListItemSelectionTest extends \VuFindTest\Integration\MinkTestCase
 
     /**
      * Test with disabled multi page selection and both select all checkboxes.
-     *
-     * @return void
      */
     #[\PHPUnit\Framework\Attributes\Depends('testPrepareFavoriteList')]
     public function testDisabledMultiPageSelectionCheckboxTypeBoth(): void
@@ -519,8 +509,6 @@ final class ListItemSelectionTest extends \VuFindTest\Integration\MinkTestCase
 
     /**
      * Test with multi page selection and no select all checkboxes.
-     *
-     * @return void
      */
     #[\PHPUnit\Framework\Attributes\Depends('testPrepareFavoriteList')]
     public function testMultiPageSelectionCheckboxTypeNone(): void
@@ -560,8 +548,6 @@ final class ListItemSelectionTest extends \VuFindTest\Integration\MinkTestCase
 
     /**
      * Test with multi page selection and select all on page checkbox.
-     *
-     * @return void
      */
     #[\PHPUnit\Framework\Attributes\Depends('testPrepareFavoriteList')]
     public function testMultiPageSelectionCheckboxTypeOnPage(): void
@@ -613,8 +599,6 @@ final class ListItemSelectionTest extends \VuFindTest\Integration\MinkTestCase
 
     /**
      * Test with multi page selection and select all global checkbox.
-     *
-     * @return void
      */
     #[\PHPUnit\Framework\Attributes\Depends('testPrepareFavoriteList')]
     public function testMultiPageSelectionCheckboxTypeGlobal(): void
@@ -682,8 +666,6 @@ final class ListItemSelectionTest extends \VuFindTest\Integration\MinkTestCase
 
     /**
      * Test with multi page selection and both select all checkboxes.
-     *
-     * @return void
      */
     #[\PHPUnit\Framework\Attributes\Depends('testPrepareFavoriteList')]
     public function testMultiPageSelectionCheckboxTypeBoth(): void

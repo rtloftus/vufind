@@ -44,8 +44,6 @@ class SlotTest extends \PHPUnit\Framework\TestCase
 {
     /**
      * Test the helper.
-     *
-     * @return void
      */
     public function testInstance(): void
     {
@@ -56,8 +54,6 @@ class SlotTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test get value of slot.
-     *
-     * @return void
      */
     public function testGet(): void
     {
@@ -75,8 +71,6 @@ class SlotTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test setting value of slot blocking later sets.
-     *
-     * @return void
      */
     public function testSet(): void
     {
@@ -121,8 +115,6 @@ class SlotTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test capturing echo with start and end.
-     *
-     * @return void
      */
     public function testCapture(): void
     {
@@ -143,8 +135,6 @@ class SlotTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test clearing blocks and allowing for override.
-     *
-     * @return void
      */
     public function testClear(): void
     {
@@ -167,8 +157,6 @@ class SlotTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test prepending more to blocks.
-     *
-     * @return void
      */
     public function testPrepend(): void
     {
@@ -209,8 +197,6 @@ class SlotTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test appending more to blocks.
-     *
-     * @return void
      */
     public function testAppend(): void
     {
@@ -251,8 +237,6 @@ class SlotTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test nested slots.
-     *
-     * @return void
      */
     public function testNesting(): void
     {
@@ -273,8 +257,6 @@ class SlotTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test nested slots showing that children don't appear in parent without echo.
-     *
-     * @return void
      */
     public function testNestingWithoutEcho(): void
     {

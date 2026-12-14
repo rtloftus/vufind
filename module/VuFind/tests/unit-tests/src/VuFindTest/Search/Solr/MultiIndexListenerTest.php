@@ -139,8 +139,6 @@ class MultiIndexListenerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Strip fields from a field facet.
-     *
-     * @return void
      */
     public function testStripFacetFields(): void
     {
@@ -165,8 +163,6 @@ class MultiIndexListenerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test that loading a record overrides the shard settings.
-     *
-     * @return void
      */
     public function testAllShardsUsedForRecordRetrieval(): void
     {
@@ -192,8 +188,6 @@ class MultiIndexListenerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test attaching listener.
-     *
-     * @return void
      */
     public function testAttach(): void
     {
@@ -208,8 +202,6 @@ class MultiIndexListenerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Apply strip to empty specs.
-     *
-     * @return void
      */
     public function testStripSpecsEmptySpecs(): void
     {
@@ -220,8 +212,6 @@ class MultiIndexListenerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Don't strip anything.
-     *
-     * @return void
      */
     public function testStripSpecsNoFieldsToStrip(): void
     {
@@ -231,8 +221,6 @@ class MultiIndexListenerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Strip specs.
-     *
-     * @return void
      */
     public function testStripSpecsStrip(): void
     {
@@ -259,8 +247,6 @@ class MultiIndexListenerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Strip an entire QueryFields section.
-     *
-     * @return void
      */
     public function testStripSpecsAllQueryFields(): void
     {

@@ -67,8 +67,6 @@ class DemoTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test that patron login method always returns a fake user.
-     *
-     * @return void
      */
     public function testPatronLogin(): void
     {

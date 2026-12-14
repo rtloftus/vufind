@@ -45,8 +45,6 @@ class RecordCollectionFactoryTest extends TestCase
 {
     /**
      * Test constructor exception.
-     *
-     * @return void
      */
     public function testConstructorRequiresValidFactoryFunction(): void
     {
@@ -58,8 +56,6 @@ class RecordCollectionFactoryTest extends TestCase
 
     /**
      * Test invalid input.
-     *
-     * @return void
      */
     public function testInvalidInput(): void
     {

@@ -44,8 +44,6 @@ class IpAddressUtilsTest extends \PHPUnit\Framework\TestCase
 {
     /**
      * Test normalizeIp().
-     *
-     * @return void
      */
     public function testNormalizeIp(): void
     {
@@ -79,8 +77,6 @@ class IpAddressUtilsTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test isInRange().
-     *
-     * @return void
      */
     public function testIsInRange(): void
     {
@@ -137,8 +133,6 @@ class IpAddressUtilsTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test truncate().
-     *
-     * @return void
      */
     public function testTruncate(): void
     {

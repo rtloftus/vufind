@@ -47,8 +47,6 @@ class RawXMLDocumentTest extends TestCase
 {
     /**
      * Test creation of XML document.
-     *
-     * @return void
      */
     public function testBasicBehavior(): void
     {

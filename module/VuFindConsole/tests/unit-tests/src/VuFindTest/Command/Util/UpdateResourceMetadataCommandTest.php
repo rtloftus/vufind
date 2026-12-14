@@ -72,8 +72,6 @@ class UpdateResourceMetadataCommandTest extends \PHPUnit\Framework\TestCase
      *
      * @param array $commandParams      Command-line parameters
      * @param array $expectedFindParams Expected params to resource service's findMetadataToUpdate method
-     *
-     * @return void
      */
     #[\PHPUnit\Framework\Attributes\DataProvider('updateProvider')]
     public function testUpdate(array $commandParams, array $expectedFindParams): void

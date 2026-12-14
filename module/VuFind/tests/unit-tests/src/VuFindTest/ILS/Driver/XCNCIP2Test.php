@@ -758,8 +758,6 @@ class XCNCIP2Test extends \VuFindTest\Unit\ILSDriverTestCase
 
     /**
      * Test getMyTransactions.
-     *
-     * @return void
      */
     public function testGetMyTransactions(): void
     {
@@ -782,8 +780,6 @@ class XCNCIP2Test extends \VuFindTest\Unit\ILSDriverTestCase
 
     /**
      * Test disable renewals configuration.
-     *
-     * @return void
      */
     public function testDisableRenewalsConfiguration(): void
     {
@@ -850,8 +846,6 @@ class XCNCIP2Test extends \VuFindTest\Unit\ILSDriverTestCase
 
     /**
      * Test getMyFines.
-     *
-     * @return void
      */
     public function testGetMyFines(): void
     {
@@ -874,8 +868,6 @@ class XCNCIP2Test extends \VuFindTest\Unit\ILSDriverTestCase
 
     /**
      * Test patronLogin.
-     *
-     * @return void
      */
     public function testPatronLogin(): void
     {
@@ -893,8 +885,6 @@ class XCNCIP2Test extends \VuFindTest\Unit\ILSDriverTestCase
 
     /**
      * Test getMyHolds.
-     *
-     * @return void
      */
     public function testGetMyHolds(): void
     {
@@ -917,8 +907,6 @@ class XCNCIP2Test extends \VuFindTest\Unit\ILSDriverTestCase
 
     /**
      * Test getMyProfile.
-     *
-     * @return void
      */
     public function testGetMyProfile(): void
     {
@@ -941,8 +929,6 @@ class XCNCIP2Test extends \VuFindTest\Unit\ILSDriverTestCase
 
     /**
      * Test getMyStorageRetrievalRequests.
-     *
-     * @return void
      */
     public function testGetMyStorageRetrievalRequests(): void
     {
@@ -965,8 +951,6 @@ class XCNCIP2Test extends \VuFindTest\Unit\ILSDriverTestCase
 
     /**
      * Test getStatuses.
-     *
-     * @return void
      */
     public function testGetStatuses(): void
     {
@@ -984,8 +968,6 @@ class XCNCIP2Test extends \VuFindTest\Unit\ILSDriverTestCase
 
     /**
      * Test getHolding.
-     *
-     * @return void
      */
     public function testGetHolding(): void
     {
@@ -1015,8 +997,6 @@ class XCNCIP2Test extends \VuFindTest\Unit\ILSDriverTestCase
 
     /**
      * Test getPickUpLocations.
-     *
-     * @return void
      */
     public function testGetPickupLocations(): void
     {
@@ -1074,8 +1054,6 @@ class XCNCIP2Test extends \VuFindTest\Unit\ILSDriverTestCase
 
     /**
      * Test placeHold.
-     *
-     * @return void
      */
     public function testPlaceHold(): void
     {
@@ -1104,8 +1082,6 @@ class XCNCIP2Test extends \VuFindTest\Unit\ILSDriverTestCase
 
     /**
      * Test placeStorageRetrievalRequest.
-     *
-     * @return void
      */
     public function testPlaceStorageRetrievalRequest(): void
     {
@@ -1134,8 +1110,6 @@ class XCNCIP2Test extends \VuFindTest\Unit\ILSDriverTestCase
 
     /**
      * Test cancelHolds.
-     *
-     * @return void
      */
     public function testCancelHolds(): void
     {
@@ -1163,8 +1137,6 @@ class XCNCIP2Test extends \VuFindTest\Unit\ILSDriverTestCase
 
     /**
      * Test cancelHolds.
-     *
-     * @return void
      */
     public function testCancelStorageRetrievalRequests(): void
     {
@@ -1192,8 +1164,6 @@ class XCNCIP2Test extends \VuFindTest\Unit\ILSDriverTestCase
 
     /**
      * Test renewMyItems.
-     *
-     * @return void
      */
     public function testRenewMyItems(): void
     {
@@ -1317,8 +1287,6 @@ class XCNCIP2Test extends \VuFindTest\Unit\ILSDriverTestCase
 
     /**
      * Test methods for creating NCIP requests.
-     *
-     * @return void
      */
     public function testGetRequestMethods(): void
     {
@@ -1341,8 +1309,6 @@ class XCNCIP2Test extends \VuFindTest\Unit\ILSDriverTestCase
     /**
      * Test that getCancelRequest throws exception without mandatory parameters
      * (itemId or requestId).
-     *
-     * @return void
      */
     public function testGetCancelRequestException(): void
     {
@@ -1426,7 +1392,6 @@ class XCNCIP2Test extends \VuFindTest\Unit\ILSDriverTestCase
     /**
      * Test parse problem method.
      *
-     * @return void
      * @throws \ReflectionException
      */
     public function testParseProblem(): void
@@ -1445,8 +1410,6 @@ class XCNCIP2Test extends \VuFindTest\Unit\ILSDriverTestCase
 
     /**
      * Test other accepted HTTP status code configuration.
-     *
-     * @return void
      */
     public function testAcceptOtherHttpStastusCodes(): void
     {
@@ -1513,7 +1476,6 @@ class XCNCIP2Test extends \VuFindTest\Unit\ILSDriverTestCase
     /**
      * Test invalidateResponseCache.
      *
-     * @return void
      * @throws \ReflectionException
      */
     public function testInvalidateResponseCache(): void
@@ -1542,7 +1504,6 @@ class XCNCIP2Test extends \VuFindTest\Unit\ILSDriverTestCase
     /**
      * Test getBib method.
      *
-     * @return void
      * @throws \ReflectionException
      */
     public function testGetBib(): void
@@ -1563,7 +1524,6 @@ class XCNCIP2Test extends \VuFindTest\Unit\ILSDriverTestCase
     /**
      * Test init method.
      *
-     * @return void
      * @throws ILSException
      */
     public function testInitDriver(): void

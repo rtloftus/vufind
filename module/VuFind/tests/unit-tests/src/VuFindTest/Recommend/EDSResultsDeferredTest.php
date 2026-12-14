@@ -42,8 +42,6 @@ class EDSResultsDeferredTest extends \VuFindTest\Unit\RecommendDeferredTestCase
 {
     /**
      * Test standard operation.
-     *
-     * @return void
      */
     public function testStandardOperation(): void
     {
@@ -61,8 +59,6 @@ class EDSResultsDeferredTest extends \VuFindTest\Unit\RecommendDeferredTestCase
     /**
      * Test behavior when lookfor is an array (unexpected, but possible through
      * query manipulation).
-     *
-     * @return void
      */
     public function testLookforArray(): void
     {

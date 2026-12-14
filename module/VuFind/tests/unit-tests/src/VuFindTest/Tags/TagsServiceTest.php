@@ -65,8 +65,6 @@ class TagsServiceTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test tag parsing.
-     *
-     * @return void
      */
     public function testTagParsing(): void
     {
@@ -78,8 +76,6 @@ class TagsServiceTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test empty tag parsing.
-     *
-     * @return void
      */
     public function testEmptyTagParsing(): void
     {
@@ -88,8 +84,6 @@ class TagsServiceTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test deduplication.
-     *
-     * @return void
      */
     public function testDeduplication(): void
     {
@@ -98,8 +92,6 @@ class TagsServiceTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test truncation.
-     *
-     * @return void
      */
     public function testTruncation(): void
     {

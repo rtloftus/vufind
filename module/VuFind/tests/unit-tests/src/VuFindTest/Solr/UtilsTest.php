@@ -44,8 +44,6 @@ class UtilsTest extends \PHPUnit\Framework\TestCase
 {
     /**
      * Test parseRange functionality.
-     *
-     * @return void
      */
     public function testParseRange(): void
     {
@@ -111,8 +109,6 @@ class UtilsTest extends \PHPUnit\Framework\TestCase
      * @param string  $date     Date string
      * @param bool    $rangeEnd Is this the end of a range?
      * @param ?string $expected Expected result
-     *
-     * @return void
      */
     #[\PHPUnit\Framework\Attributes\DataProvider('sanitizeDateProvider')]
     public function testSanitizeDate($date, $rangeEnd, $expected): void

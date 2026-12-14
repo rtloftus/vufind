@@ -56,8 +56,6 @@ class DeletesCommandTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test that missing parameters yield an error message.
-     *
-     * @return void
      */
     public function testWithoutParameters(): void
     {
@@ -75,8 +73,6 @@ class DeletesCommandTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test that missing file yields an error message.
-     *
-     * @return void
      */
     public function testWithMissingFile(): void
     {
@@ -93,8 +89,6 @@ class DeletesCommandTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test success with a flat file and default index.
-     *
-     * @return void
      */
     public function testSuccessWithFlatFileAndDefaultIndex(): void
     {
@@ -116,8 +110,6 @@ class DeletesCommandTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test success with a flat file, ID prefix and default index.
-     *
-     * @return void
      */
     public function testSuccessWithFlatFileIdPrefixAndDefaultIndex(): void
     {
@@ -140,8 +132,6 @@ class DeletesCommandTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test success with a MARC file and non-default index.
-     *
-     * @return void
      */
     public function testSuccessWithMarcFileAndNonDefaultIndex(): void
     {

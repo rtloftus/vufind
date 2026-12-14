@@ -62,8 +62,6 @@ class ConnectorTest extends TestCase
 
     /**
      * Test record retrieval.
-     *
-     * @return void
      */
     public function testRetrieve(): void
     {
@@ -76,8 +74,6 @@ class ConnectorTest extends TestCase
 
     /**
      * Test retrieving a non-existent record returns a response.
-     *
-     * @return void
      */
     public function testRetrieveMissingRecord(): void
     {
@@ -88,8 +84,6 @@ class ConnectorTest extends TestCase
 
     /**
      * Test RemoteErrorException is thrown on a remote 5xx error.
-     *
-     * @return void
      */
     public function testInternalServerError(): void
     {
@@ -102,8 +96,6 @@ class ConnectorTest extends TestCase
 
     /**
      * Test RequestErrorException is thrown on a remote 4xx error.
-     *
-     * @return void
      */
     public function testBadRequestError(): void
     {
@@ -116,8 +108,6 @@ class ConnectorTest extends TestCase
 
     /**
      * Test writing a CSV document.
-     *
-     * @return void
      */
     public function testWriteCSV(): void
     {
@@ -139,8 +129,6 @@ class ConnectorTest extends TestCase
 
     /**
      * Test writing a JSON document.
-     *
-     * @return void
      */
     public function testWriteJSON(): void
     {
@@ -169,8 +157,6 @@ class ConnectorTest extends TestCase
 
     /**
      * Test caching.
-     *
-     * @return void
      */
     public function testCaching(): void
     {
@@ -209,8 +195,6 @@ class ConnectorTest extends TestCase
 
     /**
      * Test simple getters.
-     *
-     * @return void
      */
     public function testGetters(): void
     {
@@ -232,8 +216,6 @@ class ConnectorTest extends TestCase
 
     /**
      * Test callWithHttpOptions.
-     *
-     * @return void
      */
     public function testCallWithHttpOptions(): void
     {
@@ -271,8 +253,6 @@ class ConnectorTest extends TestCase
 
     /**
      * Test that making a request calls the HTTP client factory.
-     *
-     * @return void
      */
     public function testClientCreation(): void
     {

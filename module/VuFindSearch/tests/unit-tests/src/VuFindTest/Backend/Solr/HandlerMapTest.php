@@ -45,8 +45,6 @@ class HandlerMapTest extends TestCase
 {
     /**
      * Test exception on duplicate fallback handler.
-     *
-     * @return void
      */
     public function testSetHandlerMapThrowsOnDuplicateFallback(): void
     {
@@ -62,8 +60,6 @@ class HandlerMapTest extends TestCase
 
     /**
      * Test exception on duplicate handler.
-     *
-     * @return void
      */
     public function testSetHandlerMapThrowsOnDuplicateFunctionHandler(): void
     {
@@ -79,8 +75,6 @@ class HandlerMapTest extends TestCase
 
     /**
      * Test exception on undefined handler.
-     *
-     * @return void
      */
     public function testGetHandlerThrowsOnUndefinedFunctionHandler(): void
     {
@@ -93,8 +87,6 @@ class HandlerMapTest extends TestCase
 
     /**
      * Test exception on unexpected type.
-     *
-     * @return void
      */
     public function testGetParametersThrowsOnUndefinedType(): void
     {
@@ -107,8 +99,6 @@ class HandlerMapTest extends TestCase
 
     /**
      * Test exception on unexpected type.
-     *
-     * @return void
      */
     public function testSetParametersThrowsOnUndefinedType(): void
     {
@@ -121,8 +111,6 @@ class HandlerMapTest extends TestCase
 
     /**
      * Test retrieve defaults, appends, invariants.
-     *
-     * @return void
      */
     public function testGetDefaultsAppendsInvariants(): void
     {
@@ -152,8 +140,6 @@ class HandlerMapTest extends TestCase
 
     /**
      * Test defaults, appends, invariants for pure fallback definitions.
-     *
-     * @return void
      *
      * @see https://vufind.org/jira/browse/VUFIND-820 VUFIND-820
      */
@@ -185,8 +171,6 @@ class HandlerMapTest extends TestCase
 
     /**
      * Test addParameter.
-     *
-     * @return void
      */
     public function testAddParameter(): void
     {

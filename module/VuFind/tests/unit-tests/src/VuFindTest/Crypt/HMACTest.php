@@ -44,8 +44,6 @@ class HMACTest extends \PHPUnit\Framework\TestCase
 {
     /**
      * Test hashing.
-     *
-     * @return void
      */
     public function testHash(): void
     {

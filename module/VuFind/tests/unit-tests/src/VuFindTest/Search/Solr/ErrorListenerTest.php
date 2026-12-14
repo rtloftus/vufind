@@ -51,8 +51,6 @@ class ErrorListenerTest extends TestCase
 
     /**
      * Detect parser error response.
-     *
-     * @return void
      */
     public function testDetectParseError(): void
     {
@@ -73,8 +71,6 @@ class ErrorListenerTest extends TestCase
 
     /**
      * Detect parser error response.
-     *
-     * @return void
      */
     public function testDetectUndefinedFieldError(): void
     {

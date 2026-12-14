@@ -256,8 +256,6 @@ class IdentifierLinksLookupTest extends \VuFindTest\Unit\AjaxHandlerTestCase
 
     /**
      * Test an identifier link lookup in two handlers, with "first" mode turned on by default.
-     *
-     * @return void
      */
     public function testFirstDefaultLookup(): void
     {
@@ -294,8 +292,6 @@ class IdentifierLinksLookupTest extends \VuFindTest\Unit\AjaxHandlerTestCase
 
     /**
      * Test an identifier link lookup in two handlers, with "first" mode turned on explicitly.
-     *
-     * @return void
      */
     public function testFirstExplicitLookup(): void
     {
@@ -335,8 +331,6 @@ class IdentifierLinksLookupTest extends \VuFindTest\Unit\AjaxHandlerTestCase
     /**
      * Test an identifier link lookup in two handlers, with "first" mode turned on explicitly,
      * where each handler returns results for a different DOI.
-     *
-     * @return void
      */
     public function testFirstExplicitLookupMultipleDOIs(): void
     {
@@ -388,8 +382,6 @@ class IdentifierLinksLookupTest extends \VuFindTest\Unit\AjaxHandlerTestCase
 
     /**
      * Test an identifier link lookup in two handlers, with "merge" mode turned on.
-     *
-     * @return void
      */
     public function testMergeLookup(): void
     {

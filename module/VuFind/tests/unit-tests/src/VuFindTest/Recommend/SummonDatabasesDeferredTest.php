@@ -42,8 +42,6 @@ class SummonDatabasesDeferredTest extends \VuFindTest\Unit\RecommendDeferredTest
 {
     /**
      * Test standard operation.
-     *
-     * @return void
      */
     public function testStandardOperation(): void
     {

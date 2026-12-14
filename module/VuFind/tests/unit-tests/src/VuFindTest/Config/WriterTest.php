@@ -47,8 +47,6 @@ class WriterTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test reading from a file.
-     *
-     * @return void
      */
     public function testReadFile(): void
     {
@@ -62,8 +60,6 @@ class WriterTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test constructing text from an array.
-     *
-     * @return void
      */
     public function testReadArray(): void
     {
@@ -92,8 +88,6 @@ class WriterTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test reading from a string.
-     *
-     * @return void
      */
     public function testReadString(): void
     {
@@ -104,8 +98,6 @@ class WriterTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test constructing text from a non-associative array.
-     *
-     * @return void
      */
     public function testStandardArray(): void
     {
@@ -119,8 +111,6 @@ class WriterTest extends \PHPUnit\Framework\TestCase
     /**
      * Test constructing text from a non-associative array with
      * non-consecutive keys.
-     *
-     * @return void
      */
     public function testOutOfOrderArray(): void
     {
@@ -133,8 +123,6 @@ class WriterTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test constructing text from an associative array.
-     *
-     * @return void
      */
     public function testAssocArray(): void
     {
@@ -149,8 +137,6 @@ class WriterTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test setting a value.
-     *
-     * @return void
      */
     public function testBasicSet(): void
     {
@@ -172,8 +158,6 @@ class WriterTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test setting a duplicate value.
-     *
-     * @return void
      */
     public function testSetDuplicateValue(): void
     {
@@ -186,8 +170,6 @@ class WriterTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test that we add a missing section at the end if necessary.
-     *
-     * @return void
      */
     public function testAddMissingSection(): void
     {
@@ -200,8 +182,6 @@ class WriterTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test that comments are maintained.
-     *
-     * @return void
      */
     public function testCommentMaintenance(): void
     {
@@ -216,8 +196,6 @@ class WriterTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test inserting an empty setting.
-     *
-     * @return void
      */
     public function testInsertEmpty(): void
     {
@@ -230,8 +208,6 @@ class WriterTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test alignment of values.
-     *
-     * @return void
      */
     public function testTabAlignment(): void
     {
@@ -242,8 +218,6 @@ class WriterTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test clearing values.
-     *
-     * @return void
      */
     public function testClear(): void
     {

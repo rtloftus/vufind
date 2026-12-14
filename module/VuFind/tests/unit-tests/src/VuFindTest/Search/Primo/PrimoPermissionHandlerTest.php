@@ -135,8 +135,6 @@ class PrimoPermissionHandlerTest extends \PHPUnit\Framework\TestCase
     /**
      * Test the handler without configuration.
      * This should throw an Exception.
-     *
-     * @return void
      */
     public function testWithoutConfig(): void
     {
@@ -149,8 +147,6 @@ class PrimoPermissionHandlerTest extends \PHPUnit\Framework\TestCase
     /**
      * Test the handler without setting an authorization service.
      * This should always return false.
-     *
-     * @return void
      */
     public function testWithoutAuthorizationService(): void
     {
@@ -161,8 +157,6 @@ class PrimoPermissionHandlerTest extends \PHPUnit\Framework\TestCase
     /**
      * Test the handler code if permission matches
      * This should return the actual institution code (depending on config).
-     *
-     * @return void
      */
     public function testHandlerCodeSuccessfull(): void
     {
@@ -180,8 +174,6 @@ class PrimoPermissionHandlerTest extends \PHPUnit\Framework\TestCase
      * Test the handler if permission does not match
      * This should return the default institution code
      * (if this is configured, for this test it is configured).
-     *
-     * @return void
      */
     public function testHandlerDefaultCode(): void
     {
@@ -205,8 +197,6 @@ class PrimoPermissionHandlerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test the institution code setter.
-     *
-     * @return void
      */
     public function testSetInstCode(): void
     {
@@ -217,8 +207,6 @@ class PrimoPermissionHandlerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test the handler if permission via member code matches.
-     *
-     * @return void
      */
     public function testHandlerMemberAuthSuccessfull(): void
     {
@@ -242,8 +230,6 @@ class PrimoPermissionHandlerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test the handler if permission (member and default) does not match.
-     *
-     * @return void
      */
     public function testHandlerMemberAuthNotSuccessfull(): void
     {
@@ -267,8 +253,6 @@ class PrimoPermissionHandlerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test the handler if permission does not match.
-     *
-     * @return void
      */
     public function testHandlerDefaultAuthSuccessfull(): void
     {
@@ -292,8 +276,6 @@ class PrimoPermissionHandlerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test the handler if permission does not match.
-     *
-     * @return void
      */
     public function testHandlerDefaultAuthNotSuccessfull(): void
     {
@@ -317,8 +299,6 @@ class PrimoPermissionHandlerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test the handler if permission does not exist.
-     *
-     * @return void
      */
     public function testAuthNotExisting(): void
     {
@@ -335,11 +315,8 @@ class PrimoPermissionHandlerTest extends \PHPUnit\Framework\TestCase
     /*****************
      * Tests with configuration without default
      ************/
-
     /**
      * Test the handler if permission matches.
-     *
-     * @return void
      */
     public function testHandlerWithoutDefaultAuthSuccessfull(): void
     {
@@ -363,8 +340,6 @@ class PrimoPermissionHandlerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test the handler if permission (member and default) does not match.
-     *
-     * @return void
      */
     public function testHandlerWithoutDefaultAuthNotSuccessfull(): void
     {
@@ -388,8 +363,6 @@ class PrimoPermissionHandlerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test the handler code if permission matches.
-     *
-     * @return void
      */
     public function testHandlerWithoutDefaultCodeSuccessfull(): void
     {
@@ -407,8 +380,6 @@ class PrimoPermissionHandlerTest extends \PHPUnit\Framework\TestCase
      * Test the handler if permission does not match
      * This should return the default PrimoInstance code
      * (if this is configured, for this test it is configured).
-     *
-     * @return void
      */
     public function testHandlerWithoutDefaultCodeAuthNotSuccessfull(): void
     {
@@ -424,8 +395,6 @@ class PrimoPermissionHandlerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test the handler if permission does not match.
-     *
-     * @return void
      */
     public function testHandlerWithoutDefaultDefaultAuthSuccessfull(): void
     {
@@ -449,8 +418,6 @@ class PrimoPermissionHandlerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test the handler if permission does not match.
-     *
-     * @return void
      */
     public function testHandlerWithoutDefaultDefaultAuthNotSuccessfull(): void
     {
@@ -475,11 +442,8 @@ class PrimoPermissionHandlerTest extends \PHPUnit\Framework\TestCase
     /*****************
      * Tests with configuration with default and onCampusRule for default
      ************/
-
     /**
      * Test the handler if permission (member and default) does not match.
-     *
-     * @return void
      */
     public function testHandlerDefaultOnlyAuthNotSuccessfull(): void
     {
@@ -505,8 +469,6 @@ class PrimoPermissionHandlerTest extends \PHPUnit\Framework\TestCase
      * Test the handler if permission does not match
      * This should return the default PrimoInstance code
      * (if this is configured, for this test it is configured).
-     *
-     * @return void
      */
     public function testHandlerDefaultOnlyCodeAuthNotSuccessfull(): void
     {
@@ -530,8 +492,6 @@ class PrimoPermissionHandlerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test the handler if permission does not match.
-     *
-     * @return void
      */
     public function testHandlerDefaultOnlyDefaultAuthSuccessfull(): void
     {
@@ -555,8 +515,6 @@ class PrimoPermissionHandlerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test the handler if permission does not match.
-     *
-     * @return void
      */
     public function testHandlerDefaultOnlyDefaultAuthNotSuccessfull(): void
     {
@@ -581,11 +539,8 @@ class PrimoPermissionHandlerTest extends \PHPUnit\Framework\TestCase
     /*****************
      * Tests with configuration with one member and onCampusRule
      ************/
-
     /**
      * Test the handler if permission (member and default) does not match.
-     *
-     * @return void
      */
     public function testHandlerMemberIsOnCampusWithDefault(): void
     {
@@ -613,8 +568,6 @@ class PrimoPermissionHandlerTest extends \PHPUnit\Framework\TestCase
      * Test the handler if permission does not match
      * This should return the default PrimoInstance code
      * (if this is configured, for this test it is configured).
-     *
-     * @return void
      */
     public function testHandlerMemberIsNotOnCampusWithDefault(): void
     {
@@ -640,8 +593,6 @@ class PrimoPermissionHandlerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test the handler if permission does not match.
-     *
-     * @return void
      */
     public function testHandlerIsNotAMemberAndNotDefaultOnCampus(): void
     {
@@ -667,8 +618,6 @@ class PrimoPermissionHandlerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test the handler if permission does not exist.
-     *
-     * @return void
      */
     public function testHandlerIsNotAMemberButOnDefaultCampus(): void
     {
@@ -695,11 +644,8 @@ class PrimoPermissionHandlerTest extends \PHPUnit\Framework\TestCase
     /*****************
      * Tests with configuration with one member and onCampusRule
      ************/
-
     /**
      * Test the handler if permission (member and default) does not match.
-     *
-     * @return void
      */
     public function testHandlerMemberIsOnCampus(): void
     {
@@ -728,8 +674,6 @@ class PrimoPermissionHandlerTest extends \PHPUnit\Framework\TestCase
      * Test the handler if permission does not match
      * This should return the default PrimoInstance code
      * (if this is configured, for this test it is configured).
-     *
-     * @return void
      */
     public function testHandlerMemberIsNotOnCampus(): void
     {
@@ -756,8 +700,6 @@ class PrimoPermissionHandlerTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test the handler if permission does not match.
-     *
-     * @return void
      */
     public function testHandlerIsNotAMember(): void
     {
@@ -785,11 +727,8 @@ class PrimoPermissionHandlerTest extends \PHPUnit\Framework\TestCase
     /*****************
      * Tests with configuration with default only (no default onCampusRule)
      ************/
-
     /**
      * Permission cannot be granted without an onCampusRule.
-     *
-     * @return void
      */
     public function testHandlerDefaultOnlyNoOncampus(): void
     {
@@ -806,8 +745,6 @@ class PrimoPermissionHandlerTest extends \PHPUnit\Framework\TestCase
      * Test the handler if permission does not match
      * This should return the default PrimoInstance code
      * (if this is configured, for this test it is configured).
-     *
-     * @return void
      */
     public function testHandlerDefaultOnlyCodeNoOncampus(): void
     {

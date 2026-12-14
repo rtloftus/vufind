@@ -64,8 +64,6 @@ class VirtuaTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test that driver complains about missing configuration.
-     *
-     * @return void
      */
     public function testMissingConfiguration(): void
     {

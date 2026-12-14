@@ -50,8 +50,6 @@ class DefaultRecordTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getPublicationDates for a record.
-     *
-     * @return void
      */
     public function testGetPublicationDates(): void
     {
@@ -61,8 +59,6 @@ class DefaultRecordTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getCoordinateLabels for a record.
-     *
-     * @return void
      */
     public function testGetCoordinateLabels(): void
     {
@@ -72,8 +68,6 @@ class DefaultRecordTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getDisplayCoordinates for a record.
-     *
-     * @return void
      */
     public function testGetDisplayCoordinates(): void
     {
@@ -83,8 +77,6 @@ class DefaultRecordTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getDisplayCoordinates for a record.
-     *
-     * @return void
      */
     public function testGetGeoLocation(): void
     {
@@ -94,8 +86,6 @@ class DefaultRecordTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getSchemaOrgFormatsArray for a record.
-     *
-     * @return void
      */
     public function testGetSchemaOrgFormatsArray(): void
     {
@@ -105,8 +95,6 @@ class DefaultRecordTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getSchemaOrgFormats for a record.
-     *
-     * @return void
      */
     public function testGetSchemaOrgFormats(): void
     {
@@ -116,8 +104,6 @@ class DefaultRecordTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getSortTitle for a record.
-     *
-     * @return void
      */
     public function testGetSortTitle(): void
     {
@@ -129,8 +115,6 @@ class DefaultRecordTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getContainerReference for a record.
-     *
-     * @return void
      */
     public function testGetContainerReference(): void
     {
@@ -139,8 +123,6 @@ class DefaultRecordTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getThumbnail for a record.
-     *
-     * @return void
      */
     public function testGetThumbnail(): void
     {
@@ -159,8 +141,6 @@ class DefaultRecordTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getURLs for a record.
-     *
-     * @return void
      */
     public function testGetURLs(): void
     {
@@ -170,8 +150,6 @@ class DefaultRecordTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getURLs for a record.
-     *
-     * @return void
      */
     public function testGetTOC(): void
     {
@@ -180,8 +158,6 @@ class DefaultRecordTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getSummary for a record.
-     *
-     * @return void
      */
     public function testGetSummary(): void
     {
@@ -190,8 +166,6 @@ class DefaultRecordTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getSubtitle for a record.
-     *
-     * @return void
      */
     public function testGetSubtitle(): void
     {
@@ -200,8 +174,6 @@ class DefaultRecordTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getSecondaryAuthorsRoles for a record.
-     *
-     * @return void
      */
     public function testGetSecondaryAuthorsRoles(): void
     {
@@ -210,8 +182,6 @@ class DefaultRecordTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getSecondaryAuthors for a record.
-     *
-     * @return void
      */
     public function testGetSecondaryAuthors(): void
     {
@@ -221,8 +191,6 @@ class DefaultRecordTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getPublicationDetails for a record.
-     *
-     * @return void
      */
     public function testGetPublicationDetails(): void
     {
@@ -232,8 +200,6 @@ class DefaultRecordTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getPrimaryAuthorsRoles for a record.
-     *
-     * @return void
      */
     public function testGetPrimaryAuthorsRoles(): void
     {
@@ -242,8 +208,6 @@ class DefaultRecordTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getPrimaryAuthor for a record.
-     *
-     * @return void
      */
     public function testGetPrimaryAuthor(): void
     {
@@ -252,8 +216,6 @@ class DefaultRecordTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getPreviousTitles for a record.
-     *
-     * @return void
      */
     public function testGetPreviousTitles(): void
     {
@@ -262,8 +224,6 @@ class DefaultRecordTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getPhysicalDescriptions for a record.
-     *
-     * @return void
      */
     public function testGetPhysicalDescriptions(): void
     {
@@ -273,8 +233,6 @@ class DefaultRecordTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getCoinsOpenUrl for a record.
-     *
-     * @return void
      */
     public function testGetCoinsOpenUrl(): void
     {
@@ -291,8 +249,6 @@ class DefaultRecordTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getOpenUrl for a record.
-     *
-     * @return void
      */
     public function testGetOpenUrl(): void
     {
@@ -342,8 +298,6 @@ class DefaultRecordTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getNewerTitles for a record.
-     *
-     * @return void
      */
     public function testGetNewerTitles(): void
     {
@@ -352,8 +306,6 @@ class DefaultRecordTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getLCCN for a record.
-     *
-     * @return void
      */
     public function testGetLCCN(): void
     {
@@ -362,8 +314,6 @@ class DefaultRecordTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getInstitutions for a record.
-     *
-     * @return void
      */
     public function testGetInstitutions(): void
     {
@@ -373,8 +323,6 @@ class DefaultRecordTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getLastIndexed for a record.
-     *
-     * @return void
      */
     public function testGetLastIndexed(): void
     {
@@ -383,8 +331,6 @@ class DefaultRecordTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getPrimaryAuthorsWithHighlighting for a record.
-     *
-     * @return void
      */
     public function testGetPrimaryAuthorsWithHighlighting(): void
     {
@@ -394,8 +340,6 @@ class DefaultRecordTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getDateSpan for a record.
-     *
-     * @return void
      */
     public function testGetDateSpan(): void
     {
@@ -404,8 +348,6 @@ class DefaultRecordTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getCorporateAuthorsRoles for a record.
-     *
-     * @return void
      */
     public function testGetCorporateAuthorsRoles(): void
     {
@@ -414,8 +356,6 @@ class DefaultRecordTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getCorporateAuthors for a record.
-     *
-     * @return void
      */
     public function testGetCorporateAuthors(): void
     {
@@ -424,8 +364,6 @@ class DefaultRecordTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getCleanDOI for a record.
-     *
-     * @return void
      */
     public function testGetCleanDOI(): void
     {
@@ -435,8 +373,6 @@ class DefaultRecordTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getCallNumber for a record.
-     *
-     * @return void
      */
     public function testGetCallNumber(): void
     {
@@ -445,8 +381,6 @@ class DefaultRecordTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getBreadcrumb for a record.
-     *
-     * @return void
      */
     public function testGetBreadcrumb(): void
     {
@@ -456,8 +390,6 @@ class DefaultRecordTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test citation behavior.
-     *
-     * @return void
      */
     public function testCitationBehavior(): void
     {
@@ -534,8 +466,6 @@ class DefaultRecordTest extends \PHPUnit\Framework\TestCase
      * @param array  $result        Expected result
      * @param string $mode          Retrieval mode
      * @param bool   $filterInvalid Should we filter invalid ISBNs?
-     *
-     * @return void
      */
     #[\PHPUnit\Framework\Attributes\DataProvider('getCleanISBNsProvider')]
     public function testGetCleanISBNs($result, $mode, $filterInvalid): void
@@ -545,8 +475,6 @@ class DefaultRecordTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test whether author deduplication works correctly.
-     *
-     * @return void
      */
     public function testGetDeduplicatedAuthors(): void
     {

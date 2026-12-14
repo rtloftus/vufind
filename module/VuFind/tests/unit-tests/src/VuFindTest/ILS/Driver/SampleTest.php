@@ -60,8 +60,6 @@ class SampleTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test that sample driver never returns departments.
-     *
-     * @return void
      */
     public function testGetDepartments(): void
     {

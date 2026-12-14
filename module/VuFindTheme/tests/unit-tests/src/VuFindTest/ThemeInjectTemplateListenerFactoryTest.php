@@ -49,8 +49,6 @@ class ThemeInjectTemplateListenerFactoryTest extends TestCase
 
     /**
      * Test that the factory correctly processes prefix configuration.
-     *
-     * @return void
      */
     public function testFactoryPrefixProcessing(): void
     {

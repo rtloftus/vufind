@@ -65,8 +65,6 @@ class MarkdownTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test basic markdown conversion.
-     *
-     * @return void
      */
     public function testMarkdown(): void
     {

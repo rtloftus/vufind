@@ -62,8 +62,6 @@ class UrlQueryHelperTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test the basic functionality of the helper.
-     *
-     * @return void
      */
     public function testBasicGetters(): void
     {
@@ -83,8 +81,6 @@ class UrlQueryHelperTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test the behavior of setDefaultParameters.
-     *
-     * @return void
      */
     public function testSetDefaultParameters(): void
     {
@@ -118,8 +114,6 @@ class UrlQueryHelperTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test query suppression.
-     *
-     * @return void
      */
     public function testQuerySuppression(): void
     {
@@ -135,8 +129,6 @@ class UrlQueryHelperTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test replacing query terms.
-     *
-     * @return void
      */
     public function testReplacingQueryTerms(): void
     {
@@ -153,8 +145,6 @@ class UrlQueryHelperTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test adding/removing facets and filters.
-     *
-     * @return void
      */
     public function testFacetsAndFilters(): void
     {
@@ -180,8 +170,6 @@ class UrlQueryHelperTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test stacking setters.
-     *
-     * @return void
      */
     public function testStackingSetters(): void
     {
@@ -195,8 +183,6 @@ class UrlQueryHelperTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test advanced search param building.
-     *
-     * @return void
      */
     public function testAdvancedSearch(): void
     {
@@ -214,8 +200,6 @@ class UrlQueryHelperTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test that the factory does its job properly.
-     *
-     * @return void
      */
     public function testFactory(): void
     {

@@ -44,8 +44,6 @@ class VuFindGeoTest extends \PHPUnit\Framework\TestCase
 {
     /**
      * Test basic data extraction using valid values.
-     *
-     * @return void
      */
     public function testDataExtraction(): void
     {
@@ -98,8 +96,6 @@ class VuFindGeoTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test bad or missing coordinate data.
-     *
-     * @return void
      */
     public function testMissingData(): void
     {

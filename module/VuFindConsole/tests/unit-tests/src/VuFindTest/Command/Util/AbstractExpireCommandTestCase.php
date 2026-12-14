@@ -92,8 +92,6 @@ abstract class AbstractExpireCommandTestCase extends \PHPUnit\Framework\TestCase
 
     /**
      * Test an illegal age parameter.
-     *
-     * @return void
      */
     public function testIllegalAgeInput(): void
     {
@@ -114,8 +112,6 @@ abstract class AbstractExpireCommandTestCase extends \PHPUnit\Framework\TestCase
 
     /**
      * Test that the command expires rows correctly.
-     *
-     * @return void
      */
     public function testSuccessfulExpiration(): void
     {
@@ -152,8 +148,6 @@ abstract class AbstractExpireCommandTestCase extends \PHPUnit\Framework\TestCase
 
     /**
      * Test correct behavior when no rows need to be expired.
-     *
-     * @return void
      */
     public function testSuccessfulNonExpiration(): void
     {

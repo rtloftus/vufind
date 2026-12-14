@@ -48,8 +48,6 @@ class ExtendClassCommandTest extends \PHPUnit\Framework\TestCase
 {
     /**
      * Test that missing parameters yield an error message.
-     *
-     * @return void
      */
     public function testWithoutParameters(): void
     {
@@ -69,8 +67,6 @@ class ExtendClassCommandTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test the simplest possible success case.
-     *
-     * @return void
      */
     public function testSuccessWithMinimalParameters(): void
     {
@@ -99,8 +95,6 @@ class ExtendClassCommandTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test the extendfactory option.
-     *
-     * @return void
      */
     public function testSuccessWithFactoryOption(): void
     {
@@ -130,8 +124,6 @@ class ExtendClassCommandTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test exception handling.
-     *
-     * @return void
      */
     public function testError(): void
     {

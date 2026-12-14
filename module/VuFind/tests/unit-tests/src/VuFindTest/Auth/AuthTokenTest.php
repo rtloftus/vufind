@@ -46,8 +46,6 @@ class AuthTokenTest extends \PHPUnit\Framework\TestCase
 {
     /**
      * Test getting a header value.
-     *
-     * @return void
      */
     public function testGetHeaderValue(): void
     {
@@ -59,8 +57,6 @@ class AuthTokenTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test isExpired() method.
-     *
-     * @return void
      */
     public function testIsExpired(): void
     {
@@ -72,8 +68,6 @@ class AuthTokenTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test getExpiresIn() method.
-     *
-     * @return void
      */
     public function testGetExpiresIn(): void
     {

@@ -88,8 +88,6 @@ final class ListViewsTest extends \VuFindTest\Integration\MinkTestCase
 
     /**
      * Test that we can add a comment from tab mode.
-     *
-     * @return void
      */
     public function testCommentsInTabMode(): void
     {
@@ -126,8 +124,6 @@ final class ListViewsTest extends \VuFindTest\Integration\MinkTestCase
 
     /**
      * Test that we can add a comment from accordion mode.
-     *
-     * @return void
      */
     #[\PHPUnit\Framework\Attributes\Depends('testCommentsInTabMode')]
     public function testCommentsInAccordionMode(): void
@@ -159,8 +155,6 @@ final class ListViewsTest extends \VuFindTest\Integration\MinkTestCase
 
     /**
      * Test that we can save a favorite from tab mode.
-     *
-     * @return void
      */
     public function testFavoritesInTabMode(): void
     {
@@ -190,8 +184,6 @@ final class ListViewsTest extends \VuFindTest\Integration\MinkTestCase
 
     /**
      * Test that we can save a favorite from accordion mode.
-     *
-     * @return void
      */
     #[\PHPUnit\Framework\Attributes\Depends('testFavoritesInTabMode')]
     public function testFavoritesInAccordionMode(): void
@@ -262,8 +254,6 @@ final class ListViewsTest extends \VuFindTest\Integration\MinkTestCase
 
     /**
      * Test localStorage saving from tab mode.
-     *
-     * @return void
      */
     public function testSavedOpenInTabsMode(): void
     {
@@ -276,8 +266,6 @@ final class ListViewsTest extends \VuFindTest\Integration\MinkTestCase
 
     /**
      * Test localStorage saving from accordion mode.
-     *
-     * @return void
      */
     public function testSavedOpenInAccordionMode(): void
     {

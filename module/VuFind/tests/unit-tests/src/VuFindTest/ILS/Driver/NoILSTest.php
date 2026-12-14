@@ -73,8 +73,6 @@ class NoILSTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test that driver defaults to 'ils-offline' mode when no config is provided.
-     *
-     * @return void
      */
     public function testDefaultOfflineMode(): void
     {
@@ -83,8 +81,6 @@ class NoILSTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test that driver defaults to visible login mode when no config is provided.
-     *
-     * @return void
      */
     public function testDefaultLoginVisibility(): void
     {
@@ -93,8 +89,6 @@ class NoILSTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test that driver defaults to hidden holdings mode when no config is provided.
-     *
-     * @return void
      */
     public function testDefaultHoldingsVisibility(): void
     {
@@ -103,8 +97,6 @@ class NoILSTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test that driver makes holdings visible when in custom mode.
-     *
-     * @return void
      */
     public function testCustomHoldingsVisibility(): void
     {
@@ -128,8 +120,6 @@ class NoILSTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test various methods that aren't expected to actually do anything.
-     *
-     * @return void
      */
     public function testUnsupportedFunctions(): void
     {

@@ -44,8 +44,6 @@ class ProQuestFSGResultsDeferredTest extends \VuFindTest\Unit\RecommendDeferredT
 {
     /**
      * Test standard operation.
-     *
-     * @return void
      */
     public function testStandardOperation(): void
     {

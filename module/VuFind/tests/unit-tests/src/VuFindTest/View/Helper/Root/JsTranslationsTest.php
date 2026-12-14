@@ -49,8 +49,6 @@ class JsTranslationsTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test JS translations.
-     *
-     * @return void
      */
     public function testHelper(): void
     {

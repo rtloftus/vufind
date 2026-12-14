@@ -53,8 +53,6 @@ class LanguageTest extends AbstractActionTestCase
 {
     /**
      * Test language action.
-     *
-     * @return void
      */
     #[\PHPMD\Attribute\SuppressWarnings(\PHPMD\Rule\UnusedFormalParameter::class)]
     public function testLanguageAction(): void

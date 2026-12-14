@@ -45,8 +45,6 @@ class SearchHandlerTest extends TestCase
 {
     /**
      * Test creating simple dismax query.
-     *
-     * @return void
      */
     public function testSimpleSearchDismax(): void
     {
@@ -60,8 +58,6 @@ class SearchHandlerTest extends TestCase
 
     /**
      * Test creating simple standard query.
-     *
-     * @return void
      */
     public function testSimpleStandardSearch(): void
     {
@@ -75,8 +71,6 @@ class SearchHandlerTest extends TestCase
 
     /**
      * Test toArray() method.
-     *
-     * @return void
      */
     public function testToArray(): void
     {
@@ -94,8 +88,6 @@ class SearchHandlerTest extends TestCase
 
     /**
      * Test creating extended dismax query.
-     *
-     * @return void
      */
     public function testSimpleSearchExtendedDismax(): void
     {
@@ -109,8 +101,6 @@ class SearchHandlerTest extends TestCase
 
     /**
      * Test custom munge rules.
-     *
-     * @return void
      */
     public function testCustomMunge(): void
     {
@@ -151,8 +141,6 @@ class SearchHandlerTest extends TestCase
 
     /**
      * Test dismax munge rules.
-     *
-     * @return void
      */
     public function testPreprocessQueryString(): void
     {

@@ -99,8 +99,6 @@ class RecordVersionsTest extends \VuFindTest\Integration\MinkTestCase
 
     /**
      * Test accessing a record with multiple versions.
-     *
-     * @return void
      */
     public function testVersions(): void
     {
@@ -109,8 +107,6 @@ class RecordVersionsTest extends \VuFindTest\Integration\MinkTestCase
 
     /**
      * Test accessing a record with multiple versions via secondary search.
-     *
-     * @return void
      */
     public function testVersionsInSearch2(): void
     {
@@ -119,8 +115,6 @@ class RecordVersionsTest extends \VuFindTest\Integration\MinkTestCase
 
     /**
      * Test that results scripts are properly initialized for the versions tab.
-     *
-     * @return void
      */
     public function testVersionsTabInit(): void
     {
@@ -149,8 +143,6 @@ class RecordVersionsTest extends \VuFindTest\Integration\MinkTestCase
     /**
      * Confirm that links operate differently when the record versions tab is
      * disabled but other version settings are enabled.
-     *
-     * @return void
      */
     public function testDisabledVersionsTab(): void
     {
@@ -189,8 +181,6 @@ class RecordVersionsTest extends \VuFindTest\Integration\MinkTestCase
     /**
      * Confirm that version controls do not appear in search results when the setting
      * is disabled.
-     *
-     * @return void
      */
     public function testDisabledVersions(): void
     {

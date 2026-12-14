@@ -46,8 +46,6 @@ class RouterTest extends \PHPUnit\Framework\TestCase
 {
     /**
      * Test routing with driver object.
-     *
-     * @return void
      */
     public function testRoutingWithDriver(): void
     {
@@ -67,8 +65,6 @@ class RouterTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test routing with source|id string.
-     *
-     * @return void
      */
     public function testRoutingWithString(): void
     {
@@ -87,8 +83,6 @@ class RouterTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test tab routing with source|id string.
-     *
-     * @return void
      */
     public function testTabRoutingWithString(): void
     {
@@ -107,8 +101,6 @@ class RouterTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test collection special case with source|id string.
-     *
-     * @return void
      */
     public function testCollectionSpecialCaseWithString(): void
     {
@@ -128,8 +120,6 @@ class RouterTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test routing with source|id string including percent signs.
-     *
-     * @return void
      */
     public function testRoutingWithIDContainingPercent(): void
     {
@@ -148,8 +138,6 @@ class RouterTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test collection special case with id string having no source prefix.
-     *
-     * @return void
      */
     public function testCollectionSpecialCaseWithStringMissingSource(): void
     {
@@ -169,8 +157,6 @@ class RouterTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test collection special case with driver.
-     *
-     * @return void
      */
     public function testCollectionSpecialCaseWithDriver(): void
     {
@@ -194,8 +180,6 @@ class RouterTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test routing with id string having no source prefix.
-     *
-     * @return void
      */
     public function testRoutingWithStringMissingSource(): void
     {
@@ -214,8 +198,6 @@ class RouterTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test action routing with driver object.
-     *
-     * @return void
      */
     public function testActionRoutingWithDriver(): void
     {

@@ -47,8 +47,6 @@ class VersionTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test the default directory parameter.
-     *
-     * @return void
      */
     public function testDefaultDir(): void
     {
@@ -61,8 +59,6 @@ class VersionTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test with a bad directory.
-     *
-     * @return void
      */
     public function testMissingFile(): void
     {
@@ -74,8 +70,6 @@ class VersionTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test with a fixture to confirm that the right value is extracted.
-     *
-     * @return void
      */
     public function testKnownVersion(): void
     {

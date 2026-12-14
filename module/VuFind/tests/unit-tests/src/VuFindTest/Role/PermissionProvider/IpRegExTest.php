@@ -60,8 +60,6 @@ class IpRegExTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test a matching regular expression.
-     *
-     * @return void
      */
     public function testMatchingRegEx(): void
     {
@@ -75,8 +73,6 @@ class IpRegExTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test an array of non-matching regular expressions.
-     *
-     * @return void
      */
     public function testNonMatchingRegExArray(): void
     {

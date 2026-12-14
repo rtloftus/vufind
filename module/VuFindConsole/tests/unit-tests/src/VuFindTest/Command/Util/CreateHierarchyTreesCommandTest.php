@@ -154,8 +154,6 @@ class CreateHierarchyTreesCommandTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test populating everything.
-     *
-     * @return void
      */
     public function testPopulatingEverything(): void
     {

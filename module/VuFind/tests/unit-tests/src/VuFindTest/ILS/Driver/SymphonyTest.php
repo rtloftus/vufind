@@ -61,8 +61,6 @@ class SymphonyTest extends \PHPUnit\Framework\TestCase
 
     /**
      * Test that driver complains about invalid base URL configuration.
-     *
-     * @return void
      */
     public function testBadBaseUrl(): void
     {
