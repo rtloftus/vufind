@@ -104,8 +104,8 @@ class MethodTimedBlocksTest extends \PHPUnit\Framework\TestCase
     public function testMethodTimedBlocks(
         array $timedBlocks,
         string $expected,
-        string $service = '', 
-            $blocked = true
+        string $service = '',
+        $blocked = true
     ): void {
         $helpers = $this->getDependencies($timedBlocks, $blocked);
         $helper = new MethodTimedBlocks(
