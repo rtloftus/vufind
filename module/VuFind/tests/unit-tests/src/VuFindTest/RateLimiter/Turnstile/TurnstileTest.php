@@ -72,7 +72,7 @@ class TurnstileTest extends \PHPUnit\Framework\TestCase
      * Test reporting if a Turnstile challenge is allowed based
      * on the controller class.
      */
-    #[DataProvider('isChallengeAllowedProvider')]
+    #[\PHPUnit\Framework\Attributes\DataProvider('isChallengeAllowedProvider')]
     public function testIsChallengeAllowed(string $controller, bool $expected): void
     {
         $event = new MvcEvent();

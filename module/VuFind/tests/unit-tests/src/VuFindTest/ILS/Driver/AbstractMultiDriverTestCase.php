@@ -131,7 +131,7 @@ abstract class AbstractMultiDriverTestCase extends \PHPUnit\Framework\TestCase
     /**
      *  Tests that logging works correctly.
      */
-    public function testLogging(): array
+    public function getLoggingTestData(): array
     {
         $testHandler = new \Monolog\Handler\TestHandler();
         $logger = new \Monolog\Logger('test', [$testHandler]);

@@ -365,7 +365,7 @@ class OaiResumptionServiceTest extends \PHPUnit\Framework\TestCase
     public function testTokenRetrieval(string $token, ?string $expectedParams): void
     {
         $container = new \VuFindTest\Container\MockContainer($this);
-        $mockRow = $container->createStub(OaiResumptionEntityInterface::class, []);
+        $mockRow = $container->createMock(OaiResumptionEntityInterface::class, []);
         $mockDb = [];
         foreach ($this->mockEntities as $entity) {
             $rowClone = clone $mockRow;

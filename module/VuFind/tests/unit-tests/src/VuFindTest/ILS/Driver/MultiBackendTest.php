@@ -75,7 +75,7 @@ class MultiBackendTest extends AbstractMultiDriverTestCase
      */
     public function testLogging()
     {
-        $objs = parent::testLogging();
+        $objs = parent::getLoggingTestData();
 
         $this->callMethod($objs['driver'], 'getLocalId', ['bad']);
         $this->assertEquals(
