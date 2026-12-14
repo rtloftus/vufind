@@ -76,7 +76,8 @@ class TurnstileTest extends \PHPUnit\Framework\TestCase
      * @param string $controller Controller in route match
      * @param bool   $expected   Whether a challenge is expected to be allowed
      */
-    public function testIsChallengeAllowed(): void
+    #[DataProvider('isChallengeAllowedProvider')]
+    public function testIsChallengeAllowed(string $controller, bool $expected): void
     {
         $event = new MvcEvent();
         $event->setRouteMatch(new RouteMatch(['controller' => $controller]));
